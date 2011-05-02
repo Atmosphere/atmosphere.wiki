@@ -1,3 +1,2 @@
-This is a forked repository. Have a look at
-        "jfarcand's atmosphere wiki":/jfarcand/atmosphere
-        for more information.
+* *Atmosphere Gaming Framework*
+** 
