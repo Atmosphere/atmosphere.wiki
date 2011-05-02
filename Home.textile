@@ -1,2 +1,2 @@
 * *Atmosphere Gaming Framework*
-** "Tutorial: Setting up Atmosphere in Netbeans using Tomcat":https://github.com/Atmosphere/atmosphere/wiki/_new?wiki[name]=Setting%20up%20Atmosphere%20in%20Netbeans%20using%20Tomcat
+** [[Tutorial: Setting up Atmosphere in Netbeans using Tomcat|Setting up Atmosphere in Netbeans using Tomcat]]
