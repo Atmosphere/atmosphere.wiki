@@ -1,2 +1,0 @@
-* [[Atmosphere Gaming Framework|Atmosphere gaming framework]]
-** [[Tutorial: Setting up Atmosphere in Netbeans using Tomcat|Setting up Atmosphere in Netbeans using Tomcat]]
