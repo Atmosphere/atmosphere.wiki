@@ -4,8 +4,11 @@ Starting with Atmosphere 0.9, both client and server has none backward API chang
 ### atmosphere-runtime
 
 * AtmosphereResource, AtmosphereHandler no longer have generics. 
-      Before: AtmosphereHandler<HttpServletRequest,HttpServletResponse>
-      Now: AtmosphereHandler
+      
+      >Before: AtmosphereHandler\<HttpServletRequest,HttpServletResponse\>
+
+      >Now: AtmosphereHandler
+
 So you need to remove the generic in your AtmosphereHandler to make it work again.
 
 * HttpServletRequest, HttpServletResponse are now hidden in Atmosphere. So replace all occurrence of those classes with their associated AtmosphereRequest and AtmosphereResponse
