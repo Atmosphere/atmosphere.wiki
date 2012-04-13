@@ -1,0 +1,10 @@
+The Tomcat WebSocket implementation is new and contains some issues. If you are using Atmosphere 0.9, make sure you read the following:
+
+[Connection gets closed after 20000](https://issues.apache.org/bugzilla/show_bug.cgi?id=53074)
+Workaround: Increase the value of connectionTimeout of the connector in server.xml
+
+[Sporadic NPE](https://issues.apache.org/bugzilla/show_bug.cgi?id=53075)
+Workaround: No workaround, Atmosphere will handle the disconnection and recover from it)
+
+[ClassCastException with Spring](https://issues.apache.org/bugzilla/show_bug.cgi?id=53067)
+Workaround: Upgrade Atmosphere 1.0.0-SNAPSHOT or 0.9
