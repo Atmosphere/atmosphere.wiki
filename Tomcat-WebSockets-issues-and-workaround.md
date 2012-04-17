@@ -8,3 +8,5 @@ Workaround: No workaround, Atmosphere will handle the disconnection and recover 
 
 [ClassCastException with Spring](https://issues.apache.org/bugzilla/show_bug.cgi?id=53067)
 Workaround: Upgrade Atmosphere 1.0.0-SNAPSHOT or 0.9
+
+[NIO + Websocket conflicts] You need to use the BlockingIO connector to use Atmosphere and WebSocket.
