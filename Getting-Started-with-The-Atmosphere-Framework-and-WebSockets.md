@@ -134,6 +134,8 @@ Line by line explanation:
 
 **Line 46** : here we are defining a function that will be invoked in case an error occur (the connection is dropped, the server goes down, etc.)
 
+**Line 51** : Once we are ready, _socket.subscribe(request)_ will connect to the server, and return a subSocket that can be used to push messages back to the server.
+
 **Line 62**: here we are using the subSocket connection retrieved from the _socket_). If the browser is using Websocket, the _subSocket_ connection will be the same WebSocket than _socket_. If long-polling is used, _subSocket_ will use another connection to push message back to the server.
 
 **Line 72** : This function display the received message on the screen.
