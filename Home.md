@@ -4,7 +4,7 @@
 
 ## Documentation
 * [Browse Javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
-* [[Atmosphere Framework Concepts| Atmosphere Framework Concept]]
+* [Atmosphere Framework Concepts](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-Framework-Concepts)
 
 ## Miscellaneous
 * [[Related Projects|Related Projects]]
