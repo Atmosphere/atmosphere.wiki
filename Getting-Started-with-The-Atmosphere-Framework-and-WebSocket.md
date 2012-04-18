@@ -1,9 +1,9 @@
 This document describes how to get started with the Atmosphere Framework. This document will demonstrates how to use [atmosphere.js]() client and the Atmosphere Jersey extension point. If you aren't planning to use the Jersey extension, see Getting started with [AtmosphereHandler](), [Meteor]() or [WebSocketProtocol]() documents. 
 
 ## Prerequisites
-An Atmosphere application use the .war format and can be deployed anywhere .war are supported (ex: Tomcat, Jetty, GlassFish). For this tutorial it is assumed you already worked with Maven. Experience with JAX RS/Jersey Framework is also recommended.
+An Atmosphere application use the .war format and can be deployed anywhere .war are supported (ex: Tomcat, Jetty, GlassFish). For this tutorial it is assumed you already worked with Maven. Experience with JAX RS/Jersey Framework is also recommended. If you want to use WebSocket, make sure you deploy the application using Tomcat 7.0.27, GlassFish 3.1.2 or Jetty 7.5.1 or an higher version of those WebServer.
 
-## Building a chat client
+## Building a WebSocket Chat Application
 ### Server side
 Let's build a really simple chat to demonstrate how simple the Atmosphere Framework is. A Chat Resource will looks like
 
