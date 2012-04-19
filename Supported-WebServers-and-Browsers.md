@@ -4,7 +4,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
 
 <table width=100% height=100%>
     <tr>
-        <td>Servers</td>
+        <td>Server</td>
         <td>Version</td>
         <td>Native Comet</td>
         <td>Native WebSocket</td>
