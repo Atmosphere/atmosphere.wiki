@@ -191,6 +191,26 @@
         <td>X</td>
         <td>X</td>
     </tr>
+    <tr>
+        <td>WebSphere</td>
+        <td>7.x</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>WebSphere</td>
+        <td>8.x</td>
+        <td>X</td>
+        <td> </td>
+        <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
 </table>
 
 
