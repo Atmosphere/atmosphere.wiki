@@ -1,23 +1,23 @@
 Below is the list of Atmosphere PlugIn 
 
-### External PlugIns
+## External PlugIns
 
-## Vaadin
+### Vaadin
 The [Vaadin](https://vaadin.com/home) Framework supports Atmosphere via the [DontPush addon](https://vaadin.com/directory#addon/dontpush-ozonelayer)
 
-## Grails
+### Grails
 The [Grails Framework](http://grails.org/) supports Atmosphere via the [Atmosphere Grails PlugIn](http://grails.org/plugin/atmosphere) 
 
-## RichFaces
+### RichFaces
 The JSF [RichFaces](http://www.jboss.org/richfaces) supports Atmosphere via the [a4j:push](http://showcase.richfaces.org/richfaces/component-sample.jsf?demo=push) extension
 
-## Scalatra
+### Scalatra
 The [Scalatra](http://www.scalatra.org/) framework supports Atmosphere. As [simple as](https://github.com/scalatra/scalatra/blob/develop/example/src/main/scala/org/scalatra/MeteorChatExample.scala#L1) 
 
-## PrimesFaces
+### PrimesFaces
 Not natively supported, but easy to integrate with [PrimeFaces](http://ovaraksin.blogspot.ca/2011/09/atmosphere-and-jsf-are-good-friends.html)
 
-### Atmosphere PlugIns 
+## Atmosphere PlugIns 
 ### GWT
 The atmosphere-gwt plugin add Atmosphere support to GWT. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-demo) or [download](http://search.maven.org/#search|ga|1|atmosphere%20gwt)
 
