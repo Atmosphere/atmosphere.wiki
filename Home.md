@@ -13,5 +13,8 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 * [Browse Javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
 * [Atmosphere Framework Concepts](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-Framework-Concepts)
 
+## Other Framework 
+* [jquery-socket and Atmosphere](https://github.com/flowersinthesand/jquery-socket/wiki/Sample)
+
 ## Miscellaneous
 * [[Related Projects|Related Projects]]
