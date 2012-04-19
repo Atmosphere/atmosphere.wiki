@@ -1,0 +1,34 @@
+Below is the list of Atmosphere PlugIn 
+
+### GWT
+The atmosphere-gwt plugin add Atmosphere support to GWT. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-demo) or [download](http://search.maven.org/#search|ga|1|atmosphere%20gwt)
+
+### Spring
+The atmosphere-string plugin add Atmosphere Support to [Spring](http://www.springsource.org/). The easiest way to get started with that module is to look at out samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/spring-websocket) or [download](http://search.maven.org/#search|ga|1|atmosphere%20spring) 
+
+### Guice
+The atmosphere-guice plugin allows the use of Google [Guice](http://code.google.com/p/google-guice/) with Atmosphere. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/chat-guice/src/main/java/org/atmosphere/samples/guice) or [download](http://search.maven.org/#search|ga|1|atmosphere%20guice)
+
+### Redis
+The atmosphere-redis plugin allows the use of [Redis](http://redis.io/) to distribute [Atmosphere's Broadcast events](http://jfarcand.wordpress.com/tag/atmosphere-comet-websocket-redis-jqeury-pubsub/) into the cloud. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/pom.xml) or [download](http://search.maven.org/#search|ga|1|atmosphere%20redis)
+
+### Hazelcast
+The atmosphere-hazelcast plugin allows the use the [Hazelcast](http://www.hazelcast.com/) In-memory Data Grid to distribute Atmosphere's Broadcast into the cloud. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/pom.xml) or [download](http://search.maven.org/#search|ga|1|atmosphere%20hazelcast) [Modify jQuery PubSub](http://search.maven.org/#search|ga|1|atmosphere%20pubsub)
+
+### JGroups
+The atmosphere-jgroups plugin allows the use of [JGroups](http://www.jgroups.org/) toolkit for reliable multicast communication to distribute Atmosphere's Broadcast into the cloud. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/pom.xml) or [download](http://search.maven.org/#search|ga|1|atmosphere%20jgroups) [Modify jQuery PubSub](http://search.maven.org/#search|ga|1|atmosphere%20pubsub)
+
+### JMS
+The atmosphere-jms plugin allows the use of [JMS](http://en.wikipedia.org/wiki/Java_Message_Service) protocol to distribute Atmosphere's Broadcast into the cloud. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/pom.xml) or [download](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere%22%20AND%20a%3A%22atmosphere-jms%22) [Modify jQuery PubSub](http://search.maven.org/#search|ga|1|atmosphere%20pubsub)
+
+### XMPP
+The atmosphere-xmpp plugin allows the use of the [XMPP](http://en.wikipedia.org/wiki/Java_Message_Service) protocol to distribute Atmosphere's Broadcast into the cloud. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/pom.xml) or [download](http://search.maven.org/#search|ga|1|atmosphere%20xmpp) [Modify jQuery PubSub](http://search.maven.org/#search|ga|1|atmosphere%20pubsub)
+
+### JAXRS 2
+The The atmosphere-jaxrs2 allows the use of the upcoming JAX RS 2 Sepcification. The work in progress JAX-RS 2.0 specification introduces a new async API (which strangely looks like Atmosphere’s own API ;-) ). Atmosphere supports the new Suspend annotation and the ExecutionContext class. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jaxrs2-chat/src/main/java/org/atmosphere/samples/chat/jersey/Jaxrs2Chat.java) or [download](http://search.maven.org/#search|ga|1|atmosphere%20jaxrs) 
+
+## Jetty Early WebSocket Implementation
+This module add Atmosphere WebSockets support to early Jetty WebSocket implementation (Jetty version 7.2 and lower). [info](http://groups.google.com/group/atmosphere-framework/browse_thread/thread/72602326d6fe436b) [download](http://search.maven.org/#search|ga|1|atmosphere%20jetty)
+
+## WebLogic 11 and lower support
+This module adds Atmosphere supports to WebLogic early version. [info](http://groups.google.com/group/atmosphere-framework/browse_thread/thread/b01bf9acb47a015a) [download](http://search.maven.org/#search|ga|1|atmosphere%20weblogic)
