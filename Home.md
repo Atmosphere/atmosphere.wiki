@@ -9,6 +9,7 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 * [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
 
 ## Documentation
+* [Atmosphere PlugIns and Extensions](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-PlugIns-and-Extensions)
 * [Atmosphere Framework Developer Guide]()
 * [Browse Javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
 * [Atmosphere Framework Concepts](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-Framework-Concepts)
