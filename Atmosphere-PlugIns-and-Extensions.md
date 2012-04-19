@@ -50,5 +50,5 @@ The The atmosphere-jaxrs2 allows the use of the upcoming JAX RS 2 Sepcification.
 ### Jetty Early WebSocket Implementation
 This module add Atmosphere WebSockets support to early Jetty WebSocket implementation (Jetty version 7.2 and lower). [info](http://groups.google.com/group/atmosphere-framework/browse_thread/thread/72602326d6fe436b) [download](http://search.maven.org/#search|ga|1|atmosphere%20jetty)
 
-### WebLogic 11 and lower support
+### WebLogic 11 and lower Native Support
 This module adds Atmosphere supports to WebLogic early version. [info](http://groups.google.com/group/atmosphere-framework/browse_thread/thread/b01bf9acb47a015a) [download](http://search.maven.org/#search|ga|1|atmosphere%20weblogic)
