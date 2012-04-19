@@ -14,6 +14,16 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>JSONP</td>
     </tr>
     <tr>
+        <td>Netty</td>
+        <td>3.3.x</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
         <td>Jetty</td>
         <td>5.x</td>
         <td></td>
