@@ -1,6 +1,8 @@
 Below is the list of Atmosphere PlugIn 
 
 ## External PlugIns
+### Wicket
+The [Apache Wicket](http://wicket.apache.org/) framework supports Atmosphere. There is [official] integration(http://apache-wicket.1842946.n4.nabble.com/Wicket-Atmosphere-integration-td4527983.html) and also a simple [sample](http://search.maven.org/#search|ga|1|atmosphere%20wicket) that ship with Atmosphere.
 
 ### Vaadin
 The [Vaadin](https://vaadin.com/home) Framework supports Atmosphere via the [DontPush addon](https://vaadin.com/directory#addon/dontpush-ozonelayer)
