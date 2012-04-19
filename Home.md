@@ -1,8 +1,12 @@
 The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 
+## Must Read
+* [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
+
 ## Tutorial
-* [Jersey, WebSockets and Long-Polling](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
-* [AtmosphereHandler, WebSockets and Long-Polling](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
+* [Using Atmosphere Jersey API with WebSockets and Long-Polling](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
+* [Using Meteor API with WebSockets and Long-Polling](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling)
+* [Using AtmosphereHandler API with WebSockets and Long-Polling](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
 
 ## News
 * [Migrating Atmosphere 0.x to 0.9](https://github.com/Atmosphere/atmosphere/wiki/Migrating-your-Atmosphere-0.x-to-0.9-new-API)
