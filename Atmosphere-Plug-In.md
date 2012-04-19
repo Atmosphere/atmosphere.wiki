@@ -1,10 +1,28 @@
 Below is the list of Atmosphere PlugIn 
 
+### External PlugIns
+
+## Vaadin
+The [Vaadin](https://vaadin.com/home) Framework supports Atmosphere via the [DontPush addon](https://vaadin.com/directory#addon/dontpush-ozonelayer)
+
+## Grails
+The [Grails Framework](http://grails.org/) supports Atmosphere via the [Atmosphere Grails PlugIn](http://grails.org/plugin/atmosphere) 
+
+## RichFaces
+The JSF [RichFaces](http://www.jboss.org/richfaces) supports Atmosphere via the [a4j:push](http://showcase.richfaces.org/richfaces/component-sample.jsf?demo=push) extension
+
+## Scalatra
+The [Scalatra](http://www.scalatra.org/) framework supports Atmosphere. As [simple as](https://github.com/scalatra/scalatra/blob/develop/example/src/main/scala/org/scalatra/MeteorChatExample.scala#L1) 
+
+## PrimesFaces
+Not natively supported, but easy to integrate with [PrimeFaces](http://ovaraksin.blogspot.ca/2011/09/atmosphere-and-jsf-are-good-friends.html)
+
+### Atmosphere PlugIns 
 ### GWT
 The atmosphere-gwt plugin add Atmosphere support to GWT. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-demo) or [download](http://search.maven.org/#search|ga|1|atmosphere%20gwt)
 
 ### Spring
-The atmosphere-string plugin add Atmosphere Support to [Spring](http://www.springsource.org/). The easiest way to get started with that module is to look at out samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/spring-websocket) or [download](http://search.maven.org/#search|ga|1|atmosphere%20spring) 
+The atmosphere-string plugin add Atmosphere Support to [Spring](http://www.springsource.org/). The easiest way to get started with that module is to look at out samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/spring-websocket) or [download](http://search.maven.org/#search|ga|1|atmosphere%20spring). The are also many other way (just Google Atmosphere + Spring)
 
 ### Guice
 The atmosphere-guice plugin allows the use of Google [Guice](http://code.google.com/p/google-guice/) with Atmosphere. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/chat-guice/src/main/java/org/atmosphere/samples/guice) or [download](http://search.maven.org/#search|ga|1|atmosphere%20guice)
@@ -27,8 +45,8 @@ The atmosphere-xmpp plugin allows the use of the [XMPP](http://en.wikipedia.org/
 ### JAXRS 2
 The The atmosphere-jaxrs2 allows the use of the upcoming JAX RS 2 Sepcification. The work in progress JAX-RS 2.0 specification introduces a new async API (which strangely looks like Atmosphere’s own API ;-) ). Atmosphere supports the new Suspend annotation and the ExecutionContext class. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jaxrs2-chat/src/main/java/org/atmosphere/samples/chat/jersey/Jaxrs2Chat.java) or [download](http://search.maven.org/#search|ga|1|atmosphere%20jaxrs) 
 
-## Jetty Early WebSocket Implementation
+### Jetty Early WebSocket Implementation
 This module add Atmosphere WebSockets support to early Jetty WebSocket implementation (Jetty version 7.2 and lower). [info](http://groups.google.com/group/atmosphere-framework/browse_thread/thread/72602326d6fe436b) [download](http://search.maven.org/#search|ga|1|atmosphere%20jetty)
 
-## WebLogic 11 and lower support
+### WebLogic 11 and lower support
 This module adds Atmosphere supports to WebLogic early version. [info](http://groups.google.com/group/atmosphere-framework/browse_thread/thread/b01bf9acb47a015a) [download](http://search.maven.org/#search|ga|1|atmosphere%20weblogic)
