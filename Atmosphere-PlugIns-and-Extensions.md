@@ -17,6 +17,9 @@ The [Scalatra](http://www.scalatra.org/) framework supports Atmosphere. As [simp
 ### PrimesFaces
 Not natively supported, but easy to integrate with [PrimeFaces](http://ovaraksin.blogspot.ca/2011/09/atmosphere-and-jsf-are-good-friends.html)
 
+### jQuery-socket
+The [jQuery-Socket](https://github.com/flowersinthesand/jquery-socket) javascript library supports Atmosphere. See there [samples](https://github.com/flowersinthesand/jquery-socket/wiki/Sample) page for more information.
+
 ## Atmosphere PlugIns 
 ### GWT
 The atmosphere-gwt plugin add Atmosphere support to GWT. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-demo) or [download](http://search.maven.org/#search|ga|1|atmosphere%20gwt)
