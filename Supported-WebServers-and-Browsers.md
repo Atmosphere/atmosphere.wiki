@@ -215,4 +215,120 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
     </tr>
 </table>
 
+## Supported Browsers
+The current list of Browsers have been tested with Atmosphere.
 
+<table width=100% height=100%>
+    <tr>
+        <td>Browser</td>
+        <td>Version</td>
+        <td>WebSockets</td>
+        <td>Long-Polling</td>
+        <td>Http Streaming</td>
+        <td>JSONP</td>
+    </tr>
+    <tr>
+        <td>Firefox</td>
+        <td>3.x to 8.x</td>
+        <td></td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Firefox</td>
+        <td>9.x to 11.x</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Chrome</td>
+        <td>12.x and lower</td>
+        <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Chrome</td>
+        <td>13.x and higher</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Internet Explorer</td>
+        <td>6x to 9.x</td>
+        <td></td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Internet Explorer</td>
+        <td>10.x</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Opera</td>
+        <td>10.x and lower</td>
+        <td> </td>
+        <td>X</td>
+        <td> </td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Opera</td>
+        <td>11.x</td>
+        <td>X</td>
+        <td>X</td>
+        <td> </td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Safari</td>
+        <td>4.x</td>
+        <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Safari</td>
+        <td>5.x</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Android</td>
+        <td>2.x and up</td>
+        <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Safari (iOS</td>
+        <td>1.x to 4.x</td>
+        <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Safari (iOS)</td>
+        <td>5.x</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+</table>
