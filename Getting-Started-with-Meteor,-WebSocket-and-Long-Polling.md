@@ -1,29 +1,78 @@
-This document describes how to get started with the Atmosphere Framework. This document will demonstrates how to use [atmosphere.js](https://github.com/Atmosphere/atmosphere/blob/master/modules/jquery/src/main/webapp/jquery/jquery.atmosphere.js#L27) client and the Meteor extension point. If you aren't planning to use the Meteor extension, see Getting started with [Atmosphere Jersey](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket), [Meteor]() or [WebSocketProtocol]() documents. 
+This document describes how to get started with the Atmosphere Framework. This document will demonstrates how to use [atmosphere.js](https://github.com/Atmosphere/atmosphere/blob/master/modules/jquery/src/main/webapp/jquery/jquery.atmosphere.js#L27) client and the Meteor extension point. If you aren't planning to use the Meteor extension, see Getting started with [Atmosphere Jersey](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket), [AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler%2C-WebSocket-and-Long-Polling/) or [WebSocketProtocol]() documents. 
 
 ## Prerequisites
 An Atmosphere application use the .war format and can be deployed anywhere .war are supported (ex: Tomcat, Jetty, GlassFish). For this tutorial it is assumed you already worked with Maven. If you want to use WebSockets, make sure you deploy the application using Tomcat 7.0.27, GlassFish 3.1.2 or Jetty 7.5.1 or an higher version of those WebServer.
 
 ## Building a WebSockets Chat Application
 ### Server side
-Let's build a really simple chat to demonstrate how simple the Atmosphere Framework is. All we need to do is to write an implementation of [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html)
+Let's build a really simple chat to demonstrate how simple the Atmosphere Framework is. All we need to do is to write create of [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) from our Servlet
 
 ```java
-
+  1 import org.atmosphere.cpr.AtmosphereResourceEventListenerAdapter;
+  2 import org.atmosphere.cpr.BroadcasterFactory;
+  3 import org.atmosphere.cpr.DefaultBroadcaster;
+  4 import org.atmosphere.cpr.Meteor;
+  5 
+  6 import javax.servlet.http.HttpServlet;
+  7 import javax.servlet.http.HttpServletRequest;
+  8 import javax.servlet.http.HttpServletResponse;
+  9 import java.io.IOException;
+ 10 import java.util.Date;
+ 11 
+ 12 import static org.atmosphere.cpr.AtmosphereResource.TRANSPORT.LONG_POLLING;
+ 13 
+ 14 public class MeteorChat extends HttpServlet {
+ 15 
+ 16     @Override
+ 17     public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException {
+ 18         Meteor m = Meteor.build(req).addListener(new AtmosphereResourceEventListenerAdapter());
+ 19         
+ 20         m.resumeOnBroadcast(m.transport() == LONG_POLLING ? true : false).suspend(-1);
+ 21     }   
+ 22     
+ 23     @Override
+ 24     public void doPost(HttpServletRequest req, HttpServletResponse res) throws IOException {
+ 25         String body = req.getReader().readLine().trim();
+ 26         // Simple JSON -- Use Jackson for more complex structure
+ 27         // Message looks like { "author" : "foo", "message" : "bar" }
+ 28         String author = body.substring(body.indexOf(":") + 2, body.indexOf(",") - 1);
+ 29         String message = body.substring(body.lastIndexOf(":") + 2, body.length() - 2);
+ 28         String author = body.substring(body.indexOf(":") + 2, body.indexOf(",") - 1);
+ 29         String message = body.substring(body.lastIndexOf(":") + 2, body.length() - 2);
+ 30
+ 31         BroadcasterFactory.getDefault().lookup(DefaultBroadcaster.class, "/*").
+ 32             broadcast(new Data(author, message).toString());
+ 33     }
+ 34 
+ 35     private final static class Data {
+ 36 
+ 37         private final String text;
+ 38         private final String author;
+ 39 
+ 40         public Data(String author, String text) {
+ 41             this.author = author;
+ 42             this.text = text;
+ 43         }
+ 44 
+ 45         public String toString() {
+ 46             return "{ \"text\" : \"" + text + "\",
+ 47                 \"author\" : \"" + author + "\" , \"time\" : " + new Date().getTime() + "}";
+ 46         }
+ 48     }
+ 49 }
 ```
 
 Line by line explanation:
 
-**Line 20** : One of the main concept of the Atmosphere Framework is an AtmosphereResource. An AtmosphereResource represents a suspended connection (or live connection) between the client and the server. An AtmosphereResource is what needed to suspend/resume and broadcast events. [AtmosphereResource.suspend](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#suspend()) is used to tell the framework to suspend the connection, or, in other word, to not commit the response and let the connection open for write operation. Suspending a connection with HTTP means leaving not writing back anything where with WebSockets it means execute the handshake operation and let the connection open. Here we are telling Atmosphere to suspend the connection indefinitely (no times out). 
+**Line 18** : Here we just create a Meteor based on the HttpServletRequest, and add a event listeners that will be invoked when the connection gets suspended, resumed, disconnected or when a event gets broadcasted.
 
-**Line 23** : Use a [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html) to broadcast (or publish) the request's body to all suspended connections. 
+**Line 20** : One of the main concept of the Atmosphere Framework is a Meteor. A Meteor represents a suspended connection (or live connection) between the client and the server. A Meteor is what needed to suspend/resume and broadcast events. [Meteor.suspend](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html#suspend(long, java.util.concurrent.TimeUnit)) is used to tell the framework to suspend the connection, or, in other word, to not commit the response and let the connection open for write operation. Suspending a connection with HTTP means leaving not writing back anything where with WebSockets it means execute the handshake operation and let the connection open. Here we also use [resumeOnBroadcast](resumeOnBroadcast) which will tell the framework to resume the connection after the first event gets broadcasted. We use that API to transparently support Long-Polling and WebSocket transport. The connection will be resumed only if Long-Polling is used.
 
-**Line 32** : If the AtmosphereResource is suspended, which means a live connection between the client and the server, we write the [AtmosphereResourceEvent#getMessage](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEvent.html#getMessage()). The message was originally sent by the broadcast operation (line 23). 
-
-**Line 41** : Depending on the [transport]() used, we invoke the [AtmosphereResource.resume](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#resume()) for transport Long-Polling and JSONP, flush the bytes for transport Streaming and do nothing for WebSocket.
+**Line 31** : Use a [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html) to broadcast (or publish) the request's body to all suspended connections. 
 
 The sequence of events for the Chat application looks like
-  1. The client send a GET request to the server. The request will be delivered to line 20 and the connection suspended.
-  2. The client send a POST request with a message. The request will be delivered to line 23 and the chat message will be delivered to all suspended connections.  Let's now build the client side
+  1. The client send a GET request to the server. The request will be delivered to line 18 and the connection suspended.
+  2. The client send a POST request with a message. The request will be delivered to line 25 and the chat message will be delivered to all suspended connections.  Let's now build the client side
 
 ### Client side
 For the client we are using the atmosphere.js jQuery plugin. The javascript looks like
@@ -119,4 +168,4 @@ Line by line explanation:
 Note that you **don't** have to care if WebSocket is supported or not. Both client and server will negotiate the best transport (e.g fallback to long-polling) and transparently used it.
 
 ## That's all
-You can look at the entire application [here](https://github.com/Atmosphere/atmosphere/tree/master/samples/chat) or download it from [here](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-chat%22)
+You can look at the entire application [here](https://github.com/Atmosphere/atmosphere/tree/master/samples/meteor-chat) or download it from [here](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-meteor-chat%22)
