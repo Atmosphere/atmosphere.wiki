@@ -1,4 +1,4 @@
-This document describes how to get started with the Atmosphere Framework. This document will demonstrates how to use [atmosphere.js](https://github.com/Atmosphere/atmosphere/blob/master/modules/jquery/src/main/webapp/jquery/jquery.atmosphere.js#L27) client and the Atmosphere Jersey extension point. If you aren't planning to use the Jersey extension, see Getting started with [AtmosphereHandler](), [Meteor]() or [WebSocketProtocol]() documents. 
+This document describes how to get started with the Atmosphere Framework. This document will demonstrates how to use [atmosphere.js](https://github.com/Atmosphere/atmosphere/blob/master/modules/jquery/src/main/webapp/jquery/jquery.atmosphere.js#L27) client and the Atmosphere Jersey extension point. If you aren't planning to use the Jersey extension, see Getting started with [AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling), [Meteor](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling) or [WebSocketProtocol]() documents. 
 
 ## Prerequisites
 An Atmosphere application use the .war format and can be deployed anywhere .war are supported (ex: Tomcat, Jetty, GlassFish). For this tutorial it is assumed you already worked with Maven. Experience with JAX RS/Jersey Framework is also recommended. If you want to use WebSocket, make sure you deploy the application using Tomcat 7.0.27, GlassFish 3.1.2 or Jetty 7.5.1 or an higher version of those WebServer.
@@ -144,4 +144,3 @@ Note that you **don't** have to care if WebSocket is supported or not. Both clie
 
 ## That's all
 You can look at the entire application [here](https://github.com/Atmosphere/atmosphere/tree/master/samples/rest-chat) or download it from [here](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-rest-chat%22)
-
