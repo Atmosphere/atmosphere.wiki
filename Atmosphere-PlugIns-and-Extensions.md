@@ -1,4 +1,7 @@
 ## External PlugIns
+### Netty Framework
+The Netty Framework can runs Atmosphere natively. Check the [NettoSphere](https://github.com/Atmosphere/nettosphere) pages for more information.
+
 ### Wicket
 The [Apache Wicket](http://wicket.apache.org/) framework supports Atmosphere. There is a work in progress [official integration](http://apache-wicket.1842946.n4.nabble.com/Wicket-Atmosphere-integration-td4527983.html) and also a simple [sample](http://search.maven.org/#search|ga|1|atmosphere%20wicket) that ship with Atmosphere.
 
