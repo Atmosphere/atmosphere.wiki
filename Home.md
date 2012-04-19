@@ -22,7 +22,8 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 * [Atmosphere Framework Concepts](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-Framework-Concepts)
 * [Atmosphere Framework Developer Guide]()
 
-## Other Frameworks 
+## External Documentation 
+* [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
 * [jquery-socket and Atmosphere](https://github.com/flowersinthesand/jquery-socket/wiki/Sample)
 * [Spring, WebSocket and Atmosphere](https://github.com/ghillert/atmosphere-spring-web-mvc)
 
