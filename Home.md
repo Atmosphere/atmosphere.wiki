@@ -1,5 +1,8 @@
 The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 
+## Tutorial
+* [atmosphere.js, Jersey, WebSockets and Long-Polling](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
+
 ## News
 * [Migrating Atmosphere 0.x to 0.9](https://github.com/Atmosphere/atmosphere/wiki/Migrating-your-Atmosphere-0.x-to-0.9-new-API)
 * [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
