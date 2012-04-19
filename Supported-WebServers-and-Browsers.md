@@ -316,7 +316,7 @@ The current list of Browsers have been tested with Atmosphere.
         <td>X</td>
     </tr>
     <tr>
-        <td>Safari (iOS</td>
+        <td>Safari (iOS)</td>
         <td>1.x to 4.x</td>
         <td> </td>
         <td>X</td>
