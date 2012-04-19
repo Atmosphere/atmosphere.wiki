@@ -1,5 +1,7 @@
 ##Supported Servers
 
+The following table describes what Atmosphere supports. Currently Atmosphere can emulate Comet when native Comet support is not available (Websocket emulation is not yet supported).
+
 <table width=100% height=100%>
     <tr>
         <td>Servers</td>
