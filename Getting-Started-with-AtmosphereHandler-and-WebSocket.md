@@ -1,53 +1,103 @@
 This document describes how to get started with the Atmosphere Framework. This document will demonstrates how to use [atmosphere.js](https://github.com/Atmosphere/atmosphere/blob/master/modules/jquery/src/main/webapp/jquery/jquery.atmosphere.js#L27) client and the AtmosphereHandler extension point. If you aren't planning to use the Jersey extension, see Getting started with [Atmosphere Jersey](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket), [Meteor]() or [WebSocketProtocol]() documents. 
 
 ## Prerequisites
-An Atmosphere application use the .war format and can be deployed anywhere .war are supported (ex: Tomcat, Jetty, GlassFish). For this tutorial it is assumed you already worked with Maven. Experience with JAX RS/Jersey Framework is also recommended. If you want to use WebSocket, make sure you deploy the application using Tomcat 7.0.27, GlassFish 3.1.2 or Jetty 7.5.1 or an higher version of those WebServer.
+An Atmosphere application use the .war format and can be deployed anywhere .war are supported (ex: Tomcat, Jetty, GlassFish). For this tutorial it is assumed you already worked with Maven. If you want to use WebSockets, make sure you deploy the application using Tomcat 7.0.27, GlassFish 3.1.2 or Jetty 7.5.1 or an higher version of those WebServer.
 
-## Building a WebSocket Chat Application
+## Building a WebSockets Chat Application
 ### Server side
-Let's build a really simple chat to demonstrate how simple the Atmosphere Framework is. A Chat Resource will looks like
+Let's build a really simple chat to demonstrate how simple the Atmosphere Framework is. All we need to do is to write an implementation of [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html)
 
 ```java
-  1     import org.atmosphere.annotation.Broadcast;
-  2     import org.atmosphere.annotation.Suspend;
-  3     
-  4     import javax.ws.rs.GET;
-  5     import javax.ws.rs.POST;
-  6     import javax.ws.rs.Path;
-  7     import javax.ws.rs.Produces;
-  8     
-  9     @Path("/")
- 10     @Produces("application/json")
- 11     public class ResourceChat {
- 12     
- 13         @Suspend
- 14         @GET
- 15         public String suspend() {
- 16             return "";
- 17         }   
- 18         
- 19         @Broadcast(writeEntity = false)
- 20         @POST
- 21         public Response broadcast(Message message) {
- 22             return new Response(message.author, message.message);
- 23         }   
- 24         
- 25     }
+  1 import org.atmosphere.cpr.AtmosphereHandler;
+  2 import org.atmosphere.cpr.AtmosphereRequest;
+  3 import org.atmosphere.cpr.AtmosphereResource;
+  4 import org.atmosphere.cpr.AtmosphereResourceEvent;
+  5 import org.atmosphere.cpr.AtmosphereResponse;
+  6 
+  7 import java.io.IOException;
+  8 import java.util.Date;
+  9 
+ 10 public class ChatAtmosphereHandler implements AtmosphereHandler {
+ 11 
+ 12     @Override
+ 13     public void onRequest(AtmosphereResource r) throws IOException {
+ 14     
+ 15         AtmosphereRequest req = r.getRequest();
+ 16         
+ 17         // First, tell Atmosphere to allow bi-directional communication by suspending.
+ 18         if (req.getMethod().equalsIgnoreCase("GET")) {
+ 19             // We are using HTTP long-polling with an invite timeout
+ 20             r.suspend();
+ 21         // Second, broadcast message to all connected users.
+ 22         } else if (req.getMethod().equalsIgnoreCase("POST")) {
+ 23             r.getBroadcaster().broadcast(req.getReader().readLine().trim());
+ 24         }   
+ 25     }   
+ 26     
+ 27     @Override
+ 28     public void onStateChange(AtmosphereResourceEvent event) throws IOException {
+ 29         AtmosphereResource r = event.getResource();
+ 30         AtmosphereResponse res = r.getResponse();
+ 31         
+ 32         if (r.isSuspended()) {
+ 33             String body = event.getMessage().toString();
+ 34             
+ 35             // Simple JSON -- Use Jackson for more complex structure
+ 36             // Message looks like { "author" : "foo", "message" : "bar" }
+ 37             String author = body.substring(body.indexOf(":") + 2, body.indexOf(",") - 1);
+ 38             String message = body.substring(body.lastIndexOf(":") + 2, body.length() - 2);
+ 39             
+ 40             res.getWriter().write(new Data(author, message).toString());
+ 41             switch (r.transport()) {
+ 42                 case JSONP:
+ 43                 case LONG_POLLING:
+ 44                     event.getResource().resume();
+ 45                     break;
+ 46                 case WEBSOCKET :
+ 47                 case STREAMING:
+ 48                     res.getWriter().flush();
+ 49                     break;
+ 50             }       
+ 51         } else if (!event.isResuming()){
+ 52             event.broadcaster().broadcast(new Data("Someone", "say bye bye!").toString());
+ 53         }   
+ 54     }   
+ 55     
+ 56     @Override
+ 57     public void destroy() {
+ 58     }
+ 59     
+ 60     private final static class Data {
+ 61     
+ 62         private final String text;
+ 63         private final String author;
+ 64         
+ 65         public Data(String author, String text) {
+ 66             this.author = author;
+ 67             this.text = text;
+ 68         }   
+ 69         
+ 70         public String toString() {
+ 71             return "{ \"text\" : \"" + text 
+ 72                   + "\", \"author\" : \"" + author + "\" , \"time\" : " + new Date().getTime() + "}";
+ 73         }   
+ 74     }   
+ 75 }   
 ```
 
 Line by line explanation:
 
-**Line 9**  : The Path annotation is used to tell Jersey to map all the request "/" to this resource. That means a request to  http://127.0.0.1:8080/ will be delivered to that resource (or that class will be executed).
+**Line 20** : One of the main concept of the Atmosphere Framework is an AtmosphereResource. An AtmosphereResource represents a suspended connection (or live connection) between the client and the server. An AtmosphereResource is what needed to suspend/resume and broadcast events. [AtmosphereResource.suspend](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#suspend()) is used to tell the framework to suspend the connection, or, in other word, to not commit the response and let the connection open for write operation. Suspending a connection with HTTP means leaving not writing back anything where with WebSockets it means execute the handshake operation and let the connection open. Here we are telling Atmosphere to suspend the connection indefinitely (no times out). 
 
-**Line 12** : The Atmosphere [@Suspend](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/annotation/Suspend.html) annotation is used to tell the framework to suspend the connection, or, in other word, to not commit the response and let the connection open for write operation. Suspending a connection with HTTP means leaving not writing back anything where with WebSocket it means execute the handshake operation and let the connection open. Here we are telling Atmosphere to suspend the connection indefinitely (no times out). The [connection life cycle]() will be transparently handled by Atmosphere.
+**Line 23** : Use a [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html) to broadcast (or publish) the request's body to all suspended connections. 
 
-**Line 19** : The [@Broadcast](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/annotation/Broadcast.html) is used to tell the framework to [broadcast]() events to the set of suspended connections. The _writeEntity = false_ attribute is used here to tell the framework to not write anything back to the client, and instead let the broadcast operation to do it. The broadcast operation will be handled by a [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html). 
+**Line 32** : If the AtmosphereResource is suspended, which means a live connection between the client and the server, we write the [AtmosphereResourceEvent#getMessage](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEvent.html#getMessage()). The message was originally sent by the broadcast operation (line 23). 
 
-**Line 21** : The [Message](https://github.com/Atmosphere/atmosphere/blob/master/samples/rest-chat/src/main/java/org/atmosphere/samples/chat/jersey/Message.java#L18) and [Response](https://github.com/Atmosphere/atmosphere/blob/master/samples/rest-chat/src/main/java/org/atmosphere/samples/chat/jersey/Response.java#L16) are JSON representation of the bytes received and sent. Jersey will marshal and unmarshall the bytes transparently.
+**Line 41** : Depending on the [transport]() used, we invoke the [AtmosphereResource.resume](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#resume()) for transport Long-Polling and JSONP, flush the bytes for transport Streaming and do nothing for WebSocket.
 
 The sequence of events for the Chat application looks like
-  1. The client send a GET request to the server. The request will be delivered to line 12 (@Suspend) and the connection suspended.
-  2. The client send a POST request with a message. The request will be delivered to line 19 (@Broadcast) and the chat message will be delivered to all suspended connections. Let's now build the client side
+  1. The client send a GET request to the server. The request will be delivered to line 20 and the connection suspended.
+  2. The client send a POST request with a message. The request will be delivered to line 23 and the chat message will be delivered to all suspended connections.  Let's now build the client side
 
 ### Client side
 For the client we are using the atmosphere.js jQuery plugin. The javascript looks like
@@ -143,5 +193,5 @@ Line by line explanation:
 Note that you **don't** have to care if WebSocket is supported or not. Both client and server will negotiate the best transport (e.g fallback to long-polling) and transparently used it.
 
 ## That's all
-You can look at the entire application [here](https://github.com/Atmosphere/atmosphere/tree/master/samples/rest-chat) or download it from [here](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-rest-chat%22)
+You can look at the entire application [here](https://github.com/Atmosphere/atmosphere/tree/master/samples/chat) or download it from [here](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-chat%22)
 
