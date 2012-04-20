@@ -1,0 +1,1 @@
+This document describes how the atmosphere.js client communicate with Atmosphere. 
