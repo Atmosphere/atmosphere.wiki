@@ -19,8 +19,8 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 ## Documentation
 * [Supported WebServers and Browsers](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers)
 * [Atmosphere PlugIns and Extensions](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-PlugIns-and-Extensions)
-* [Atmosphere Framework Concepts](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-Framework-Concepts)
-* [Atmosphere Framework Developer Guide]()
+* [Atmosphere Framework Concepts](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-Framework-Concepts) Work in Progress
+* [Atmosphere Framework Developer Guide]() Work in Progress
 
 ## External Documentation 
 * [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
