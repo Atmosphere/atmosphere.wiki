@@ -71,7 +71,7 @@ request.data = request.webSocketPathDelimiter + _request.webSocketUrl + request.
 #### **webSocketPathDelimiter** [default = '@@]
 The token delimiter used to wrap request.data when websockets messages are sent. This value is used with the webSocketUrl attribute.
 #### **enableXDR** [default = 'false']
-Enable CORS [Cross Origin Resource Charing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) 
+Enable CORS [Cross Origin Resource Sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing). 
 #### **rewriteURL** [default = 'false']
 When _enableXDR_ is set to true, the _rewriteURL_ will be used to decide if the JSESSION_ID cookie be send to the remote server. 
 #### **attachHeadersAsQueryString** [default = 'true']
