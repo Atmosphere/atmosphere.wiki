@@ -103,7 +103,7 @@ The sequence of events for the Chat application looks like
   2. The client send a POST request with a message. The request will be delivered to line 23 and the chat message will be delivered to all suspended connections.  Let's now build the client side
 
 ### Client side
-For the client we are using the atmosphere.js jQuery plugin. The javascript looks like
+For the client we are using the [atmosphere.js](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API) jQuery plugin. The javascript looks like
 
 ```javascript
  10     var socket = $.atmosphere;
