@@ -23,6 +23,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>Jetty</td>
@@ -30,6 +31,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td></td>
         <td></td>
         <td></td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -43,10 +45,12 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>Jetty</td>
         <td>7.x</td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -63,6 +67,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>GlassFish</td>
@@ -70,6 +75,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td> </td>
         <td> </td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -83,10 +89,12 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>GlassFish</td>
         <td>3.1.2</td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -103,6 +111,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>Tomcat</td>
@@ -110,6 +119,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td> </td>
         <td> </td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -123,10 +133,12 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>Tomcat</td>
         <td>7.0.27 and up</td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -143,6 +155,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>JBoss</td>
@@ -150,6 +163,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td> </td>
         <td> </td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -163,6 +177,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>WebLogic</td>
@@ -173,13 +188,15 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>WebLogic</td>
-        <td>11.x</td>
+        <td>11.x and Up</td>
         <td>X</td>
         <td> </td>
         <td> </td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -190,6 +207,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td> </td>
         <td> </td>
         <td> </td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -213,6 +231,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>WebSphere</td>
@@ -220,6 +239,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td> </td>
         <td> </td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -237,6 +257,7 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>Long-Polling</td>
         <td>Http Streaming</td>
         <td>JSONP</td>
+        <td>Server Side Events</td>
     </tr>
     <tr>
         <td>Firefox</td>
@@ -248,7 +269,8 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
     </tr>
     <tr>
         <td>Firefox</td>
-        <td>9.x to 11.x</td>
+        <td>9.x to 12.x</td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -261,10 +283,12 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>Chrome</td>
         <td>13.x and higher</td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -277,6 +301,7 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td> </td>
     </tr>
     <tr>
         <td>Internet Explorer</td>
@@ -285,6 +310,7 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td> </td>
     </tr>
     <tr>
         <td>Opera</td>
@@ -292,6 +318,7 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td> </td>
         <td>X</td>
         <td> </td>
+        <td>X</td>
         <td>X</td>
     </tr>
     <tr>
@@ -301,6 +328,7 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>X</td>
         <td> </td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>Safari</td>
@@ -309,10 +337,12 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td>X</td>
     </tr>
     <tr>
         <td>Safari</td>
         <td>5.x</td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -325,6 +355,7 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td> </td>
     </tr>
     <tr>
         <td>Safari (iOS)</td>
@@ -333,6 +364,7 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td> </td>
     </tr>
     <tr>
         <td>Safari (iOS)</td>
@@ -341,5 +373,6 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td> </td>
     </tr>
 </table>
