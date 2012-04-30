@@ -1,8 +1,8 @@
 The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 
 ## <font color="green">API</font>
-* [Javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
-* [jQuery.atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
+* Service Side: [Javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
+* Client Side: [jQuery.atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
 
 ## <font color="green">Must Read</font>
 * [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
