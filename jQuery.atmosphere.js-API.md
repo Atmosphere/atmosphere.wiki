@@ -14,14 +14,14 @@ subSocket.push(data);
 
 ***
 
-## jQuery.atmosphere
+## <font color="green">jQuery.atmosphere</font>
 The first steps when writing client side application with Atmosphere is to get a reference to the main Atmosphere's client object
 
 ```javascript
 var socket = $.atmosphere() 
 ```
 
-## jQuery.atmopshere.AtmosphereRequest
+## <font color="green">jQuery.atmopshere.AtmosphereRequest</font>
 
 ```javascript
 var request = new $.atmosphere.AtmosphereRequest();
@@ -31,8 +31,7 @@ or
 ```javascript
 var request = **{options}**
 ```
-### Available Options
-### Attributes
+### <font color="blue">Attributes</font>
 #### **url** [default = '']
 The URL to connect. URL must always starts with _http://_ or _https://_
 #### **connectTimeout** [default = -1]
@@ -83,12 +82,12 @@ True when user credentials are to be included in a cross-origin request. False w
 #### **trackMessageLength** [default = 'false']
 Track the size of the received request. This attribute must be used with the help of the Atmosphere's Server Side components called [TrackMessageSizeFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/TrackMessageSizeFilter.html). When used, the server will use the following protocol when sending messages back to the client
 ```
-<message-length> <message-delimiter> message <message-delimiter> 
+<message-length><message-delimiter> message <message-delimiter> 
 ```
 This attribute is useful when your server side component send large chunked message. Using the trackMessageLength, the client will make sure the message has been fully received before invoking the callback. If not set, the callback might be invoked with partial message.
 #### **messageDelimiter** [default = '|']
 The token that delimit the message when the _trackMessageLength_ attribute is used.
-### Functions
+### <font color="blue">Functions</font>
 #### **callback(AtmosphereResponse)** [default = null] 
 A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
 ```javascript
@@ -109,10 +108,8 @@ Invoked when the client reconnect to the server
 #### **onMessagePublished**(AtmosphereRequest, AtmosphereResponse)
 Invoked when the request.transport value is polling and a response was sent back by the server.
 
-## AtmosphereResponse
+## <font color="green">AtmosphereResponse</font>
 The AtmosphereResponse which gets passed to AtmosphereRequest's function is defined as
-
-### Attributes
 #### **status** [default = '200']
 The HTTP response's status code
 #### **responseBody** [default = '']
@@ -128,7 +125,7 @@ The error's message when an unexpected error occurs.
 #### **request** [default = null]
 The AtmosphereRequest that initiated the response.
 
-## Atmosphere's Main Method
+## <font color="green">Atmosphere's Main Method</font>
 The available method when doing
 ```javascript
 var socket = $.atmosphere() 
@@ -142,7 +139,7 @@ Same as push(AtmosphereRequest), but by only passing data using {}
 ### **close()**
 Close the connection.
 
-## Example
+## <font color="green">Example</font>
 ### Creating an AtmosphereRequest
 #### Configuring attributes.
 ```javascript
