@@ -1,8 +1,8 @@
 The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 
 ## <font color="green">API</font>
-* Service Side: [javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
-                [atmosphere.xml and web.xml configuration]()
+* Server Side: [javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
+* Server Side: [atmosphere.xml and web.xml configuration](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml)
 * Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
 
 ## <font color="green">Must Read</font>
