@@ -76,7 +76,7 @@ The WebSocket API to use. As an example, you can use [Flash WebSocket](https://g
 #### **webSocketUrl** [default = null]
 The webSocketUrl appended to the request.data when defined. This is useful if the Atmosphere Server Side Component is using a custom implementation of [WebSocketProtocol](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProtocol.html) implementation and will be appended to WebSocket messages send to the server. The message will looks like:
 ```javascript
-request.data = request.webSocketPathDelimiter + _request.webSocketUrl + request.webSocketPathDelimiter + request.data;
+data = webSocketPathDelimiter + webSocketUrl + webSocketPathDelimiter + data;
 ```
 #### **webSocketPathDelimiter** [default = '@@]
 The token delimiter used to wrap request.data when websockets messages are sent. This value is used with the webSocketUrl attribute.
