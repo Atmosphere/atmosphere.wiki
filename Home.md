@@ -1,6 +1,6 @@
 The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 
-## API
+## <font color="green">API</font>
 * [Javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
 * [jQuery.atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
 
