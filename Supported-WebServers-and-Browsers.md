@@ -12,6 +12,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>Long-Polling</td>
         <td>Http Streaming</td>
         <td>JSONP</td>
+        <td>Server Side Events</td>
     </tr>
     <tr>
         <td>Netty</td>
