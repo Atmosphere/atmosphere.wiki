@@ -13,13 +13,23 @@ subSocket.push(data);
 ```
 
 ***
-
-## <font color="green">jQuery.atmosphere</font>
+## <font color="green">Atmosphere.js Main Method</font>
 The first steps when writing client side application with Atmosphere is to get a reference to the main Atmosphere's client object
 
+The available method when doing
 ```javascript
 var socket = $.atmosphere() 
 ```
+are
+### **subscribe**(AtmosphereRequest)
+Subscribe or connect to the remote server. The request's transport will be used. if the transport is not supported by the client or server, the _request.fallbackTransport_ will be used. See [this page](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) for the list of supported by browsers and servers
+### **push(AtmosphereRequest)**
+Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is polling, long-polling, streaming, jsonp or sse. The same connection will be reused if transport is websocket.
+### **push(data)**
+Same as push(AtmosphereRequest), but by only passing data using {}
+### **close()**
+Close the connection.
+
 
 ## <font color="green">jQuery.atmopshere.AtmosphereRequest</font>
 
@@ -124,20 +134,6 @@ The transport used between the client and the server. Value are _polling_, _long
 The error's message when an unexpected error occurs.
 #### **request** [default = null]
 The AtmosphereRequest that initiated the response.
-
-## <font color="green">Atmosphere's Main Method</font>
-The available method when doing
-```javascript
-var socket = $.atmosphere() 
-```
-### **subscribe**(AtmosphereRequest)
-Subscribe or connect to the remote server. The request's transport will be used. if the transport is not supported by the client or server, the _request.fallbackTransport_ will be used. See [this page](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) for the list of supported by browsers and servers
-### **push(AtmosphereRequest)**
-Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is polling, long-polling, streaming, jsonp or sse. The same connection will be reused if transport is websocket.
-### **push(data)**
-Same as push(AtmosphereRequest), but by only passing data using {}
-### **close()**
-Close the connection.
 
 ## <font color="green">Example</font>
 ### Creating an AtmosphereRequest
