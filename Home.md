@@ -1,5 +1,9 @@
 The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 
+## API
+* [Javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
+* [jQuery.atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
+
 ## Must Read
 * [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
 
@@ -11,10 +15,6 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 ## News
 * [Migrating Atmosphere 0.x to 0.9](https://github.com/Atmosphere/atmosphere/wiki/Migrating-your-Atmosphere-0.x-to-0.9-new-API)
 * [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
-
-## API
-* [Javadoc](http://atmosphere.github.com/atmosphere/apidocs/)
-* [jQuery.atmosphere.js API]()
 
 ## Documentation
 * [Supported WebServers and Browsers](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers)
