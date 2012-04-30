@@ -1,13 +1,13 @@
 The jQuery.atmosphere.js client supports maybe features. This document describes all the features and how to use it.
 
-### jQuery.atmopshere
+## jQuery.atmopshere
 The first steps when writing client side application with Atmosphere is to get a reference to the main Atmosphere's client object
 
 ```javascript
 var socket = $.atmosphere() 
 ```
 
-### jQuery.atmopshere.AtmosphereRequest
+## jQuery.atmopshere.AtmosphereRequest
 The next step is to create the request object that will be used to subscribe (or connect) to the Atmosphere's server side component. The AtmosphereRequest object is defined as:
 
 ```javascript
@@ -19,8 +19,11 @@ or
 var request = **{options}**
 ```
 ### Available Options
+### Attributes
 #### url [default = '']
 The URL to connect. URL must always starts with _http://_ or _https://_
+#### connectTimeout [default = -1]
+The connect timeout. If the client fail to connect, the _fallbackTransport_ will be used.
 #### timeout [default = 300000]
 The maximum time a connection stay opened when no message (or event) are sent or received.
 #### method [default = 'GET']
@@ -29,15 +32,6 @@ The HTTP method to use.
 A list of headers to send
 #### contentType [default = '']
 The request's content-type
-#### callback [default = null] 
-A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
-```javascript
- function(jQuery.atmosphere.AtmosphereRequest.Response) {
- }
-```
-The callback will be invoked every time the request's life cycle events. See jQuery.atmosphere.AtmosphereRequest.response.state for a list of life cycle events. It is recommended to use the specific function's callback instead of this request's options: see request.onOpen, request.onClose, request.onMessage etc. for more details.
-#### url [default = ''] 
-The request URL
 #### data [default = ''] 
 The request body (required when doing a POST or PUT)
 #### suspend [default = 'true'] 
@@ -49,9 +43,9 @@ When the streaming transport is used, the maximum size of the body received. Onc
 #### logLevel [default = 'info'] 
 The log level. Value allowed are 'info', 'debug' and 'error'
 #### transport [default = 'long-polling'] 
-The transport Atmosphere will use between the client and server. Allowed value are **long-polling**, **streaming**, **jsonp**, **sse** and **websocket**
+The transport Atmosphere will use between the client and server. Allowed value are **polling**,**long-polling**, **streaming**, **jsonp**, **sse** and **websocket**
 #### fallbackTransport [default = 'streaming'] 
-If either the client or server isn't able to support the selected 'transport', the fallback value will be used. Allowed value are **long-polling**, **streaming**, **jsonp**, **sse** and **websocket**
+If either the client or server isn't able to support the selected 'transport', the fallback value will be used. Allowed value are **polling**, **long-polling**, **streaming**, **jsonp**, **sse** and **websocket**
 #### fallbackMethod [default = 'GET']
 Used when the fallbackTransport gets used.
 #### webSocketImpl [default = null]
@@ -64,9 +58,9 @@ request.data = request.webSocketPathDelimiter + _request.webSocketUrl + request.
 #### webSocketPathDelimiter [default = '@@]
 The token delimiter used to wrap request.data when websockets messages are sent. This value is used with the webSocketUrl attribute.
 #### enableXDR [default = 'false']
-Enable CORS (Cross Origin Resource Charing)[http://en.wikipedia.org/wiki/Cross-origin_resource_sharing] 
+Enable CORS [Cross Origin Resource Charing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) 
 #### rewriteURL [default = 'false']
-When enableXDR is set to true, the rewriteURL will be used to decide if the JSESSION_ID cookie be send to the remote server. 
+When _enableXDR_ is set to true, the _rewriteURL_ will be used to decide if the JSESSION_ID cookie be send to the remote server. 
 #### attachHeadersAsQueryString [default = 'true']
 Pass all headers as query string. Some browser only support the GET method with some transport and prevent setting headers. As an example, the WebSocket API doesn't allow setting headers, and instead the headers will be passed as a query string. See this [class](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/HeaderConfig.html) for the list of supported headers.
 #### executeCallbackBeforeReconnect [default = 'false']
@@ -74,11 +68,54 @@ Execute the request's callback before or after reconnecting again to the server.
 #### withCredentials [default = 'false']
 True when user credentials are to be included in a cross-origin request. False when they are to be excluded in a cross-origin request and when cookies are to be ignored in its response. 
 #### trackMessageLength [default = 'false']
-Track the size of the received request. This attribute must be used with the help of the Atmosphere's Server Side components called TrackMessageSizeFilter(http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/TrackMessageSizeFilter.html). When used, the server will use the following protocol when sending messages back to the client
+Track the size of the received request. This attribute must be used with the help of the Atmosphere's Server Side components called [TrackMessageSizeFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/TrackMessageSizeFilter.html). When used, the server will use the following protocol when sending messages back to the client
 ```
-    <message-length> <message-delimiter> message <message-delimiter> 
+<message-length> <message-delimiter> message <message-delimiter> 
 ```
 This attribute is useful when your server side component send large chunked message. Using the trackMessageLength, the client will make sure the message has been fully received before invoking the callback. If not set, the callback might be invoked with partial message.
+#### messageDelimiter [default = '|']
+The token that delimit the message when the _trackMessageLength_ attribute is used.
+### Functions
+#### callback( [default = null] 
+A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
+```javascript
+ function(AtmosphereResponse) {
+ }
+```
+The callback will be invoked every time the request's life cycle events. See _AtmosphereResponse.state_ for a list of life cycle events. It is recommended to use the specific function's callback instead of this request's options: see request.onOpen, request.onClose, request.onMessage etc. for more details.
+#### onOpen(AtmosphereResponse)
+Invoked when the connection gets opened. 
+#### onClose(AtmosphereResponse)
+Invoked when the connection gets closed
+#### onMessage(AtmosphereResponse)
+Invoked when a message gets delivered
+#### onError(AtmosphereResponse)
+Invoked when an unexpected error occurs
+#### onReconnect(AtmosphereRequest, AtmosphereResponse)
+Invoked when the client reconnect to the server
+#### onMessagePublished(AtmosphereRequest, AtmosphereResponse)
+Invoked when the request.transport value is polling and a response was sent back by the server.
+
+## AtmosphereResponse
+The AtmosphereResponse which gets passed to AtmosphereRequest's function is defined as
+
+### Attributes
+#### status [default = '200']
+The HTTP response's status code
+#### responseBody [default = '']
+The response's body
+#### headers [default = []]
+An array of response's headers.
+#### state [default = 'messageReceived']
+Indicate the response state. Value can be _messageReceived_, _messagePublished_, _opening_, _re-opening_, _closed_, _error_
+#### transport [default = 'polling']
+The transport used between the client and the server. Value are _polling_, _long-polling_, _streaming_, _websocket_, _jsonp_, _sse_.
+#### error [default = null]
+The error's message when an unexpected error occurs.
+#### request [default = null]
+The AtmosphereRequest that initiated the response.
+
+
 
 
 
