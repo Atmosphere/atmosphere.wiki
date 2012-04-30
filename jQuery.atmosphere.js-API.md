@@ -25,7 +25,7 @@ are
 ### **subscribe**(AtmosphereRequest)
 Subscribe or connect to the remote server. The request's transport will be used. if the transport is not supported by the client or server, the _request.fallbackTransport_ will be used. See [this page](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) for the list of supported by browsers and servers
 ### **push(AtmosphereRequest)**
-Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is polling, long-polling, streaming, jsonp or sse. The same connection will be reused if transport is websocket.
+Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is <font color="green">polling, long-polling, streaming, jsonp or sse</font>. The same connection will be reused if transport is websocket.
 ### **push(data)**
 Same as push(AtmosphereRequest), but by only passing data using {}
 ### **close()**
@@ -66,7 +66,7 @@ When the streaming transport is used, the maximum size of the body received. Onc
 #### **logLevel** [default = 'info'] 
 The log level. Value allowed are 'info', 'debug' and 'error'
 #### **transport** [default = 'long-polling'] 
-The transport Atmosphere will use between the client and server. Allowed value are **polling**,**long-polling**, **streaming**, **jsonp**, **sse** and **websocket**
+The transport Atmosphere will use between the client and server. Allowed value are <font color="green">**polling**,**long-polling**, **streaming**, **jsonp**, **sse** and **websocket**</font>
 #### **fallbackTransport** [default = 'streaming'] 
 If either the client or server isn't able to support the selected 'transport', the fallback value will be used. Allowed value are **polling**, **long-polling**, **streaming**, **jsonp**, **sse** and **websocket**
 #### **fallbackMethod** [default = 'GET']
@@ -128,7 +128,7 @@ The response's body
 #### **headers** [default = []]
 An array of response's headers.
 #### **state** [default = 'messageReceived']
-Indicate the response state. Value can be _messageReceived_, _messagePublished_, _opening_, _re-opening_, _closed_, _error_
+Indicate the response state. Value can be <font color="green">_messageReceived_, _messagePublished_, _opening_, _re-opening_, _closed_, _error_</font>
 #### **transport** [default = 'polling']
 The transport used between the client and the server. Value are _polling_, _long-polling_, _streaming_, _websocket_, _jsonp_, _sse_.
 #### **error** [default = null]
