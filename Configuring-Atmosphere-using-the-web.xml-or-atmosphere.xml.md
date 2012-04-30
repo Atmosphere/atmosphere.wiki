@@ -75,6 +75,7 @@ Disable invoking [AtmosphereHandler#onStateChange](http://atmosphere.github.com/
 ### org.atmosphere.cpr.CometSupport.maxInactiveActivity [default = "-1"]
 The maximum time, in mili second, a connection gets idle. This properly can be used with Jetty and BlockingIOCometSupport. Other WebServer supports detection of idle connection (idle or remotely closed) should not use that property.
 ### org.atmosphere.cpr.Trackable [default = "false"]
+Enable the [Trackable]() mechanism
 ### org.atmosphere.cpr.allowQueryStreamAsPostOrGet [default = "true"]
 Allow query string to be decoded and passed as request's header as well as query string.
 ### org.atmosphere.cpr.padding [default = "ATMOSPHERE"]
