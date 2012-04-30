@@ -1,6 +1,20 @@
-The jQuery.atmosphere.js client supports maybe features. This document describes all the features and how to use it.
+The jQuery.atmosphere.js client supports maybe features. This document describes all the features and how to use it. Using the script is simple and can be summarized as:
+1. Create a Request object
+2. Subscribe
+3. Received Events
+4. Publish Messages
 
-## jQuery.atmopshere
+As simple as
+```javascript
+var socket = $.atmosphere
+var request = new jQuery.atmopshere.AtmosphereRequest();
+var subSocket = socket.subscribe(request);
+subSocket.push(data);
+```
+
+***
+
+## jQuery.atmosphere
 The first steps when writing client side application with Atmosphere is to get a reference to the main Atmosphere's client object
 
 ```javascript
@@ -172,7 +186,7 @@ or
 
     request.onError = function(response) {
         content.html($('<p>', { text: 'Sorry, but '
-            + 'there\'s some problem with your '
+            + 'there some problem with your '
             + 'socket or the server is down' }));
     };
 ```
