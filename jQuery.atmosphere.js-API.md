@@ -89,7 +89,7 @@ This attribute is useful when your server side component send large chunked mess
 #### **messageDelimiter** [default = '|']
 The token that delimit the message when the _trackMessageLength_ attribute is used.
 ### Functions
-#### **callback**( [default = null] 
+#### **callback(AtmosphereResponse)** [default = null] 
 A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
 ```javascript
  function(AtmosphereResponse) {
