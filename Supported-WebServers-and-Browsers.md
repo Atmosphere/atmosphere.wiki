@@ -266,6 +266,7 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>X</td>
         <td>X</td>
         <td>X</td>
+        <td> </td>
     </tr>
     <tr>
         <td>Firefox</td>
