@@ -115,7 +115,71 @@ The error's message when an unexpected error occurs.
 #### request [default = null]
 The AtmosphereRequest that initiated the response.
 
+## Example
+### Creating an AtmosphereRequest
+#### Configuring attributes.
+```javascript
+    var request = new $.atmosphere.AtmosphereRequest();
+    request.url = document.location.toString() + 'chat';
+    request.contentType = "application/json";
+    request.transport = 'websocket';
+    request.fallbackTransport = 'long-polling';
+```
+or
+```javascript
+    var request = { url: document.location.host + 'chat',
+                    contentType : "application/json",
+                    logLevel : 'debug',
+                    transport : 'websocket' ,
+                    fallbackTransport: 'long-polling'};
+```
+#### Configuring function.
+```javascript
+    request.onOpen = function(response) {
+        content.html($('<p>', { text: 'Atmosphere connected using ' + response.transport }));
+        input.removeAttr('disabled').focus();
+        status.text('Choose name:');
+    };
 
+    request.onReconnect = function (request, response) {
+        socket.info("Reconnecting")
+    };
+
+    request.onMessage = function (response) {
+        var message = response.responseBody;
+        try {
+            var json = JSON.parse(message);
+        } catch (e) {
+            console.log('This doesn\'t look like a valid JSON: ', message.data);
+            return;
+        }
+
+        if (!logged) {
+            logged = true;
+            status.text(myName + ': ').css('color', 'blue');
+            input.removeAttr('disabled').focus();
+        } else {
+            input.removeAttr('disabled');
+
+            var me = json.author == author;
+            var date =  typeof(json.time) == 'string' ? parseInt(json.time) : json.time;
+            addMessage(json.author, json.text, me ? 'blue' : 'black', new Date());
+        }
+    };
+
+    request.onError = function(response) {
+        content.html($('<p>', { text: 'Sorry, but there\'s some problem with your '
+            + 'socket or the server is down' }));
+    };
+```
+### Subscribing
+```javascript
+    var subSocket = socket.subscribe(request);
+``
+### Publishing
+```javascript
+    subSocket.push(JSON.stringify({ author: author, message: msg }));
+```
 
 
 
