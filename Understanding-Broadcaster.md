@@ -1,5 +1,21 @@
-### Asynchronous I/O and Broadcast.
+### Configuring the default
+By default, Atmosphere is using the [DefaultBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcaster.html) and [JerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/JerseyBroadcaster.html) if atmosphere-jersey is used. You can either extends those Broadcaster or write your own. You can configure it by doing:
+In web.xml
+```xml
+        <init-param>
+            <param-name>org.atmosphere.cpr.broadcasterClass</param-name>
+            <param-value>org....</param-value>
+        </init-param>
+```
+or in atmosphere.xml
+```xml
+        <applicationConfig>
+            <param-name>org.atmosphere.cpr.broadcasterClass</param-name>
+            <param-value>org...</param-value>
+        </applicationConfig>
+```
 
+### Asynchronous I/O and Broadcast.
 By default, a Broadcaster always creates two ExecutorServices: one for supporting asynchronous broadcast, one for supporting asynchronous write. If you don't need asynchronous I/O, it is recommended you use the [SimpleBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/util/SimpleBroadcaster.html) or [SimpleJerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/util/JerseySimpleBroadcaster.html).
 
 ### Preventing Out Of Memory
