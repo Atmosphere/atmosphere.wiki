@@ -1,5 +1,5 @@
 ## Detecting the transport supported the Server and Browser
-The following code describes how to discover what the browser and server supports.
+The following code describes how to discover what the browser and server supports. On the client side:
 ``` javascript
     var transports = new Array();
     transports[0] = "websocket";
@@ -11,7 +11,7 @@ The following code describes how to discover what the browser and server support
     $.each(transports, function (index, transport) {
         var req = new $.atmosphere.AtmosphereRequest();
 
-        req.url = document.location.toString() + 'chat';
+        req.url = document.location.toString() + "/detect";
         req.contentType = "application/json";
         req.transport = transport;
         req.maxRequest = 0;
@@ -25,4 +25,12 @@ The following code describes how to discover what the browser and server support
         }
         $.atmosphere.subscribe(req)
     });
+```
+On the server side, 
+```java
+public class DetectAtmosphereHandler implements AtmosphereHandler {
+    @Override
+    public void onRequest(AtmosphereResource r) throws IOException {
+        r.getResponse().getWriter().write("OK");    
+    }
 ```
