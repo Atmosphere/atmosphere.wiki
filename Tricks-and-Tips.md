@@ -1,4 +1,4 @@
-## Detecting the transport the Server and Browser supports
+## Detecting the transport supported the Server and Browser
 The following code describes how to discover what the browser and server supports.
 ``` javascript
     var transports = new Array();
