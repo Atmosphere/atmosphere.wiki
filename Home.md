@@ -8,7 +8,6 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 ## <font color="green">Must Read</font>
 * [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
 * [Understanding Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster)
-* [Commons Problems and Solutions](https://github.com/Atmosphere/atmosphere/wiki/Commons-Problems-and-Solutions) [IN PROGRESS]
 * [Tricks and Tips](https://github.com/Atmosphere/atmosphere/wiki/Tricks-and-Tips)
 
 ## <font color="green">Tutorial</font>
