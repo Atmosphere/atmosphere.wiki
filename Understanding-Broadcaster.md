@@ -1,4 +1,4 @@
-### Configuring the default
+### Configuring the default [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html)
 By default, Atmosphere is using the [DefaultBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcaster.html) and [JerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/JerseyBroadcaster.html) if atmosphere-jersey is used. You can either extends those Broadcaster or write your own. You can configure it by doing:
 In web.xml
 ```xml
@@ -24,11 +24,17 @@ Atmosphere is able to auto discover the following Broadcaster when available on 
 
 That means you don't have to specify them by default.
 ### Asynchronous I/O and Broadcast.
-By default, a Broadcaster always creates two ExecutorServices: one for supporting asynchronous broadcast, one for supporting asynchronous write. If you don't need asynchronous I/O, it is recommended you use the [SimpleBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/util/SimpleBroadcaster.html) or [SimpleJerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/util/JerseySimpleBroadcaster.html).
+By default, a Broadcaster always creates three ExecutorServices: one for supporting asynchronous broadcast, one for supporting asynchronous write and one for scheduling tasks. If you don't need asynchronous I/O, it is recommended you use the [SimpleBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/util/SimpleBroadcaster.html) or [SimpleJerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/util/JerseySimpleBroadcaster.html). Both Broadcaster aren't using any ExecutorServices.
 
 ### Preventing Out Of Memory
 #### Using shareable ExecutorServices
-If your application creates a lot of Broadcaster, you may experiment some Out Of Memory error because too many instance of ExecutorServices has been created, e.g number of broadcaster * 2. If that's the case, you can configure Atmosphere to share ExecutorServices amongst Broadcaster. In that case only two ExecutorServices will be created:
+If your application creates a lot of Broadcaster, you may experiment some Out Of Memory error because too many instance of ExecutorServices has been created, e.g number of broadcaster * 3. If that's the case, you can configure Atmosphere to share ExecutorServices amongst Broadcaster. In that case only two ExecutorServices will be created:
+##### Programatically
+```java
+ Broadcaster b = BroadcasterFactory.getDefault().get();
+ b.getBroacasterConfig().setExecutorServices(...).setAsyncWriteService(...);
+```
+##### Using web/atmosphere.xml
 In web.xml
 ```xml
         <init-param>
@@ -43,6 +49,13 @@ or in atmosphere.xml
             <param-value>true</param-value>
         </applicationConfig>
 ```
+#### Using BroasdcasterFilter
+Instead of creating several Broadcaster, you can always reduce the number by instead adding [BroadcasterFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) and [PerRequestBroadcasterFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html) to a Broadcaster. You can then filter which broadcasted messages get delivered to which AtmosphereResource (client).
+```java
+ Broadcaster b = BroadcasterFactory.getDefault().get();
+ b.getBroacasterConfig().addFilter(...);
+```
+
 #### Using BroadcasterLifeCyclePolicy
 Another way to prevent or reduce memory usage is by configuring a [BroadcasterFactoryLifecyclePolicy](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterLifeCyclePolicy.ATMOSPHERE_RESOURCE_POLICY.html). Supported policy are:
 * IDLE:  Release all resources associated with the Broadcaster when the idle time expires. Suspended AtmosphereResource will NOT get resumed and instead be closed right away.
@@ -63,7 +76,7 @@ You can also associate [BroadcasterLifeCyclePolicyListener](http://atmosphere.gi
 ```java
  b.addBroadcasterLifeCyclePolicyListener(new BroadcasterLifeCyclePolicyListener() {...});
 ```
-#### Using web/atmosphere.xml
+##### Using web/atmosphere.xml
 In web.xml
 ```xml
         <init-param>
