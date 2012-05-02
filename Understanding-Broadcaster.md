@@ -14,7 +14,15 @@ or in atmosphere.xml
             <param-value>org...</param-value>
         </applicationConfig>
 ```
+### Atmosphere auto discovery of Broadcaster
+Atmosphere is able to auto discover the following Broadcaster when available on the classpath
+* [RedisBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/plugin/redis/RedisBroadcaster.html)
+* [JGroupsBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/plugin/jgroups/JGroupsBroadcaster.html)
+* [XMPPBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/plugin/xmpp/XMPPBroadcaster.html)
+* [HazelcastBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/plugin/hazelcast/HazelcastBroadcaster.html)
+* [JMSBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/plugin/jms/JMSBroadcaster.html)
 
+That means you don't have to specify them by default.
 ### Asynchronous I/O and Broadcast.
 By default, a Broadcaster always creates two ExecutorServices: one for supporting asynchronous broadcast, one for supporting asynchronous write. If you don't need asynchronous I/O, it is recommended you use the [SimpleBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/util/SimpleBroadcaster.html) or [SimpleJerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/util/JerseySimpleBroadcaster.html).
 
