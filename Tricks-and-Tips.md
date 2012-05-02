@@ -34,3 +34,4 @@ public class DetectAtmosphereHandler implements AtmosphereHandler {
         r.getResponse().getWriter().write("OK");    
     }
 ```
+Download the atmosphere-chat to demo live.
