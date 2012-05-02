@@ -19,7 +19,8 @@ The following code describes how to discover what the browser and server support
         req.headers = { "negotiating" : "true" };
 
         req.onOpen = function(response) {
-            detect.append('<p><span style="color:blue">' + transport + ' supported: '  + '</span>' + (response.transport == transport));
+            if (response.transport == transport)) 
+                 alert("Supported: " + response.transport);
             req.close;
         }
         $.atmosphere.subscribe(req)
