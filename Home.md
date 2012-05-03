@@ -19,7 +19,7 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 * Introducing [SwaggerSocket](http://jfarcand.wordpress.com/2012/04/26/transparently-adding-websockets-to-your-application-using-swaggersocket/)
 * [Migrating Atmosphere 0.x to 0.9](https://github.com/Atmosphere/atmosphere/wiki/Migrating-your-Atmosphere-0.x-to-0.9-new-API)
 
-## Known Issues
+## <font color="red">Known WebServer Issues</font>
 * [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
 * [GlassFish WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/GlassFish-WebSocket-Issues)
 
