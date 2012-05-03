@@ -112,15 +112,17 @@ As an example, below is a simple WebSocketProtocol that just echo the WebSocket 
 
     @Override
     public void onError(WebSocket webSocket, WebSocketProcessor.WebSocketException t) {
-        System.out.println(t.getMessage() + " Status {} Message {}", t.response().getStatus(), t.response().getStatusMessage());
+        System.out.println(t.getMessage() 
+             + " Status {} Message {}", t.response().getStatus(), t.response().getStatusMessage());
     }
 ```
+
 The complete code can be read [here](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/EchoProtocol.html)
+
 #### Simple HTTP Protocol
 By default, Atmosphere is using the [SimpleHttpProtocol](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/SimpleHttpProtocol.html) to dispatch WebSocket's message to framework and application. When a message is received, it is considered as an HTTP POST with Content-Type equals to text/html. 
 
 ```java
-
     public void configure(AtmosphereConfig config) {
         String contentType = config.getInitParameter(ApplicationConfig.WEBSOCKET_CONTENT_TYPE);
         if (contentType == null) {
@@ -196,5 +198,5 @@ By default, Atmosphere is using the [SimpleHttpProtocol](http://atmosphere.githu
     public void onError(WebSocket webSocket, WebSocketProcessor.WebSocketException t) {
         logger.warn(t.getMessage() + " Status {} Message {}", t.response().getStatus(), t.response().getStatusMessage());
     }
-``` 
+```
 If you need a more powerful REST over WebSocket Protocol, takes a look at the [SwaggerSocket](https://github.com/wordnik/swaggersocket) project.
