@@ -19,8 +19,9 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 * [Using Meteor API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling)
 * [Using AtmosphereHandler API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
 
-## <font color="green">Advanced Features</font>
-* [Using AtmosphereResource to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
+## <font color="green">Advanced Topics</font>
+* [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
+* [Writing WebSocket sub protocol]()
 
 ## <font color="green">News</font>
 * Introducing [SwaggerSocket](http://jfarcand.wordpress.com/2012/04/26/transparently-adding-websockets-to-your-application-using-swaggersocket/)
