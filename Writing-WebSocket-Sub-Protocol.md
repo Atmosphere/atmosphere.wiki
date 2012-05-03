@@ -200,3 +200,6 @@ By default, Atmosphere is using the [SimpleHttpProtocol](http://atmosphere.githu
     }
 ```
 If you need a more powerful REST over WebSocket Protocol, takes a look at the [SwaggerSocket](https://github.com/wordnik/swaggersocket) project.
+
+### Customizing the WebSocket response's message using WebSocketResponseFilter
+You can customize the WebSocket's response message by adding to a WebSocket a [WebSocketResponseFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketResponseFilter.html). This filter gets invoked when Websocket#write is invoked and can transform the message on the fly.
