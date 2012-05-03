@@ -37,7 +37,7 @@ You can also suspend the AtmosphereResource without delivering the request to an
             @Override
             public Action inspect(AtmosphereResource r) {
                 r.suspend();
-                return Action.CANCELLED;
+                return Action.SUSPEND;
             }
 ```
 You can also manipulate the AtmosphereResponse. As an example, below is an SSEAtmosphereInterceptor, which add Server Side Events support to Atmosphere
