@@ -124,3 +124,5 @@ Execute the [WebSocketProtocol#dispatch](http://atmosphere.github.com/atmosphere
 The default content-type value used when Atmosphere requires one and none are specified. Default is text/plain.
 ### org.atmosphere.cpr.useWrappers <font color="green">[default = "false"]</font>
 Wrap the AtmosphereRequest/Response within HttpServletRequest/ResponseWrapper.
+### org.atmosphere.cpr.AtmosphereInterceptor [default = ""]
+A list of [AtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html) to install.
