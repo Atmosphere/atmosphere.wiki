@@ -1,5 +1,9 @@
 The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 
+## <font color="red">Known WebServer Issues</font>
+* [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
+* [GlassFish WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/GlassFish-WebSocket-Issues)
+
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
 * Server Side: [atmosphere.xml and web.xml configuration](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml)
@@ -18,10 +22,6 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 ## <font color="green">News</font>
 * Introducing [SwaggerSocket](http://jfarcand.wordpress.com/2012/04/26/transparently-adding-websockets-to-your-application-using-swaggersocket/)
 * [Migrating Atmosphere 0.x to 0.9](https://github.com/Atmosphere/atmosphere/wiki/Migrating-your-Atmosphere-0.x-to-0.9-new-API)
-
-## <font color="red">Known WebServer Issues</font>
-* [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
-* [GlassFish WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/GlassFish-WebSocket-Issues)
 
 ## <font color="green">Documentation</font>
 * [Supported WebServers and Browsers](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers)
