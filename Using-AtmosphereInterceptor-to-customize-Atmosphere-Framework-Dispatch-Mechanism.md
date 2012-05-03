@@ -16,10 +16,10 @@ or in atmosphere.xml
 The AtmosphereInterceptor API looks like
 ```java
 public interface AtmosphereInterceptor {
-    [Action](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Action.html) inspect([AtmosphereResource](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html) r);
+    Action inspect(AtmosphereResource r);
 }
 ```
-An AtmosphereInterceptor can suspend, resume, timeout, cancel or just continue the AtmosphereResource processing. As an example, the following AtmosphereInterceptor will cancel the processing based on some security token
+An AtmosphereInterceptor can suspend, resume, timeout, cancel or just continue the AtmosphereResource processing by returning the appropriate [Action](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Action.html) . As an example, the following AtmosphereInterceptor will cancel the processing based on some security token
 ```java
             @Override
             public Action inspect(AtmosphereResource r) {
