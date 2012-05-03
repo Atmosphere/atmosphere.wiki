@@ -1,4 +1,4 @@
-The [AtmosphereInterceptor]() interface allows application or framework integrator to intercept the [AtmosphereResource]() before it gets dispatched to an {@link AtmosphereHandler}. As an example, The [ReflectorServletProcessor]() handler' role is to dispatch AtmosphereResource to Servlet based application or framework. An application/framework can defines one or multiple AtmosphereInterceptor in order to intercept AtmosphereResource and manipulate its associated [AtmosphereRequest]() and [AtmosphereResponse](). You define them in web.xml or application.xml
+The [AtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html) interface allows application or framework integrator to intercept the [AtmosphereResource](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html) before it gets dispatched to an [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html). As an example, The [ReflectorServletProcessor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/handler/ReflectorServletProcessor.html) handler' role is to dispatch AtmosphereResource to Servlet based application or framework. An application/framework can defines one or multiple AtmosphereInterceptor in order to intercept AtmosphereResource and manipulate its associated [AtmosphereRequest](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereRequest.html) and [AtmosphereResponse](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResponse.html). You define them in web.xml or application.xml
 In web.xml
 ```xml
         <init-param>
@@ -16,7 +16,7 @@ or in atmosphere.xml
 The AtmosphereInterceptor API looks like
 ```java
 public interface AtmosphereInterceptor {
-    [Action]() inspect([AtmosphereResource]() r);
+    [Action](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Action.html) inspect([AtmosphereResource](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html) r);
 }
 ```
 An AtmosphereInterceptor can suspend, resume, timeout, cancel or just continue the AtmosphereResource processing. As an example, the following AtmosphereInterceptor will cancel the processing based on some security token
@@ -26,8 +26,7 @@ An AtmosphereInterceptor can suspend, resume, timeout, cancel or just continue t
                 
                 AtmosphereRequest req = r.getRequest();
                 if (req.getHeader("SomeSecurityToken") == null) {
-                    return Action.CANCELLED;
-                    
+                    return Action.CANCELLED;                   
                 } else {
                     return Action.CONTINUE;                   
                 }
