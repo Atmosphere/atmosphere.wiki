@@ -72,6 +72,7 @@ The API is defined as
     void onError(WebSocket webSocket, WebSocketProcessor.WebSocketException t);
 ```
 The Atmosphere Framework will invoke the API in the following order:
+
 1. configure : when the framework starts, you can customize your implementation of WebSocketProtcol. 
 2. onOpen : When a WebSocket is opened. You can manipulate the associated [AtmosphereResource](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResponse.html) at that time, by suspending the response, adding special headers, etc. It is recommended to not manipulate the AtmosphereResource's request/response in that method and instead write an [AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism) instead.
 3. onMessage : invoked when bytes or text messages are received. This is where you manipulate the message. You can digest the message or create a list of AtmosphereResource based on the message's content. If you decide to return a list of AtmosphereResources, those object will be dispatched as they where normal HTTP requests so they can be consumed by any AtmosphereHandler. As an example, you can dispatch request to the Atmosphere-Jersey extension and Jersey will never realize the underlying communication and message is Websocket. 
@@ -114,13 +115,12 @@ As an example, below is a simple WebSocketProtocol that just echo the WebSocket 
         System.out.println(t.getMessage() + " Status {} Message {}", t.response().getStatus(), t.response().getStatusMessage());
     }
 ```
-The complete code can be [read] here(http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/EchoProtocol.html)
+The complete code can be read [here](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/EchoProtocol.html)
 #### Simple HTTP Protocol
 By default, Atmosphere is using the [SimpleHttpProtocol](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/SimpleHttpProtocol.html) to dispatch WebSocket's message to framework and application. When a message is received, it is considered as an HTTP POST with Content-Type equals to text/html. 
 
 ```java
 
-    @Override
     public void configure(AtmosphereConfig config) {
         String contentType = config.getInitParameter(ApplicationConfig.WEBSOCKET_CONTENT_TYPE);
         if (contentType == null) {
@@ -148,7 +148,6 @@ By default, Atmosphere is using the [SimpleHttpProtocol](http://atmosphere.githu
         }
     }
 
-    @Override
     public List<AtmosphereRequest> onMessage(WebSocket webSocket, String d) {
         AtmosphereResourceImpl resource = (AtmosphereResourceImpl) webSocket.resource();
         if (resource == null) {
@@ -183,16 +182,13 @@ By default, Atmosphere is using the [SimpleHttpProtocol](http://atmosphere.githu
         return list;
     }
 
-    @Override
     public List<AtmosphereRequest> onMessage(WebSocket webSocket, byte[] d, final int offset, final int length) {
         return onMessage(webSocket, new String(d, offset, length));
     }
 
-    @Override
     public void onOpen(WebSocket webSocket) {
     }
 
-    @Override
     public void onClose(WebSocket webSocket) {
     }
 
