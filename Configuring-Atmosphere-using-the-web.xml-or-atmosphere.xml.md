@@ -122,3 +122,5 @@ Jersey's ContainerResponseWriter.
 Execute the [WebSocketProtocol#dispatch](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html#dispatch(org.atmosphere.cpr.AtmosphereRequest)) asynchronously.
 ### org.atmosphere.cpr.defaultContextType <font color="green">[default = "text/plain"]</font>
 The default content-type value used when Atmosphere requires one and none are specified. Default is text/plain.
+### org.atmosphere.cpr.useWrappers <font color="green">[default = "false"]</font>
+Wrap the AtmosphereRequest/Response within HttpServletRequest/ResponseWrapper.
