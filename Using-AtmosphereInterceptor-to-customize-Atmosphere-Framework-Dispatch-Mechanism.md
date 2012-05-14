@@ -42,39 +42,64 @@ You can also suspend the AtmosphereResource without delivering the request to an
 ```
 You can also manipulate the AtmosphereResponse. As an example, below is an SSEAtmosphereInterceptor, which add Server Side Events support to Atmosphere
 ```java
- @Override
-    public Action inspect(final AtmosphereResource r) {
+    @Override
+    public Action inspect(AtmosphereResource r) {
         final AtmosphereResponse response = r.getResponse();
 
         if (r.transport().equals(AtmosphereResource.TRANSPORT.SSE)) {
-            response.asyncIOWriter(new AsyncIOWriter() {
+
+
+            r.addEventListener(new AtmosphereResourceEventListenerAdapter() {
+                 @Override
+                public void onSuspend(AtmosphereResourceEvent event) {
+                     response.setContentType("text/event-stream");
+                     response.setCharacterEncoding("utf-8");
+                     OutputStream stream = null;
+                     try {
+                         stream = response.getOutputStream();
+                     } catch (IOException e) {
+                         logger.trace("", e);
+                     }
+
+                     try {
+                         stream.write(padding);
+                         stream.flush();
+                     } catch (IOException ex) {
+                         logger.warn("SSE may not work", ex);
+                     }
+                }
+            });
+
+            response.asyncIOWriter(new AsyncIOWriterAdapter() {
                 @Override
-                public void redirect(String location) throws IOException {
+                public AsyncIOWriter redirect(String location) throws IOException {
                     response.sendRedirect(location);
+                    return this;
                 }
 
                 @Override
-                public void writeError(int errorCode, String message) throws IOException {
+                public AsyncIOWriter writeError(int errorCode, String message) throws IOException {
                     response.sendError(errorCode);
+                    return this;
                 }
 
                 @Override
-                public void write(String data) throws IOException {
-                    AtmosphereResourceImpl.class.cast(r).writeSSE(false);
+                public AsyncIOWriter write(String data) throws IOException {
                     response.write("data:" + data + "\n\n");
+                    return this;
                 }
 
                 // TODO: Performance: execute a single write
                 @Override
-                public void write(byte[] data) throws IOException {
-                    AtmosphereResourceImpl.class.cast(r).writeSSE(false);
+                public AsyncIOWriter write(byte[] data) throws IOException {
                     response.write("data:").write(data).write("\n\n");
+                    return this;
                 }
 
                 @Override
-                public void write(byte[] data, int offset, int length) throws IOException {
-                    AtmosphereResourceImpl.class.cast(r).writeSSE(false);
+                public AsyncIOWriter write(byte[] data, int offset, int length) throws IOException {
                     response.write("data:").write(data, offset, length).write("\n\n");
+                    return this;
                 }
 
                 @Override
@@ -83,11 +108,13 @@ You can also manipulate the AtmosphereResponse. As an example, below is an SSEAt
                 }
 
                 @Override
-                public void flush() throws IOException {
+                public AsyncIOWriter flush() throws IOException {
                     response.flushBuffer();
+                    return this;
                 }
             });
         }
         return Action.CONTINUE;
     }
+
 ```
