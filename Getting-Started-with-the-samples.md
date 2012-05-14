@@ -87,4 +87,3 @@ The table below describes every Atmosphere's sample by defining the server and c
 
 
 
-</table>
