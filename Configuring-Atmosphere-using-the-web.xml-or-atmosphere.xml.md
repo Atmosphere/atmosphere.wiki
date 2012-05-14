@@ -32,7 +32,7 @@ The following elements can be utilized to configure your Atmosphere's applicatio
    <td>org.atmosphere.jersey.servlet-mapping</td>   
    <td>/</td>   
    <td>The path that will be used to map request to Jersey</td>   
-   <td>Set to a different path if you want to use a different mapping path/td>
+   <td>Set to a different path if you want to use a different mapping path</td>
 </tr>
 <tr>
    <td>org.atmosphere.useBlocking </td>   
