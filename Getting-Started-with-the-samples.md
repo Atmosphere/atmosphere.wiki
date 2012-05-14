@@ -5,7 +5,6 @@ Recommended samples for getting started are the chat, which demonstrate usage of
 If you plan to use Spring or GWT, take a look at their specific samples.
 
 **All sample supports WebSocket and Long Polling by default**
-
 <table width=100% height=100%>
     <tr>
         <td>Sample Name</td>
@@ -142,7 +141,7 @@ If you plan to use Spring or GWT, take a look at their specific samples.
         <td>[sse-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-chat-sse%22)</td>
         <td>This sample demonstrates how to use HTML 5 Server Sides Events to build a chat application using an AtmosphereHandler</td>
         <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-chat/src/main/java/org/atmosphere/samples/chat/ChatAtmosphereHandler.java)</td>
-        <td>[Javascript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-chat/src/main/webapp/jquery/application.js)/td>
+        <td>[Javascript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-chat/src/main/webapp/jquery/application.js)</td>
     </tr>
     <tr>
         <td>[sse-rest-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-sse-rest-chat%22)</td>
