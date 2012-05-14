@@ -2,127 +2,501 @@ The following elements can be utilized to configure your Atmosphere's applicatio
 
 ## web.xml
 ```xml
-<init-param>
-    <param-name>NAME</param-name>
-    <param-value>VALUE</param-value>
-</init-param>
+    <init-param>
+      <param-name>NAME</param-name>
+      <param-value>VALUE</param-value>
+    </init-param>
 ```
 ## atmosphere.xml
 ```xml
-<applicationConfig>
-    <param-name>NAME</param-name>
-    <param-value>VALUE</param-value>
-</applicationConfig>
+     <applicationConfig>
+        <param-name>NAME</param-name>
+        <param-value>VALUE</param-value>
+     </applicationConfig>
 ```
 
-***
-### org.atmosphere.atmosphereDotXml <font color="green">[default = "WEB-INF/atmosphere.xml]</font>
-the location of the atmosphere.xml file.
-### org.atmosphere.jersey.servlet-mapping <font color="green">[default = "/"]</font>
-The path that will be used to map request to Jersey
-### org.atmosphere.useBlocking <font color="green">[default = "false"]</font>
- Set Atmosphere to use the BlockingIOCometSupport, e.g blocking I/O
-### org.atmosphere.useNative <font color="green">[default = "true"]</font>
-Set Atmosphere to use the container native Comet support
-### org.atmosphere.useWebSocket <font color="green">[default = "true"]</font>
-Force Atmosphere to use WebSocket
-### org.atmosphere.useStream <font color="green">[default = "false"]</font>
-Force Atmosphere to use stream when writing bytes.
-### org.atmosphere.cpr.broadcasterFactory <font color="green">[default = "org.atmosphere.cpr.DefaultBroadcasterFactory"]</font>
-The default BroadcasterFactory class. Default is [DefaultBroadcasterFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcasterFactory.html)
-### org.atmosphere.cpr.broadcasterClass <font color="green">[default = "org.atmosphere.cpr.DefaulBroadcaster"]</font>
-The default Broadcaster class to use. Default is [DefaultBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcaster.html)
-### org.atmosphere.cpr.broadcasterCacheClass <font color="green">[default = "none"]</font>
-The default BroadcasterCache class.
-### org.atmosphere.cpr.asyncSupport <font color="green">[default = "the one detected by Atmosphere based on the used WebServer"]</font>
-The AsyncSupport class used to support Comet or WebSocket.
-### org.atmosphere.cpr.sessionSupport <font color="green">[default = "false"]</font>
-Tell Atmosphere to use HttpSession to store its internal object.
-### org.atmosphere.resumeOnBroadcast <font color="green">[default = "false"]</font>
-Force Atmosphere to invoke [AtmosphereResource#resume()](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#resume()) after the first Broadcaster#broadcast(Object)} invocation.
-### org.atmosphere.cpr.noCacheHeaders <font color="green">[default = "false"]</font>
-Tell Atmosphere to not write the no-cache header.
-### org.atmosphere.cpr.dropAccessControlAllowOriginHeader <font color="green">[default = "false"]</font>
-Tell Atmosphere to not write the access-control header. 
-### org.atmosphere.cpr.broadcasterLifeCyclePolicy <font color="green">[default = "NEVER"]</font>
-The [BroadcasterLifeCyclePolicy](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterLifeCyclePolicy.html) policy to use
-### org.atmosphere.websocket.WebSocketProtocol <font color="green">[default = "org.atmosphere.websocket.protocol.SimpleWebSocketProtocol"]</font>
-Tell Atmosphere the [WebSocketProcessor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html) to use. Default is [SimpleWebSocketProtocol](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/SimpleHttpProtocol.html)
-### org.atmosphere.websocket.messageContentType <font color="green">[default = 'application/json"]</font>
-Tell Atmosphere the content-type to use when a WebSocket message is dispatched as an AtmosphereRequest to another framework (ex: Wicket, Jersey)
-### org.atmosphere.websocket.messageMethod <font color="green">[default = "POST"]</font>
-Tell Atmosphere the method to use when a WebSocket message is dispatched as an AtmosphereRequest
-### org.atmosphere.websocket.maxIdleTime <font color="green">[default = "600000"]</font>
-Tell Atmosphere how long a WebSocket connection can stay idle. Default is 5 minutes
-### org.atmosphere.websocket.bufferSize <font color="green">[default = "8192"]</font>
-Tell Atmosphere the WebSocket write buffer size. 
-### org.atmosphere.websocket.pathDelimiter <font color="green">[default = ""]</font>
-Tell Atmosphere the path delimiter to use when parsing a WebSocket message.
-### org.atmosphere.websocket.maxTextMessageSize <font color="green">[default = "-1"]</font>
-Set the WebSocket mas text size: size < 0 No aggregation of frames to messages, >=0 max size of text frame aggregation buffer in characters
-### org.atmosphere.websocket.maxBinaryMessageSize <font color="green">[default = "-1"]</font>
-Set the WebSocket mas text size: size<0 No aggregation of frames to messages, >=0 max size of text frame aggregation buffer in characters
-### org.atmosphere.cpr.AtmosphereResource <font color="green">[default = "org.atmosphere.cpr.AtmosphereResourceImpl"]
-The Atmosphere resource to use.
-### org.atmosphere.cpr.broadcastFilterClasses <font color="green">[default = ""]</font>
-A list of [BroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) separated with coma that will be added to every new [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html)
-### org.atmosphere.cpr.AtmosphereServlet.resumeAndKeepAlive <font color="green">[default = delegate to WebServer]</font>
-A request attribute used to tell {@link AsyncSupport} implementation to keep alive the connection or not. Default is to delegate the talk to the underlying WebServer.
-### org.atmosphere.cpr.AtmosphereServlet.resumedOnTimeout <font color="green">[default = "false"]</font>
- A request attribute telling a {@link AsyncSupport} if the AtmosphereResource was resumed on timeout or by an application. This attribute is for WebServer that doesn't support times out (like Jetty 6)
-### org.atmosphere.disableOnStateEvent <font color="green">[default = "false"]</font>
-Disable invoking [AtmosphereHandler#onStateChange](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html#onStateChange(org.atmosphere.cpr.AtmosphereResourceEvent)) when the connection times out or get cancelled.
-### org.atmosphere.cpr.CometSupport.maxInactiveActivity <font color="green">[default = "-1"]</font>
-The maximum time, in mili second, a connection gets idle. This properly can be used with Jetty and BlockingIOCometSupport. Other WebServer supports detection of idle connection (idle or remotely closed) should not use that property.
-### org.atmosphere.cpr.Trackable <font color="green">[default = "false"]</font>
-Enable the [Trackable]() mechanism
-### org.atmosphere.cpr.allowQueryStreamAsPostOrGet <font color="green">[default = "true"]</font>
-Allow query string to be decoded and passed as request's header as well as query string.
-### org.atmosphere.cpr.padding <font color="green">[default = "ATMOSPHERE"]</font>
-Configure the padding used when streaming is used. Value can be atmosphere or whitespace. Default is ATMOSPHERE  [AtmosphereResourceImpl#createStreamingPadding(String)](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceImpl.html#createStreamingPadding(java.lang.String))
-### org.atmosphere.cpr.broadcaster.shareableThreadPool <font color="green">[default = "false"]</font>
-Configure Broadcaster to share the same java.util.concurrent.ExecutorService amongs them.
-### org.atmosphere.cpr.broadcaster.maxProcessingThreads <font color="green">[default = "unbounded"]</font>
-The maximum number of Thread created when processing broadcast operations [BroadcasterConfig#setExecutorService(java.util.concurrent.ExecutorService)](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html#setExecutorService(java.util.concurrent.ExecutorService))
-###org.atmosphere.cpr.broadcaster.maxAsyncWriteThreads <font color="green">[default = "unbounded"]</font>
-The maximum number of Thread created when writing requests [BroadcasterConfig#setAsyncWriteService(java.util.concurrent.ExecutorService)](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html#setAsyncWriteService(java.util.concurrent.ExecutorService))
-### org.atmosphere.cpr.maxBroadcasterLifeCyclePolicyIdleTime <font color="green">[default = "300000"]</font>
-BroadcasterLifecycle max idle time before executing. Default is 5 minutes.
-### org.atmosphere.cpr.recoverFromDestroyedBroadcaster <font color="green">[default = "true"]</font>
-Recover from a Broadcaster that has been destroyed and needs to be re-used. Default is true.
-### org.atmosphere.cpr.AtmosphereHandler <font color="green">[default = ""]</font>
-Tell Atmosphere which AtmosphereHandler should be used. You can do the same using atmosphere.xml.
-### org.atmosphere.cpr.AtmosphereHandler.contextRoot <font color="green">[default = "/"]</font>
-The AtmosphereHandler defined using the property will be mapped to that value. Same as atmosphere.xml
-### org.atmosphere.servlet <font color="green">[default = ""]</font>
-The Servlet's name to which Atmosphere will dispatch [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) to
-### org.atmosphere.filter <font color="green">[default = ""]</font>
-The Filter's name to which Atmosphere will dispatch [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) to
-### org.atmosphere.mapping <font color="green">[default = "/*"]</font>
-The Servlet's mapping value to the org.atmosphere.servlet
-### org.atmosphere.filter.name <font color="green">[default is "/*"]</font> 
-The Filter's mapping value to the org.atmosphere.filter
-### org.atmosphere.cpr.BroadcasterCache.strategy <font color="green">[default = "afterFilter"]</font>
-Define when a broadcasted message is cached. Value can be 'beforeFilter' or 'afterFilter'. Default is afterFilter
-### org.atmosphere.jersey.supportLocationHeader <font color="green">[default = "false"]</font>
-Support the Jersey location header for resuming. WARNING: this can cause memory leak if the connection is never
-### org.atmosphere.websocket.bannedVersion <font color="green">[default = ""]</font>
-WebSocket version to exclude and downgrade to comet. Version are separated by comma. Use this property with the [WebSocketHandshakeFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketHandshakeFilter.html)
-### org.atmosphere.container.TomcatCometSupport.discardEOF <font color="green">[default = "true"]</font>
-Prevent Tomcat from closing connection when inputStream#read() reach the end of the stream, as documented in the tomcat documentation
-### org.atmosphere.websocket.supportBlob <font color="green">[default = "false"]</font>
-Let Jetty send blob instead of String
-### org.atmosphere.cpr.recycleAtmosphereRequestResponse <font color="green">[default = "false"]</font>
-Recycle (make them unusable) AtmosphereRequest/Response after wrapping a WebSocket message and delegating it to a Container
-### org.atmosphere.cpr.atmosphereHandlerPath <font color="green">[default = "/WEB-INF/classes"
-The location of classes implementing the AtmosphereHandler interface. Default to "/WEB-INF/classes".
-### org.atmosphere.jersey.containerResponseWriterClass <font color="green">[default = ""]</font>
-Jersey's ContainerResponseWriter.
-### org.atmosphere.websocket.WebSocketProtocol.executeAsync <font color="green">[default = "true"]</font>
-Execute the [WebSocketProtocol#dispatch](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html#dispatch(org.atmosphere.cpr.AtmosphereRequest)) asynchronously.
-### org.atmosphere.cpr.defaultContextType <font color="green">[default = "text/plain"]</font>
-The default content-type value used when Atmosphere requires one and none are specified. Default is text/plain.
-### org.atmosphere.cpr.useWrappers <font color="green">[default = "false"]</font>
-Wrap the AtmosphereRequest/Response within HttpServletRequest/ResponseWrapper.
-### org.atmosphere.cpr.AtmosphereInterceptor [default = ""]
-A list of [AtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html) to install.
+<table width=100% height=100%>
+<tr>
+        <td>Name</td>
+        <td>Default Value</td>
+        <td>Description</td>
+        <td>When to use it</td> 
+</tr> 
+<tr>
+   <td>org.atmosphere.atmosphereDotXml</td>   
+   <td>WEB-INF/atmosphere.xml</td>
+   <td>the location of the atmosphere.xml file.</td>   
+   <td>Set a different path for the atmosphere.xml location</td>
+</tr>
+<tr>
+   <td>org.atmosphere.jersey.servlet-mapping</td>   
+   <td>/</td>   
+   <td>The path that will be used to map request to Jersey</td>   
+   <td>Set to a different path if you want to use a different mapping path/td>
+</tr>
+<tr>
+   <td>org.atmosphere.useBlocking </td>   
+   <td>false</td>   
+   <td>Set Atmosphere to use the BlockingIOCometSupport, e.g blocking I/O</td>   
+   <td>Set it to true if you don't want to use Native Async Support or Servlet 3.0 Async API. Setting this to true means a thread will be blocked when suspending response.</td>
+</tr>
+<tr>
+   <td>org.atmosphere.useNative</td>   
+   <td>true</td>   
+   <td>Set Atmosphere to use the container native Async support instead of using the Servlet 3.0 Async API</td>   
+   <td>Most of the time native Async support perform much better than Servlet 3.0 Async API, so it is recommended to set that value to true</td>
+</tr>
+<tr>
+   <td>org.atmosphere.useWebSocket</td>   
+   <td>true</td>   
+   <td>Force Atmosphere to use WebSocket Async support.</td>   
+   <td>Set it to false to disable WebSocket support</td>
+</tr>
+<tr>
+   <td>org.atmosphere.useStream</td>   
+   <td>false</td>   
+   <td>Force Atmosphere to use stream when writing bytes. That means AtmosphereRequest.getOutputStream will be called instead of AtmosphereRequest.getWriter</td>   
+   <td>If your application only use Stream, set that value to true and make sure you never invoke AtmosphereRequest.getWriter</td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.broadcasterFactory</td>   
+   <td>org.atmosphere.cpr.DefaultBroadcasterFactory</td>   
+   <td>The default BroadcasterFactory class. Default is [DefaultBroadcasterFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcasterFactory.html)</td>   
+   <td>Change it if you want to use your own implementation</td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.broadcasterClass</td>   
+   <td>org.atmosphere.cpr.DefaulBroadcaster</td>   
+   <td>The default Broadcaster class to use. Default is [DefaultBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcaster.html)</td>   
+   <td>Change it if you want to use your own implementation</td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.broadcasterCacheClass</td>   
+   <td>none</td>   
+   <td>The default BroadcasterCache class.</td>   
+   <td>Change it if you want to use your own implementation</td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.asyncSupport</td>   
+   <td>the one detected by Atmosphere based on the used WebServer</td>   
+   <td>The AsyncSupport class used to support Comet or WebSocket.</td>   
+   <td>Change it if you want to use your own implementation</td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.sessionSupport</td>   
+   <td>false</td>   
+   <td>Tell Atmosphere to use HttpSession to store its internal object.</td>   
+   <td>If you are planning to share Atmosphere's internal object like BroadcasterFactory in a cluster or accross requests, set that value to true so Atmosphere will store those object in the session instead of request's attributes. See the [FrameworkConfig](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/FrameworkConfig.html) class for a list of internal shareable object.</td>
+</tr>
+<tr>
+   <td>org.atmosphere.resumeOnBroadcast</td>   
+   <td>false</td>   
+   <td>Force Atmosphere to invoke [AtmosphereResource#resume()](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#resume()) after the first Broadcaster#broadcast(Object)} invocation.</td>   
+   <td>Set the value to true if your application is using only long-polling as transport.</td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.noCacheHeaders</td>   
+   <td>false</td>   
+   <td>Tell Atmosphere to not write the [no-cache](http://en.wikipedia.org/wiki/List_of_HTTP_header_fields) HTTP header.</td>   
+   <td>Set it to false if your application handles the header itself</td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.dropAccessControlAllowOriginHeader</td>   
+   <td>false</td>   
+   <td>Tell Atmosphere to not write the access-control header.</td>   
+   <td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.broadcasterLifeCyclePolicy 
+   </td>   
+<td>NEVER   
+</td>   
+<td>
+                 The [BroadcasterLifeCyclePolicy](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterLifeCyclePolicy.html) policy to use
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.WebSocketProtocol 
+   </td>   
+<td>org.atmosphere.websocket.protocol.SimpleWebSocketProtocol   
+</td>   
+<td>
+                 Tell Atmosphere the [WebSocketProcessor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html) to use. Default is [SimpleWebSocketProtocol](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/SimpleHttpProtocol.html)
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.messageContentType [default = 'application/json   
+</td>   
+<td>
+                 Tell Atmosphere the content-type to use when a WebSocket message is dispatched as an AtmosphereRequest to another framework (ex: Wicket, Jersey)
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.messageMethod 
+   </td>   
+<td>POST   
+</td>   
+<td>
+                 Tell Atmosphere the method to use when a WebSocket message is dispatched as an AtmosphereRequest
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.maxIdleTime 
+   </td>   
+<td>600000   
+</td>   
+<td>
+                 Tell Atmosphere how long a WebSocket connection can stay idle. Default is 5 minutes
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.bufferSize 
+   </td>   
+<td>8192   
+</td>   
+<td>
+                 Tell Atmosphere the WebSocket write buffer size. 
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.pathDelimiter 
+   </td>   
+<td>   
+</td>   
+<td>
+                 Tell Atmosphere the path delimiter to use when parsing a WebSocket message.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.maxTextMessageSize 
+   </td>   
+<td>-1   
+</td>   
+<td>
+                 Set the WebSocket mas text size: size < 0 No aggregation of frames to messages, >=0 max size of text frame aggregation buffer in characters
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.maxBinaryMessageSize 
+   </td>   
+<td>-1   
+</td>   
+<td>
+                 Set the WebSocket mas text size: size<0 No aggregation of frames to messages, >=0 max size of text frame aggregation buffer in characters
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.AtmosphereResource 
+   </td>   
+<td>org.atmosphere.cpr.AtmosphereResourceImpl   
+</td>   
+<td>
+                 The Atmosphere resource to use.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.broadcastFilterClasses 
+   </td>   
+<td>   
+</td>   
+<td>
+                 A list of [BroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) separated with coma that will be added to every new [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html)
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.AtmosphereServlet.resumeAndKeepAlive [default = delegate to WebServer]
+                 A request attribute used to tell {@link AsyncSupport} implementation to keep alive the connection or not. Default is to delegate the talk to the underlying WebServer.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.AtmosphereServlet.resumedOnTimeout 
+   </td>   
+<td>false   
+</td>   
+<td>
+                  A request attribute telling a {@link AsyncSupport} if the AtmosphereResource was resumed on timeout or by an application. This attribute is for WebServer that doesn't support times out (like Jetty 6)
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.disableOnStateEvent 
+   </td>   
+<td>false   
+</td>   
+<td>
+                  Disable invoking [AtmosphereHandler#onStateChange](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html#onStateChange(org.atmosphere.cpr.AtmosphereResourceEvent)) when the connection times out or get cancelled.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.CometSupport.maxInactiveActivity 
+   </td>   
+<td>-1   
+</td>   
+<td>
+                  The maximum time, in mili second, a connection gets idle. This properly can be used with Jetty and BlockingIOCometSupport. Other WebServer supports detection of idle connection (idle or remotely closed) should not use that property.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.Trackable 
+   </td>   
+<td>false   
+</td>   
+<td>
+                  Enable the [Trackable]() mechanism
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.allowQueryStreamAsPostOrGet 
+   </td>   
+<td>true   
+</td>   
+<td>
+                  Allow query string to be decoded and passed as request's header as well as query string.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.padding 
+   </td>   
+<td>ATMOSPHERE   
+</td>   
+<td>
+                  Configure the padding used when streaming is used. Value can be atmosphere or whitespace. Default is ATMOSPHERE  [AtmosphereResourceImpl#createStreamingPadding(String)](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceImpl.html#createStreamingPadding(java.lang.String))
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.broadcaster.shareableThreadPool 
+   </td>   
+<td>false   
+</td>   
+<td>
+                  Configure Broadcaster to share the same java.util.concurrent.ExecutorService amongs them.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.broadcaster.maxProcessingThreads 
+   </td>   
+<td>unbounded   
+</td>   
+<td>
+                  The maximum number of Thread created when processing broadcast operations [BroadcasterConfig#setExecutorService(java.util.concurrent.ExecutorService)](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html#setExecutorService(java.util.concurrent.ExecutorService))
+###org.atmosphere.cpr.broadcaster.maxAsyncWriteThreads 
+   </td>   
+<td>unbounded   
+</td>   
+<td>
+                  The maximum number of Thread created when writing requests [BroadcasterConfig#setAsyncWriteService(java.util.concurrent.ExecutorService)](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html#setAsyncWriteService(java.util.concurrent.ExecutorService))
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.maxBroadcasterLifeCyclePolicyIdleTime 
+   </td>   
+<td>300000   
+</td>   
+<td>
+                  BroadcasterLifecycle max idle time before executing. Default is 5 minutes.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.recoverFromDestroyedBroadcaster 
+   </td>   
+<td>true   
+</td>   
+<td>
+                  Recover from a Broadcaster that has been destroyed and needs to be re-used. Default is true.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.AtmosphereHandler 
+   </td>   
+<td>   
+</td>   
+<td>
+                  Tell Atmosphere which AtmosphereHandler should be used. You can do the same using atmosphere.xml.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.AtmosphereHandler.contextRoot 
+   </td>   
+<td>/   
+</td>   
+<td>
+                  The AtmosphereHandler defined using the property will be mapped to that value. Same as atmosphere.xml
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.servlet 
+   </td>   
+<td>   
+</td>   
+<td>
+                  The Servlet's name to which Atmosphere will dispatch [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) to
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.filter 
+   </td>   
+<td>   
+</td>   
+<td>
+                  The Filter's name to which Atmosphere will dispatch [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) to
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.mapping 
+   </td>   
+<td>/*   
+</td>   
+<td>
+                  The Servlet's mapping value to the org.atmosphere.servlet
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.filter.name [default is "/*   
+</td>   
+<td> 
+                  The Filter's mapping value to the org.atmosphere.filter
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.BroadcasterCache.strategy 
+   </td>   
+<td>afterFilter   
+</td>   
+<td>
+                  Define when a broadcasted message is cached. Value can be 'beforeFilter' or 'afterFilter'. Default is afterFilter
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.jersey.supportLocationHeader 
+   </td>   
+<td>false   
+</td>   
+<td>
+                  Support the Jersey location header for resuming. WARNING: this can cause memory leak if the connection is never
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.bannedVersion 
+   </td>   
+<td>   
+</td>   
+<td>
+                  WebSocket version to exclude and downgrade to comet. Version are separated by comma. Use this property with the [WebSocketHandshakeFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketHandshakeFilter.html)
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.container.TomcatCometSupport.discardEOF 
+   </td>   
+<td>true   
+</td>   
+<td>
+                  Prevent Tomcat from closing connection when inputStream#read() reach the end of the stream, as documented in the tomcat documentation
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.supportBlob 
+   </td>   
+<td>false   
+</td>   
+<td>
+                  Let Jetty send blob instead of String
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.recycleAtmosphereRequestResponse 
+   </td>   
+<td>false   
+</td>   
+<td>
+                  Recycle (make them unusable) AtmosphereRequest/Response after wrapping a WebSocket message and delegating it to a Container
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.atmosphereHandlerPath 
+   </td>   
+<td>/WEB-INF/classes"
+                  The location of classes implementing the AtmosphereHandler interface. Default to "/WEB-INF/classes".
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.jersey.containerResponseWriterClass 
+   </td>   
+<td>   
+</td>   
+<td>
+                  Jersey's ContainerResponseWriter.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.websocket.WebSocketProtocol.executeAsync 
+   </td>   
+<td>true   
+</td>   
+<td>
+                  Execute the [WebSocketProtocol#dispatch](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html#dispatch(org.atmosphere.cpr.AtmosphereRequest)) asynchronously.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.defaultContextType 
+   </td>   
+<td>text/plain   
+</td>   
+<td>
+                  The default content-type value used when Atmosphere requires one and none are specified. Default is text/plain.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.useWrappers 
+   </td>   
+<td>false   
+</td>   
+<td>
+                  Wrap the AtmosphereRequest/Response within HttpServletRequest/ResponseWrapper.
+   </td>   
+<td></td>
+</tr>
+<tr>
+   <td>org.atmosphere.cpr.AtmosphereInterceptor 
+   </td>   
+<td>   
+</td>   
+<td>
+                  A list of [AtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html) to install.
+</td></tr></table>
