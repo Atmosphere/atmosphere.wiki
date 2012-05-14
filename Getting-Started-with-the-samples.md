@@ -1,3 +1,5 @@
+The table below describes every Atmosphere's sample by defining the server and client API used to build it. You can download the sample by clicking on its name.
+
 <table width=100% height=100%>
     <tr>
         <td>Sample Name</td>
@@ -85,4 +87,4 @@
 
 
 
-</td>
+</table>
