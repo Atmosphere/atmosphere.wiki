@@ -47,8 +47,6 @@ You can also manipulate the AtmosphereResponse. As an example, below is an SSEAt
         final AtmosphereResponse response = r.getResponse();
 
         if (r.transport().equals(AtmosphereResource.TRANSPORT.SSE)) {
-
-
             r.addEventListener(new AtmosphereResourceEventListenerAdapter() {
                  @Override
                 public void onSuspend(AtmosphereResourceEvent event) {
