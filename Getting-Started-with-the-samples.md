@@ -2,6 +2,10 @@ The table below describes every Atmosphere's sample by defining the server and c
 
 Recommended samples for getting started are the chat, which demonstrate usage of all transports using an AtmosphereHandler, or the jquery-pubsub, whcih demonstrate how to switch from one transport to another using a Jersey Resources. If you are interested to write WebSocket only application, take a look at the atmosphere-websockethandler-pubsub sample. The pubsub sample contains a lot of small demonstration on how the Jersey extension can be used.
 
+If you plan to use Spring or GWT, take a look at their specific samples.
+
+**All sample supports WebSocket and Long Polling by default**
+
 <table width=100% height=100%>
     <tr>
         <td>Sample Name</td>
@@ -109,4 +113,52 @@ Recommended samples for getting started are the chat, which demonstrate usage of
         <td>This sample demonstrates of the Meteor API, from a Servlet, can be used to implement a chat application</td>
         <td>[Meteor](https://github.com/Atmosphere/atmosphere/blob/master/samples/meteor-chat/src/main/java/org/atmosphere/samples/chat/MeteorChat.java)</td>
         <td>[Javascript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/meteor-chat/src/main/webapp/jquery/application.js)</td>
+    </tr>
+    <tr>
+        <td>[rest-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-rest-chat%22)</td>
+        <td>This sample demonstrates the use of a Jersey Resource for implementing a chat application</td>
+        <td>[Jersey Resource](https://github.com/Atmosphere/atmosphere/blob/master/samples/rest-chat/src/main/java/org/atmosphere/samples/chat/jersey/ResourceChat.java)</td>
+        <td>[Javascript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/rest-chat/src/main/webapp/jquery/application.js)</td>
+    </tr>
+    <tr>
+        <td>[scala-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-scala-chat%22)</td>
+        <td>This sample demonstrates how to use Scala to write a chat application</td>
+        <td>[Scala Resource](https://github.com/Atmosphere/atmosphere/blob/master/samples/scala-chat/src/main/scala/org/atmosphere/samples/scala/chat/ScalaChat.scala)</td>
+        <td>[Javascript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/scala-chat/src/main/webapp/jquery/application.js)</td>
+    </tr>
+    <tr>
+        <td>[spring-tiles](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-spring-tiles%22)</td>
+        <td>This sample demonstrates how to use the Spring and Tiles Framework with AtmosphereHandler. The sample implements a pubsub application</td>
+        <td>[Spring Controller](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-tiles/src/main/java/org/atmosphere/samples/pubsub/spring/PubSubController.java)</td>
+        <td>[Javascript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-tiles/src/main/webapp/pages/pubsubHeader.jsp#L6)</td>
+    </tr>
+    <tr>
+        <td>[spring-websocket](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-spring-websocket%22)</td>
+        <td>This sample demonstrates the use of Spring with Atmosphere WebSocketHandler, Meteor and AtmosphereHandler</td>
+        <td>[Meteor](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-websocket/src/main/java/org/atmosphere/samples/pubsub/utils/AtmosphereUtils.java#L31) [Service](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-websocket/src/main/java/org/atmosphere/samples/pubsub/services/ChatService.java) [WebSocketProtocol](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-websocket/src/main/java/org/atmosphere/samples/pubsub/config/protocol/DelegatingWebSocketProtocol.java)</td>
+        <td>[Spring View](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-websocket/src/main/webapp/WEB-INF/views/home.jsp#L9)</td>
+    </tr>
+    <tr>
+        <td>[sse-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-chat-sse%22)</td>
+        <td>This sample demonstrates how to use HTML 5 Server Sides Events to build a chat application using an AtmosphereHandler</td>
+        <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-chat/src/main/java/org/atmosphere/samples/chat/ChatAtmosphereHandler.java)</td>
+        <td>[Javascript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-chat/src/main/webapp/jquery/application.js)/td>
+    </tr>
+    <tr>
+        <td>[sse-rest-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-sse-rest-chat%22)</td>
+        <td>This sample demonstrates how to use HTML 5 Server Sides Events to build a chat application using a Jersey Resource</td>
+        <td>[Jersey Resource](https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-rest-chat/src/main/java/org/atmosphere/samples/chat/jersey/ResourceChat.java#L33)</td>
+        <td>[Javascript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-rest-chat/src/main/webapp/jquery/application.js)</td>
+    </tr>
+    <tr>
+        <td>[twitter-live-feed](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-twitter-live-feed%22)</td>
+        <td>This sample demonstrates how to use jQuery.atmosphere.js to implements a real time Twitter Search using a simple Jersey Resource. It also demonstrate how BroadcastFilter can be used to mark to handle large set of data to send back to the client</td>
+        <td>[Jersey Resource](https://github.com/Atmosphere/atmosphere/blob/master/samples/twitter-live-feed/src/main/java/org/atmosphere/samples/twitter/TwitterFeed.java#L48)</td>
+        <td>[JavaScript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/twitter-live-feed/src/main/webapp/index.html#L34)</td>
+    </tr>
+    <tr>
+        <td>[wicket-clock](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-wicket-clock%22)</td>
+        <td>This sample demonstrates how Atmosphere can be used with the Wicket Framework</td>
+        <td>[Meteor](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/PushPage.java#L40)</td>
+        <td>[Wicket](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/ClockPanel.java)</td>
     </tr>
