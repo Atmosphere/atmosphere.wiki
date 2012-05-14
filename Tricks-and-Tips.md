@@ -7,23 +7,24 @@ The following code describes how to discover what the browser and server support
     transports[2] = "jsonp";
     transports[3] = "long-polling";
     transports[4] = "streaming";
+    transports[5] = "ajax";
 
     $.each(transports, function (index, transport) {
         var req = new $.atmosphere.AtmosphereRequest();
 
-        req.url = document.location.toString() + "/detect";
+        req.url = document.location.toString() + 'chat';
         req.contentType = "application/json";
         req.transport = transport;
-        req.maxRequest = 0;
-        req.fallbackTransport = 'none';
         req.headers = { "negotiating" : "true" };
 
         req.onOpen = function(response) {
-            if (response.transport == transport)) 
-                 alert("Supported: " + response.transport);
-            req.close;
+            detect.append('<p><span style="color:blue">' + transport + ' supported: '  + '</span>' + (response.transport == transport));
         }
-        $.atmosphere.subscribe(req)
+
+        req.onReconnect = function(request) {
+            request.close();
+        }
+        socket.subscribe(req)
     });
 ```
 On the server side, 
