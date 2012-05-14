@@ -104,85 +104,55 @@ The following elements can be utilized to configure your Atmosphere's applicatio
    <td>org.atmosphere.cpr.dropAccessControlAllowOriginHeader</td>   
    <td>false</td>   
    <td>Tell Atmosphere to not write the access-control header.</td>   
-   <td></td>
+   <td>Set it to true if your application will handle itself those headers</td>
 </tr>
 <tr>
-   <td>org.atmosphere.cpr.broadcasterLifeCyclePolicy 
-   </td>   
-<td>NEVER   
-</td>   
-<td>
-                 The [BroadcasterLifeCyclePolicy](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterLifeCyclePolicy.html) policy to use
-   </td>   
-<td></td>
+   <td>org.atmosphere.cpr.broadcasterLifeCyclePolicy </td>   
+   <td>NEVER</td>   
+   <td>The [BroadcasterLifeCyclePolicy](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterLifeCyclePolicy.html) policy to use</td>   
+   <td>Read [this](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) to decide which value to put and prevent OOM</td>
 </tr>
 <tr>
-   <td>org.atmosphere.websocket.WebSocketProtocol 
-   </td>   
-<td>org.atmosphere.websocket.protocol.SimpleWebSocketProtocol   
-</td>   
-<td>
-                 Tell Atmosphere the [WebSocketProcessor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html) to use. Default is [SimpleWebSocketProtocol](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/SimpleHttpProtocol.html)
-   </td>   
-<td></td>
+   <td>org.atmosphere.websocket.WebSocketProtocol</td>   
+   <td>org.atmosphere.websocket.protocol.SimpleWebSocketProtocol</td>   
+   <td>Tell Atmosphere the [WebSocketProcessor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html) to use. Default is [SimpleWebSocketProtocol](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/SimpleHttpProtocol.html)</td>   
+   <td>Change it if you want to use your own implementation</td>
 </tr>
 <tr>
-   <td>org.atmosphere.websocket.messageContentType [default = 'application/json   
-</td>   
-<td>
-                 Tell Atmosphere the content-type to use when a WebSocket message is dispatched as an AtmosphereRequest to another framework (ex: Wicket, Jersey)
-   </td>   
-<td></td>
+   <td>org.atmosphere.websocket.messageContentType</td>
+   <td>application/json</td>   
+   <td>Tell Atmosphere the content-type to use when a WebSocket message is dispatched as an AtmosphereRequest to another framework (ex: Wicket, Jersey)</td>   
+   <td>Change it if you want to use your own value</td>
 </tr>
 <tr>
-   <td>org.atmosphere.websocket.messageMethod 
-   </td>   
-<td>POST   
-</td>   
-<td>
-                 Tell Atmosphere the method to use when a WebSocket message is dispatched as an AtmosphereRequest
-   </td>   
-<td></td>
+   <td>org.atmosphere.websocket.messageMethod</td>   
+   <td>POST</td>   
+   <td>Tell Atmosphere the method to use when a WebSocket message is dispatched as an AtmosphereRequest</td>   
+   <td>Change it if you want to use PUT or custom HTTP method</td>
 </tr>
 <tr>
-   <td>org.atmosphere.websocket.maxIdleTime 
-   </td>   
-<td>600000   
-</td>   
-<td>
-                 Tell Atmosphere how long a WebSocket connection can stay idle. Default is 5 minutes
-   </td>   
-<td></td>
+   <td>org.atmosphere.websocket.maxIdleTime</td>   
+   <td>600000</td>   
+   <td>Tell Atmosphere how long a WebSocket connection can stay idle. Default is 5 minutes</td>   
+   <td>Change it if you want a longer/shorter timeout/td>
 </tr>
 <tr>
-   <td>org.atmosphere.websocket.bufferSize 
-   </td>   
-<td>8192   
-</td>   
-<td>
-                 Tell Atmosphere the WebSocket write buffer size. 
-   </td>   
-<td></td>
+   <td>org.atmosphere.websocket.bufferSize</td>   
+   <td>8192</td>   
+   <td>Atmosphere the WebSocket write buffer size.</td>   
+   <td>Change it if you want a larger/smaller buffer/td>
 </tr>
 <tr>
-   <td>org.atmosphere.websocket.pathDelimiter 
-   </td>   
-<td>   
-</td>   
-<td>
-                 Tell Atmosphere the path delimiter to use when parsing a WebSocket message.
-   </td>   
-<td></td>
+   <td>org.atmosphere.websocket.pathDelimiter</td>   
+   <td></td>   
+   <td>Tell Atmosphere the path delimiter to use when parsing a WebSocket message.</td>   
+   <td>By default no delimiter are used. If you plan to write your own custom WebSocket protocol, you can use that value to delimiter message. Make sure you set the same value inside your application's javascript.</td>
 </tr>
 <tr>
-   <td>org.atmosphere.websocket.maxTextMessageSize 
-   </td>   
-<td>-1   
-</td>   
-<td>
-                 Set the WebSocket mas text size: size < 0 No aggregation of frames to messages, >=0 max size of text frame aggregation buffer in characters
-   </td>   
-<td></td>
+   <td>org.atmosphere.websocket.maxTextMessageSize</td>   
+   <td>-1</td>   
+   <td>Set the WebSocket mas text size: size < 0 No aggregation of frames to messages, >=0 max size of text frame aggregation buffer in character</td>   
+   <td>Change it if you want a larger/smaller buffer/td>
 </tr>
 <tr>
    <td>org.atmosphere.websocket.maxBinaryMessageSize 
