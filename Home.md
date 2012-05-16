@@ -3,6 +3,7 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 ## <font color="red">Known WebServer Issues</font>
 * [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
 * [GlassFish WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/GlassFish-WebSocket-Issues)
+* [Safari WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Safari-and-WebSockets-Issues)
 
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
