@@ -3,7 +3,7 @@
 [BroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) and [PerRequestBroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html) are useful for transforming, accumulating or discarding broadcasted message. BroadcastFilter are defined as:
 ```java
     /**
-     * Transform or Filter a message. Return null to tell the associated
+     * Transform or Filter a message. Return BroadcastAction(ACTION.ABORT, message)
      * {@link Broadcaster} to discard the message, e.g to not broadcast it.
      *
      * @param originalMessage The original message which was {@link Broadcaster#broadcast(Object)};
@@ -44,7 +44,45 @@ public class StringFilterAggregator implements BroadcastFilter {
     }
 }
 ```
-Until the maxBufferedString size is reached, messages will be buffered. 
+Until the maxBufferedString size is reached, messages will be buffered. BroadcastAction are simply defined as
+```java
+    public class BroadcastAction {
+
+        private final ACTION a;
+        private final Object o;
+        private Object originalMsg;
+
+        public enum ACTION {
+            CONTINUE, ABORT
+        }
+
+        public BroadcastAction(ACTION a, Object o) {
+            this.a = a;
+            this.o = o;
+        }
+
+        public BroadcastAction(Object o) {
+            this.a = ACTION.CONTINUE;
+            this.o = o;
+        }
+
+        public Object message() {
+            return o;
+        }
+
+        public ACTION action() {
+            return a;
+        }
+
+        public Object originalMessage() {
+            return originalMsg;
+        }
+
+        void setOriginalMsg(Object originalMsg) {
+            this.originalMsg = originalMsg;
+        }
+    }
+```
 
 The PerRequestBroadcastFilter extends BroadcastFilter by allowing to manipulate the AtmosphereResource associated with the Browser. This is useful when you need to customize message based on some headers, browsers (like user-agent), etc. The API is defined as:
 ```java
