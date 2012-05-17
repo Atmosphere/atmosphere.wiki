@@ -1,4 +1,4 @@
-The [BroadcasterCache](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html) is an API that allow the caching of Broadcaster's message. Caching message is required if you don't want to loose broadcasted messages. You can loose messages under the following scenario:
+The [BroadcasterCache](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html) is an API that allow the caching of Broadcaster's message. Caching message is required if you don't want to lose broadcasted messages. You can lose messages under the following scenario:
 
 1. When a connection gets closed (by a proxy, a timeout, the browser, the server), the Broadcaster#broadcast operation might still be in the process of delivering a message to that connection. Since that connection is closed, the message will be lost.
 2. Similar to 1, when a Browser reconnects, during the reconnection messages can always be broadcasted and may not be delivered to that connection.
