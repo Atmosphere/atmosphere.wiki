@@ -50,14 +50,7 @@ The Atmosphere Framework contains [several modules](https://github.com/Atmospher
 * Introducing [SwaggerSocket](http://jfarcand.wordpress.com/2012/04/26/transparently-adding-websockets-to-your-application-using-swaggersocket/)
 * [Migrating Atmosphere 0.x to 0.9](https://github.com/Atmosphere/atmosphere/wiki/Migrating-your-Atmosphere-0.x-to-0.9-new-API)
 
-## <font color="green">Documentation</font>
-* [Supported WebServers and Browsers](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers)
-* [Atmosphere PlugIns and Extensions](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-PlugIns-and-Extensions)
-
 ## <font color="green">External Documentations</font> 
 * [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
 * [jquery-socket and Atmosphere](https://github.com/flowersinthesand/jquery-socket/wiki/Sample)
 * [Spring, WebSocket and Atmosphere](https://github.com/ghillert/atmosphere-spring-web-mvc)
-
-## <font color="green">Miscellaneous</font>
-* [[Related Projects|Related Projects]]
