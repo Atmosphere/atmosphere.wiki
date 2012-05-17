@@ -15,7 +15,7 @@ The Atmosphere Framework contains [several modules](https://github.com/Atmospher
 *  <font color="blue">Atmosphere GWT</font>: Atmosphere extension for the [GWT](https://developers.google.com/web-toolkit/) framework.
 
 ## Installing Atmosphere
-[pom.xml and web.xml](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
+[Getting Started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
 
 ## <font color="red">Known WebServer Issues</font>
 * [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
