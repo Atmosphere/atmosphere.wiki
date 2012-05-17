@@ -1,4 +1,18 @@
-The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
+## Introduction
+The Atmosphere Framework is designed to make it easier to build Asynchronous Web applications that include a mix of WebSocket, Comet and RESTful behavior. The Atmosphere Framework is portable and can be deployed on _any Web Server that supports the Servlet Specification 2.3_. 
+
+## Terminology
+
+* **Suspend**: The action of suspending consist of telling the underlying Web Server to not commit the response, e.g. to not send back to the browser the final bytes the browser is waiting for before considering the request completed.
+* **Resume**: The action of resuming consist of completing the response, e.g. committing the response by sending back to the browser the final bytes the browser is waiting for before considering the request completed.
+* **Broadcast**: The action of broadcasting consists of producing a message and distributing that message to one or many suspended responses. The suspended response can then decide to discard the event or send it back to the browser.
+
+## What is the Atmosphere Framework?
+The Atmosphere Framework contains several modules, which can be used depending on your needs:
+
+* Atmosphere Runtime: This module can be used to write POJO written in Java, Scala, JRuby or Groovy.  The main components are [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html) and [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html). An AtmosphereHandler can be used to suspend, resume and broadcast. A Meteor can be used with existing Servlet or Servlet based technology like JSP, JSF, Struts, etc.
+* Atmosphere Annotations: This module defines the set of annotations that can be implemented to support Atmosphere concepts. By default, the Atmosphere Jersey module implements them, but any framework can also add an implementation.
+* Atmosphere Jersey: This module can be used to write REST & Asynchronous Web application.  The REST engine used is [Jersey](http://jersey.java.net/). 
 
 ## <font color="red">Known WebServer Issues</font>
 * [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
@@ -36,8 +50,6 @@ The Atmosphere Framework 0.9 and up documentation main page (WORK IN PROGRESS)
 ## <font color="green">Documentation</font>
 * [Supported WebServers and Browsers](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers)
 * [Atmosphere PlugIns and Extensions](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-PlugIns-and-Extensions)
-* [Atmosphere Framework Concepts](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-Framework-Concepts) Work in Progress
-* [Atmosphere Framework Developer Guide]() Work in Progress
 
 ## <font color="green">External Documentations</font> 
 * [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
