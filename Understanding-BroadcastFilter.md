@@ -1,6 +1,6 @@
 <font color="green">To begin, make sure you have read the [Understanding Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) document before reading this one.</font> 
 
-[BroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) and [PerRequestBroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html) are useful for transforming, accumulating or discarding broadcasted message. BroadcastFilter are defined as:
+[BroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) and [PerRequestBroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html) are useful for transforming, accumulating or discarding broadcasted messages. BroadcastFilter are defined as:
 ```java
     /**
      * Transform or Filter a message. Return BroadcastAction(ACTION.ABORT, message)
