@@ -57,12 +57,7 @@ Let's build a really simple chat to demonstrate how simple the Atmosphere Framew
  42             this.text = text;
  43         }
  44 
- 45         public String toString() {
- 46             return "{ \"text\" : \"" + text + "\",
- 47                 \"author\" : \"" + author + "\" , \"time\" : " + new Date().getTime() + "}";
- 46         }
- 48     }
- 49 }
+ 45 }
 ```
 
 Line by line explanation:
