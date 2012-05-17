@@ -1,1 +1,19 @@
-Work in progress.
+The BroadcasterCache is an API that allow the caching of Broadcaster's message. Caching message is required if you don't want to loose broadcasted messages. You can loose message under the following scenario:
+
+1. When a connection gets closed (by a proxy, a timeout, the browser, the server), the Broadcaster#broadcast operation might still be in the process of delivering a message to that connection. Since that connection is closed, the message will be lost.
+2. Similar to 1, when a Browser reconnects, during the reconnection messages can always be broadcasted and may not be delivered to that connection.
+
+By default, the Atmosphere Framework doesn't install a BroadcasterCache, but ships with two implementations:
+
+* [HeaderBroadcasterCache](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cache/HeaderBroadcasterCache.html): This implementation is using a special header **X-Cache-Date : time** shared between the browser and the server. The header is added every time the server write a response. If the connection drops or the browser reconnects, it sent back that header to tell the server when, in millisecond, the last message was received.
+* [SessionBroadcasterCache](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cache/SessionBroadcasterCache.html) : Similar to HeaderBroadcasterCache, but this time the timestamp is cached inside the HttpSession using the **org.atmosphere.cpr.BroadcasterCache** attribute to store the last message's timestamp sent to the browser.
+
+You can also easily write your own BroadcasterCache. As an example, the Atmosphere's sample for the [jquery-socket](https://github.com/flowersinthesand/jquery-socket) library has a pretty simple custom [implementation](https://github.com/flowersinthesand/jquery-socket/blob/master/samples/atmosphere-ws-stream-longpoll/src/main/java/org/flowersinthesand/chat/EventIdBroadcasterCache.java#L7)
+
+To install a BroadcasterCache, just add, in web.xml:
+```xml
+        <init-param>
+            <param-name>org.atmosphere.cpr.broadcasterCacheClass</param-name>
+            <param-value>org....</param-value>
+        </init-param>
+```
