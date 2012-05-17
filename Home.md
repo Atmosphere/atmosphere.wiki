@@ -8,7 +8,7 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 * **Broadcast**: The action of broadcasting consists of producing a message and distributing that message to one or many suspended responses. The suspended response can then decide to discard the event or send it back to the browser.
 
 ## What is the Atmosphere Framework?
-The Atmosphere Framework contains [several modules](), which can be used depending on your needs.  <font color="green">All modules are supporting Websockets and Comet Technique</font>.
+The Atmosphere Framework contains [several modules](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-PlugIns-and-Extensions), which can be used depending on your needs.  <font color="green">All modules are supporting Websockets and Comet Technique</font>.
 
 *  <font color="blue">Atmosphere Runtime</font>: This module can be used to write POJO written in Java, Scala, JRuby or Groovy.  The main components are [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html), [WebSocketHandler](http://atmosphere.github.com/atmosphere/apidocs/index.html?org/atmosphere/websocket/WebSocketHandler.html) and [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html). An AtmosphereHandler can be used to suspend, resume and broadcast. A Meteor can be used with existing Servlet or Servlet based technology like JSP, JSF, Struts, etc.
 *  <font color="blue">Atmosphere Jersey</font>: This module can be used to write REST & Asynchronous Web application.  The REST engine used is [Jersey](http://jersey.java.net/). 
