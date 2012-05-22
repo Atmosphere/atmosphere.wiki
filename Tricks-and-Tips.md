@@ -37,3 +37,12 @@ public class DetectAtmosphereHandler implements AtmosphereHandler {
     }
 ```
 Download the atmosphere-chat to demo live.
+
+## Multiply messages arrives as single response body
+If you broadcast multiples messages and the underlying Server buffer them in memory, your atmopshere.js callback or function can be invoked with multiple messages instead of a single message. It may not be an issue if you are using text, but if you are using JSON the parsing may fail because your callback/function gets invoked with multiples JSON messages. To prevent that, just add the following [MessageLengthInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/MessageLengthInterceptor.html) and your callback will be invoked only with a single message
+```xml
+        <init-param>
+          <param-name>org.atmosphere.cpr.AtmosphereInterceptor</param-name>
+          <param-value>org.atmosphere.client.MessageLengthInterceptor</param-value>
+        </init-param>
+```
