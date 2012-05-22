@@ -13,6 +13,8 @@ or in atmosphere.xml
             <param-value>org.foo.BarAtmosphereInterceptor, org.bar.FooAtmosphereInterceptor</param-value>
         </applicationConfig>
 ```
+or by annotating your implementation with the [@AtmosphereInterceptorService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereInterceptorService.html) annotation.
+
 The AtmosphereInterceptor API looks like
 ```java
 public interface AtmosphereInterceptor {
