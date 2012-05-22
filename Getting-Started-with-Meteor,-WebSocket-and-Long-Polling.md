@@ -23,7 +23,7 @@ Let's build a really simple chat to demonstrate how simple the Atmosphere Framew
  10 import java.util.Date;
  11 
  12 import static org.atmosphere.cpr.AtmosphereResource.TRANSPORT.LONG_POLLING;
- 13 
+ 13 @MeteorService
  14 public class MeteorChat extends HttpServlet {
  15 
  16     @Override
