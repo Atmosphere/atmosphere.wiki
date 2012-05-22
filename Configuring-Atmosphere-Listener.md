@@ -1,4 +1,4 @@
-The AtmosphereFramework supports several events listener that can be used to monitor when a connection gets suspended, resumed, timed out or cancelled. Those listeners can be used to track and clean state associated with a connection. 
+The AtmosphereFramework supports several events listeners that can be used to monitor when a connection gets suspended, resumed, timed out or cancelled. Those listeners can be used to track and clean state associated with a connection. 
 
 ### Using an AsyncSupportListener
 You can configure [AsyncSupportListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AsyncSupportListener.html) by implementing the interface and by annotating it using an [AsyncSupportListenerService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/AsyncSupportListenerService.html) annotation. The interface is defined as:
