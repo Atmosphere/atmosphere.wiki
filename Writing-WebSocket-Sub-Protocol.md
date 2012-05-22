@@ -13,6 +13,8 @@ or in atmosphere.xml
             <param-value>org.foo.BarrWebSocketProtocol</param-value>
         </applicationConfig>
 ```
+or by annotating your implementation using the [WebSocketProtocolService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/WebSocketProtocolService.html) annotation.
+
 The API is defined as
 ```java
     /**
