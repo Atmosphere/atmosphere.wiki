@@ -54,8 +54,8 @@ The AtmosphereServlet is defined as:
 </web-app>
 ```
 The available init-param are described in that [document](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml).
-### AtmosphereServlet
-The AtmosphereServlet is defined as:
+### AtmosphereFilter
+The AtmosphereFilter is defined as:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app version="2.5" xmlns="http://java.sun.com/xml/ns/javaee"
