@@ -27,7 +27,7 @@ public interface AsyncSupportListener {
      * @param request an AtmosphereRequest
      * @param response an AtmosphereResponse
      */
-    void onDisconnect(AtmosphereRequest request, AtmosphereResponse response);
+    void onClose(AtmosphereRequest request, AtmosphereResponse response);
     /**
      * Invoked when an AtmosphereResource gets destroyed
      * @param request an AtmosphereRequest
