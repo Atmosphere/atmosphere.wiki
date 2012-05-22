@@ -100,6 +100,7 @@ If you are using Atmosphere Runtime, you can configure your application using an
 * [WebSocketHandlerService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/WebSocketHandlerService.html) : If you want to write pure [WebSocket]() application.
 * [WebSocketProtocolService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/WebSocketProtocolService.html) : If you want to write your own [WebSocketProtocol]() support for Atmosphere.
 * [AtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereInterceptorService.html) : Install [AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism/_edit)
+* [AsyncSupportListenerService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/AsyncSupportListenerService.html) : You can install a [global events listener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AsyncSupportListener.html) using that annotation. Read this [document](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-Listener) for more information.
 
 #### Using atmosphere.xml
 You can configure Atmosphere using an atmosphere.xml file located under META_INF/. The atmopshere.xml file takes the form of:
