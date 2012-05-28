@@ -10,10 +10,19 @@ By default, the Atmosphere Framework doesn't install a BroadcasterCache, but shi
 
 You can also easily write your own BroadcasterCache. As an example, the Atmosphere's sample for the [jquery-socket](https://github.com/flowersinthesand/jquery-socket) library has a pretty simple custom [implementation](https://github.com/flowersinthesand/jquery-socket/blob/master/samples/atmosphere-ws-stream-longpoll/src/main/java/org/flowersinthesand/chat/EventIdBroadcasterCache.java#L7)
 
-To install a BroadcasterCache, just add, in web.xml:
+To install a BroadcasterCache, just add, in web.xml or application.xml:
 ```xml
         <init-param>
             <param-name>org.atmosphere.cpr.broadcasterCacheClass</param-name>
             <param-value>org....</param-value>
         </init-param>
+```
+You can also annotate your implementation by using the @BroadcasterCacheService as:
+```java
+  @BroadcasterCacheService
+  public class MyBroadcasterCache implements BroadcasterCache {...}
+```
+You can also configure them at runtime, per Broadcaster, by doing
+```java
+   Broadcaster.getBroadcasterConfig().setBroadcasterCache(new MyBroadcasterCache());
 ```
