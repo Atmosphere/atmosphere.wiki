@@ -41,6 +41,11 @@ or in atmosphere.xml
             <param-value>org...</param-value>
         </applicationConfig>
 ```
+You can also annotate your Broadcaster implementation by using the BroadcasterService annotation:
+```java
+   @BroadcasterService
+   public class MyBroadcaster implements Broadcaster {...}
+```
 ### Atmosphere auto discovery of Broadcaster
 Atmosphere is able to auto discover the following Broadcaster when available on the classpath
 * [RedisBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/plugin/redis/RedisBroadcaster.html)
