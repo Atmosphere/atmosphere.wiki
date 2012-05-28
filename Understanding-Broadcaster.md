@@ -22,6 +22,9 @@ If user 'jfarcand" wants to be notified when 'atmo_framework' publish a tweet, y
 ```
 You can create channel (or Broadcaster) on the fly, using the [BroadcasterFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterFactory.html) class.
 
+### BroadcasterConfig
+A unique instance of [BroadcasterConfig](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html) is always associated with a Broadcaster. You can use a BroadcasterConfig to set ExecutorServices, add [BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter) and set a [BroadcasterCache](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcasterCache). 
+
 ### Configuring the default [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html)
 By default, Atmosphere is using the [DefaultBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcaster.html) and [JerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/JerseyBroadcaster.html) if atmosphere-jersey is used. You can either extends those Broadcaster or write your own. You can configure it by doing:
 In web.xml
