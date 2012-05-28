@@ -17,11 +17,6 @@ The Atmosphere Framework contains [several modules](https://github.com/Atmospher
 ## Installing Atmosphere
 [Getting Started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
 
-## <font color="red">Known WebServer Issues</font>
-* [Tomcat WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Tomcat-WebSockets-issues-and-workaround)
-* [GlassFish WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/GlassFish-WebSocket-Issues)
-* [Safari WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Safari-and-WebSockets-Issues)
-
 ## <font color="green">Getting Started</font>
 * [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
 * [Using Meteor API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling)
@@ -36,19 +31,22 @@ The Atmosphere Framework contains [several modules](https://github.com/Atmospher
 * [Understanding BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter)
 * [Understanding Atmosphere's events listeners](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-Listener)
 
+## <font color="green">Advanced Topics</font>
+* [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
+* [Writing WebSocket sub protocol](https://github.com/Atmosphere/atmosphere/wiki/Writing-WebSocket-Sub-Protocol)
+
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
 * Server Side: [atmosphere.xml and web.xml configuration](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml)
 * Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
 
+## <font color="red">Known WebServer Issues</font>
+* [Make sure you read this before starting](https://github.com/Atmosphere/atmosphere/wiki/WebServer-Issues)
+
 ## <font color="green">References</font> 
 * [Getting Started with the Sample](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-samples)
 * [Supported WebServers and Browsers](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers)
 * [Atmosphere PlugIns and Extensions](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-PlugIns-and-Extensions)
-
-## <font color="green">Advanced Topics</font>
-* [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
-* [Writing WebSocket sub protocol](https://github.com/Atmosphere/atmosphere/wiki/Writing-WebSocket-Sub-Protocol)
 
 ## <font color="green">News</font>
 * Introducing [SwaggerSocket](http://jfarcand.wordpress.com/2012/04/26/transparently-adding-websockets-to-your-application-using-swaggersocket/)
