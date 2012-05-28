@@ -49,6 +49,6 @@ When the Atmosphere Framework is stopped.
 The framework ships with some AtmosphereHandler implementation that can be extended easily:
 * [AbstractReflectorAtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/handler/AbstractReflectorAtmosphereHandler.html) : contains an implementation of the onStateChanged method.
 * [ReflectorServletProcessor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/handler/ReflectorServletProcessor.html) : used by the framework to support Servlet Based Technology like Jersey, Wicket, Grails, etc.
-* [SimpleWebSocketAtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/handler/SimpleWebSocketAtmosphereHandler.html)
+* [SimpleWebSocketAtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/handler/SimpleWebSocketAtmosphereHandler.html): A very simple handler for implementing WebSocket. It is recommended to use the [WebSocketHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-WebSocketHandler) API instead of AtmosphereHandler if you are planning to write pure WebSockets applications.
 
 To get started, read this [document](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
