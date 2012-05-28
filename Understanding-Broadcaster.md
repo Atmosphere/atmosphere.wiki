@@ -1,3 +1,27 @@
+### Understanding Broadcaster
+A Broadcaster implements the publish/subscribe paradigm. An application can subscribe to one or many Broadcaster to get notified about events.  By default, a single Broadcaster is created by the framework and associated with every new [AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource). The default Broadcaster's id is always "/*", which means that if you invoke
+```java
+ broadcaster.broadcast("hello");
+```
+all AtmosphereResource will gets notified and will have a chance to handle the event. You can associate a Broadcaster with an AtmosphereResource by doing
+```java
+  atmosphereResource.setBroadcaster(broadcaster);
+```
+You can associate an AtmosphereResource to several Broadcasters by doing
+```java
+ broadcaster.addAtmosphereResource(atmosphereResource);
+```
+As an example, implementing a Twitter like application using the Atmosphere Framework would consist of creating one Broadcaster per Twitter account:
+```java
+ Broadcaster b = BroadcasterFactory.getDefault().get("jfarcand");
+ Broadcaster b2 = BroadcasterFactory.getDefault().get("atmo_framework");
+```
+If user 'jfarcand" wants to be notified when 'atmo_framework' publish a tweet, you just associate the AtmosphereResource representing 'jfarcand' to the 'atmo_framework' Broadcaster:
+```java
+  b2.addAtmosphereResource(atmosphereResource);
+```
+You can create channel (or Broadcaster) on the fly, using the [BroadcasterFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterFactory.html) class.
+
 ### Configuring the default [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html)
 By default, Atmosphere is using the [DefaultBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcaster.html) and [JerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/JerseyBroadcaster.html) if atmosphere-jersey is used. You can either extends those Broadcaster or write your own. You can configure it by doing:
 In web.xml
