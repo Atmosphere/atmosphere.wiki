@@ -23,7 +23,7 @@ You can see a Broadcaster as a "topic" or "channel". You can subscribe to channe
 ```java
   broadcaster.addAtmosphereResource(atmosphereResource);
 ```
-Once added, messages or events will be delivered to an AtmosphereResource every time Broadcaster#broadcast gets invoked. An AtmosphereResource is associated with an [AtmosphereResourceEvent](), which always contains the last broadcasted events. You can get it by doing
+Once added, messages or events will be delivered to an AtmosphereResource every time Broadcaster#broadcast gets invoked. An AtmosphereResource is associated with an [AtmosphereResourceEvent](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEvent.html), which always contains the last broadcasted events. You can get it by doing
 ```java
   Object message = atmosphereResource.getAtmosphereResourceEvent().getMessage();
 ```
