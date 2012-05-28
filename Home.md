@@ -17,19 +17,19 @@ The Atmosphere Framework contains [several modules](https://github.com/Atmospher
 ## Installing Atmosphere
 [Getting Started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
 
-## <font color="green">Getting Started</font>
-* [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
-* [Using Meteor API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling)
-* [Using AtmosphereHandler API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
-* [Tricks and Tips](https://github.com/Atmosphere/atmosphere/wiki/Tricks-and-Tips)
-
-## <font color="green">Must Read</font>
+## <font color="green">Concepts & Architecture</font>
 * [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
 * [Understanding AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource)
 * [Understanding Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster)
 * [Understanding BroadcasterCache](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcasterCache)
 * [Understanding BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter)
 * [Understanding Atmosphere's events listeners](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-Listener)
+
+## <font color="green">Getting Started</font>
+* [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
+* [Using Meteor API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling)
+* [Using AtmosphereHandler API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
+* [Tricks and Tips](https://github.com/Atmosphere/atmosphere/wiki/Tricks-and-Tips)
 
 ## <font color="green">Advanced Topics</font>
 * [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
