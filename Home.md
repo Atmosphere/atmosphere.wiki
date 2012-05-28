@@ -22,11 +22,6 @@ The Atmosphere Framework contains [several modules](https://github.com/Atmospher
 * [GlassFish WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/GlassFish-WebSocket-Issues)
 * [Safari WebSockets Issues](https://github.com/Atmosphere/atmosphere/wiki/Safari-and-WebSockets-Issues)
 
-## <font color="green">API</font>
-* Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
-* Server Side: [atmosphere.xml and web.xml configuration](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml)
-* Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
-
 ## <font color="green">Getting Started</font>
 * [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
 * [Using Meteor API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling)
@@ -40,6 +35,11 @@ The Atmosphere Framework contains [several modules](https://github.com/Atmospher
 * [Understanding BroadcasterCache](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcasterCache)
 * [Understanding BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter)
 * [Understanding Atmosphere's events listeners](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-Listener)
+
+## <font color="green">API</font>
+* Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
+* Server Side: [atmosphere.xml and web.xml configuration](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml)
+* Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
 
 ## <font color="green">References</font> 
 * [Getting Started with the Sample](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-samples)
