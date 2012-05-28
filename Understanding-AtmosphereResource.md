@@ -1,5 +1,7 @@
 <font color="green">This document describes the AtmosphereResource concept. If your application uses atmosphere-jersey, you can skip this document (but you can always inject AtmosphereResource in Jersey)</font>
 
+### AtmosphereResource concept
+
 The [AtmosphereResource](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html) is the central piece of the Atmosphere Framework. An AtmosphereResource represents a remote connection. You can also see an AtmosphereResource as a communication channel between a browser and an application. An application use an AtmosphereResource to handle the life cycle of the connection. For example, to tell the Atmosphere Framework to not close connection and leave it open for later use by calling 
 ```java
     atmosphereResource.suspend();
@@ -38,4 +40,19 @@ You can attach [events listeners](https://github.com/Atmosphere/atmosphere/wiki/
 ```java
   atmosphereResource.addEventListener(new AtmosphereResourceEventListenerAdapter() ...);
 ```
-AtmosphereResource are closely tie with [AtmosphereHandler](). 
+AtmosphereResource are closely tie with AtmosphereHandler. Read this [document](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereHandler) if you want to learn more about it.
+
+### AtmosphereResourceFactory
+An AtmosphereResource has a unique identifier that can be retrieved using
+```java
+  String uuid = atmosphereResource.uuid();
+```
+Since, by default, an AtmosphereResource is always associated with one or several Broadcasters, you can store that unique id and later retrieve its associated AtmosphereResource using the [AtmosphereResourceFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceFactory.html):
+```java
+  AtmosphereResource r = AtmosphereResourceFactor.find(uuid);
+```
+The AtmosphereResourceFactor will looks inside all available Broadcasters. You can also remove an AtmosphereResource from all Broadcasters by doing
+```java
+   AtmosphereResource r = AtmosphereResourceFactor.remove(uuid);
+```
+That means no more events will be written back to the client, unless you use the AtmosphereResource.write API directly.
