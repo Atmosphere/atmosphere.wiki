@@ -35,6 +35,7 @@ The Atmosphere Framework contains [several modules](https://github.com/Atmospher
 
 ## <font color="green">Must Read</font>
 * [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
+* [Understanding AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource)
 * [Understanding Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster)
 * [Understanding BroadcasterCache](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcasterCache)
 * [Understanding BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter)
