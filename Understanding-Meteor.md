@@ -4,5 +4,4 @@ You can retrieve Meteor, from any Servlet Based implementation, by simply doing:
 ```java
   Meteor m = Meteor.build(httpServletRequest);
 ```
-
-See this [document](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling) for a Meteor introduction.
+You can suspend, resume and broadcast from a Meteor and also attach events listeners. See this [document](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling) for a Meteor introduction.
