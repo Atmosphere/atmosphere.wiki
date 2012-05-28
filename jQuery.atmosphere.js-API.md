@@ -120,6 +120,8 @@ Invoked when an unexpected error occurs
 Invoked when the client reconnect to the server
 #### **onMessagePublished**(AtmosphereRequest, AtmosphereResponse)
 Invoked when the request.transport value is polling and a response was sent back by the server.
+#### **onTransportFailed**(errorMsg, AtmosphereRequest)
+Invoked when the request.transport fail because it is not supported by the client or the server. You can reconfigure a new transport (request.transport) from that function.
 
 ## <font color="green">AtmosphereResponse</font>
 The AtmosphereResponse which gets passed to AtmosphereRequest's function is defined as
