@@ -22,6 +22,31 @@ If user 'jfarcand" wants to be notified when 'atmo_framework' publish a tweet, y
 ```
 You can create channel (or Broadcaster) on the fly, using the [BroadcasterFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterFactory.html) class.
 
+### MetaBroadcaster
+The MetaBroadcaster utility class can be really helpful when you want to broadcast messages to all or a subset of existing Broadcaster. For example, executing
+```java
+  MetaBroadcaster.getDefault().broadcast("/*", "hello world");
+``` 
+will broadcast the "hello world" message to all AtmosphereResource associated to all Broadcaster. To be more specific, assume you create
+```java
+  BroadcasterFactory.getDefault().get("/a");
+  BroadcasterFactory.getDefault().get("/a/a1");
+  BroadcasterFactory.getDefault().get("/a/a2");
+  BroadcasterFactory.getDefault().get("/b");
+  BroadcasterFactory.getDefault().get("/c");
+```
+Doing
+```java
+   MetaBroadcaster.getDefault().broadcast("/a/*", "hello world");
+```
+is equivalent of doing:
+```java
+  // Retrieve the Broadcaster named "/a/a1"
+  BroadcasterFactory.getDefault().lookup("/a/a1", true).broadcast("hello world");
+  // Retrieve the Broadcaster named "/a/a2"
+  BroadcasterFactory.getDefault().lookup("/a/a2", true).broadcast("hello world");
+```
+
 ### BroadcasterConfig
 A unique instance of [BroadcasterConfig](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html) is always associated with a Broadcaster. You can use a BroadcasterConfig to set ExecutorServices, add [BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter) and set a [BroadcasterCache](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcasterCache). 
 
