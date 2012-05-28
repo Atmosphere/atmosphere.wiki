@@ -23,7 +23,7 @@ If user 'jfarcand" wants to be notified when 'atmo_framework' publish a tweet, y
 You can create channel (or Broadcaster) on the fly, using the [BroadcasterFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterFactory.html) class.
 
 ### MetaBroadcaster
-The MetaBroadcaster utility class can be really helpful when you want to broadcast messages to all or a subset of existing Broadcaster. For example, executing
+The [MetaBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/index.html?org/atmosphere/cpr/MetaBroadcaster.html) utility class can be really helpful when you want to broadcast messages to all or a subset of existing Broadcaster. For example, executing
 ```java
   MetaBroadcaster.getDefault().broadcast("/*", "hello world");
 ``` 
