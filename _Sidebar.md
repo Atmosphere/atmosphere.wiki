@@ -1,5 +1,4 @@
 ## <font color="green">Concepts & Architecture</font>
-* [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
 * [Understanding AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource)
 * [Understanding AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereHandler)
 * [Understanding WebSocketHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-WebSocketHandler)
