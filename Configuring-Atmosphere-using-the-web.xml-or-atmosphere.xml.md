@@ -206,12 +206,6 @@ The following elements can be utilized to configure your Atmosphere's applicatio
         <td>This properly can be used with Jetty and BlockingIOCometSupport. Other WebServer supports detection of idle connection (idle or remotely closed) should not use that property.</td>
     </tr>
     <tr>
-        <td>org.atmosphere.cpr.Trackable</td>
-        <td>false</td>
-        <td>Enable the <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Trackable.html">Trackable</a> mechanism</td>
-        <td>make sure you understand how Trackable works as it can cause OOM. </td>
-    </tr>
-    <tr>
         <td>org.atmosphere.cpr.allowQueryStreamAsPostOrGet</td>
         <td>true</td>
         <td>Allow query string to be decoded and passed as request's header as well as query string.</td>
