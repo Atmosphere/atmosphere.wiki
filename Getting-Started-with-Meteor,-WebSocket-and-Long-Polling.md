@@ -95,7 +95,7 @@ For the client we are using the [atmosphere.js](https://github.com/Atmosphere/at
  26         try {
  27             var json = JSON.parse(message);
  28         } catch (e) {
- 29             console.log('This doesn\'t look like a valid JSON: ', message.data);
+ 29             console.log('This doesn't look like a valid JSON: ', message.data);
  30             return;
  31         }
  32 
