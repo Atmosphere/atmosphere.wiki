@@ -93,7 +93,7 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.resumeOnBroadcast</td>
         <td>false</td>
-        <td>Force Atmosphere to invoke <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#resume(">AtmosphereResource#resume()</a>) after the first Broadcaster#broadcast(Object)} invocation.</td>
+        <td>Force Atmosphere to invoke <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#resume()"AtmosphereResource#resume()</a> after the first Broadcaster#broadcast(Object) invocation.</td>
         <td>Set the value to true if your application is using only long-polling as transport.</td>
     </tr>
     <tr>
