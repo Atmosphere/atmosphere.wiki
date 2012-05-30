@@ -28,7 +28,7 @@ The [jQuery-Socket](https://github.com/flowersinthesand/jquery-socket) javascrip
 
 ## Atmosphere PlugIns 
 ### GWT
-The atmosphere-gwt plugin add Atmosphere support to GWT. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-demo) or [download](http://search.maven.org/#search|ga|1|atmosphere%20gwt)
+The atmosphere-gwt plugin add Atmosphere support to GWT. The easiest way to get started with that module is to look at our samples [gwt-demo](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-demo), [gwt-chat](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-chat), [gwt-jsdemo](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-jsdemo) and [gwt-connection-sharing](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-conn-share) or [download](http://search.maven.org/#search|ga|1|g:"org.atmosphere.samples"%20atmosphere%20gwt)
 
 ### Spring
 The atmosphere-string plugin add Atmosphere Support to [Spring](http://www.springsource.org/). The easiest way to get started with that module is to look at out samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/spring-websocket) or [download](http://search.maven.org/#search|ga|1|atmosphere%20spring). The are also many other way (just Google Atmosphere + Spring)
