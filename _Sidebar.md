@@ -23,10 +23,4 @@
 * Server Side: [atmosphere.xml and web.xml configuration](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml)
 * Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
 
-## <font color="red">Known WebServer Issues</font>
-* [Make sure you read this before starting](https://github.com/Atmosphere/atmosphere/wiki/WebServer-Issues)
 
-## <font color="green">References</font> 
-* [Getting Started with the Sample](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-samples)
-* [Supported WebServers and Browsers](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers)
-* [Atmosphere PlugIns and Extensions](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-PlugIns-and-Extensions)
