@@ -95,7 +95,7 @@ For the client we are using the [atmosphere.js](https://github.com/Atmosphere/at
  26         try {
  27             var json = JSON.parse(message);
  28         } catch (e) {
- 29             console.log('This doesn't look like a valid JSON: ', message.data);
+ 29             console.log('This does n0t look like a valid JSON: ', message.data);
  30             return;
  31         }
  32 
@@ -113,7 +113,7 @@ For the client we are using the [atmosphere.js](https://github.com/Atmosphere/at
  44     };
  45 
  46     request.onError = function(response) {
- 47         content.html($('<p>', { text: 'Sorry, but there\'s some problem with your '
+ 47         content.html($('<p>', { text: 'Sorry, but there is some problem with your '
  48             + 'socket or the server is down' }));
  49     };
  50 
