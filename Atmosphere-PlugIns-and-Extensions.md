@@ -2,9 +2,6 @@
 ### Netty Framework
 The Netty Framework can runs Atmosphere natively. Check the [NettoSphere](https://github.com/Atmosphere/nettosphere) pages for more information.
 
-### SocketIO
-The [SocketIO Protocol](http://socket.io/) is supported by Atmosphere and the SocketIO Javascript can be used to write async application.
-
 ### Wicket
 The [Apache Wicket](http://wicket.apache.org/) framework supports Atmosphere (Wicket Atmosphere module). There is a an [official integration with 6.0.0-beta2](http://apache-wicket.1842946.n4.nabble.com/Wicket-Atmosphere-integration-td4527983.html) and also a simple [sample](http://search.maven.org/#search|ga|1|atmosphere%20wicket) that ship with Atmosphere.
 
@@ -30,6 +27,9 @@ The [Apache Tuscany](http://tuscany.apache.org/) framework ships [with a binding
 The [jQuery-Socket](https://github.com/flowersinthesand/jquery-socket) javascript library supports Atmosphere. See there [samples](https://github.com/flowersinthesand/jquery-socket/wiki/Sample) page for more information.
 
 ## Atmosphere PlugIns 
+### SocketIO
+The [SocketIO Protocol](http://socket.io/) is supported by Atmosphere and the SocketIO Javascript can be used to write async application. Take a look at the [native](https://github.com/Atmosphere/atmosphere/blob/master/samples/native-socketio-chat/src/main/webapp/index.html) and [normal](https://github.com/Atmosphere/atmosphere/blob/master/samples/socketio-chat/src/main/webapp/javascript/application.js#L1) demo for a quick start!
+
 ### GWT
 The atmosphere-gwt plugin add Atmosphere support to GWT. The easiest way to get started with that module is to look at our samples [gwt-demo](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-demo), [gwt-chat](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-chat), [gwt-jsdemo](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-jsdemo) and [gwt-connection-sharing](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-conn-share) or [download](http://search.maven.org/#search|ga|1|g:"org.atmosphere.samples"%20atmosphere%20gwt)
 
