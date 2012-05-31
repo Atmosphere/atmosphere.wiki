@@ -174,3 +174,15 @@ If you plan to use Spring or GWT, take a look at their specific samples.
         <td>[Meteor](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/PushPage.java#L40)</td>
         <td>[Wicket](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/ClockPanel.java)</td>
     </tr>
+    <tr>
+        <td>[twitter-live-feed](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-twitter-live-feed%22)</td>
+        <td>This sample demonstrates how to use jQuery.atmosphere.js to implements a real time Twitter Search using a simple Jersey Resource. It also demonstrate how BroadcastFilter can be used to mark to handle large set of data to send back to the client</td>
+        <td>[Jersey Resource](https://github.com/Atmosphere/atmosphere/blob/master/samples/twitter-live-feed/src/main/java/org/atmosphere/samples/twitter/TwitterFeed.java#L48)</td>
+        <td>[JavaScript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/twitter-live-feed/src/main/webapp/index.html#L34)</td>
+    </tr>
+    <tr>
+        <td>[wicket-clock](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-wicket-clock%22)</td>
+        <td>This sample demonstrates how Atmosphere can be used with the Wicket Framework</td>
+        <td>[Meteor](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/PushPage.java#L40)</td>
+        <td>[Wicket](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/ClockPanel.java)</td>
+    </tr>
