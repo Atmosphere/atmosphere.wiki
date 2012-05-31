@@ -40,8 +40,6 @@ Let's build a really simple chat to demonstrate how simple the Atmosphere Framew
  27         // Message looks like { "author" : "foo", "message" : "bar" }
  28         String author = body.substring(body.indexOf(":") + 2, body.indexOf(",") - 1);
  29         String message = body.substring(body.lastIndexOf(":") + 2, body.length() - 2);
- 28         String author = body.substring(body.indexOf(":") + 2, body.indexOf(",") - 1);
- 29         String message = body.substring(body.lastIndexOf(":") + 2, body.length() - 2);
  30
  31         BroadcasterFactory.getDefault().lookup(DefaultBroadcaster.class, "/*").
  32             broadcast(new Data(author, message).toString());
