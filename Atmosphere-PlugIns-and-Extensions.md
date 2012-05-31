@@ -2,8 +2,11 @@
 ### Netty Framework
 The Netty Framework can runs Atmosphere natively. Check the [NettoSphere](https://github.com/Atmosphere/nettosphere) pages for more information.
 
+### SocketIO
+The [SocketIO Protocol](http://socket.io/) is supported by Atmosphere and the SocketIO Javascript can be used to write async application.
+
 ### Wicket
-The [Apache Wicket](http://wicket.apache.org/) framework supports Atmosphere. There is a work in progress [official integration](http://apache-wicket.1842946.n4.nabble.com/Wicket-Atmosphere-integration-td4527983.html) and also a simple [sample](http://search.maven.org/#search|ga|1|atmosphere%20wicket) that ship with Atmosphere.
+The [Apache Wicket](http://wicket.apache.org/) framework supports Atmosphere (Wicket Atmosphere module). There is a an [official integration with 6.0.0-beta2](http://apache-wicket.1842946.n4.nabble.com/Wicket-Atmosphere-integration-td4527983.html) and also a simple [sample](http://search.maven.org/#search|ga|1|atmosphere%20wicket) that ship with Atmosphere.
 
 ### Vaadin
 The [Vaadin](https://vaadin.com/home) Framework supports Atmosphere via the [DontPush addon](https://vaadin.com/directory#addon/dontpush-ozonelayer)
