@@ -140,6 +140,6 @@ If you are using Atmosphere's Jersey module, you can add listeners by adding the
 Or programmatically using the [SuspendResponse](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/SuspendResponse.html) API:
 ```java
         return new SuspendResponse.SuspendResponseBuilder<String>()
-                .addListener(nnew WebSocketEventListenerAdapter() {...} )
+                .addListener(new WebSocketEventListenerAdapter() {...} )
                 .build();
 ```
