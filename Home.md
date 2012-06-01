@@ -42,22 +42,10 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 ## <font color="green">News</font>
 * Introducing [SwaggerSocket](http://jfarcand.wordpress.com/2012/04/26/transparently-adding-websockets-to-your-application-using-swaggersocket/)
 * [Migrating Atmosphere 0.x to 0.9](https://github.com/Atmosphere/atmosphere/wiki/Migrating-your-Atmosphere-0.x-to-0.9-new-API)
+* [Migrating Atmosphere 0.9.5 to 1.0.0](https://github.com/Atmosphere/atmosphere/wiki/Migrating-your-application-from-0.9.5-to-1.0.0)
 
 ## <font color="green">External Documentations</font> 
 * [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
 * [jquery-socket and Atmosphere](https://github.com/flowersinthesand/jquery-socket/wiki/Sample)
 * [Spring, WebSocket and Atmosphere](https://github.com/ghillert/atmosphere-spring-web-mvc)
 
-<script type="text/javascript">
-
-  var _gaq = _gaq || [];
-  _gaq.push(['_setAccount', 'UA-31990725-1']);
-  _gaq.push(['_trackPageview']);
-
-  (function() {
-    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-  })();
-
-</script>
