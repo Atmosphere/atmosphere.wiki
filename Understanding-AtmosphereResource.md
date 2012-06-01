@@ -15,7 +15,7 @@ If you are familiar with the Servlet technology, [AtmosphereRequest](http://atmo
 ```java
   atmosphereResource.write("hello").write("world");
 ```
-An AtmosphereResource gets delivered to an [AtmosphereHanler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html), and created every time a new connection is made. 
+An AtmosphereResource gets delivered to an [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html), and created every time a new connection is made. 
 
 An AtmosphereResource is always associated with one or several channel of communication (read [Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster)). When created, a Broadcaster is always associated with an AtmosphereResource and can be retrieved using
 ```java
