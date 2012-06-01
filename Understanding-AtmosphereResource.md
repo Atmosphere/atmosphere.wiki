@@ -11,7 +11,7 @@ You can read information about the request and populate the response from an Atm
    AtmosphereRequest = atmosphereResource.getRequest();
    AtmosphereResponse = atmosphereResource.getResponse();
 ```
-If you are familiar with the Servlet technology, [AtmosphereRequest](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereRequest.html)/[AtmosphereResource](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResponse.html) can be seen as HttpServletRequest/Response. You can read/write using those objects. You can write messages (or events) using the AtmosphereResponse or directly using the AtmosphereResoure:
+If you are familiar with the Servlet technology, [AtmosphereRequest](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereRequest.html)/[AtmosphereResource](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResponse.html) can be seen as HttpServletRequest/Response. You can read/write using those objects. You can write messages (or events) using the AtmosphereResponse or directly using the AtmosphereResource:
 ```java
   atmosphereResource.write("hello").write("world");
 ```
