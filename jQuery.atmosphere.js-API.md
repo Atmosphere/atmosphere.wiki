@@ -1,4 +1,4 @@
-The jQuery.atmosphere.js client supports maybe features. This document describes all the features and how to use it. Using the script is simple and can be summarized as:
+The `jQuery.atmosphere.js` client supports many features. This document describes all the features and how to use it. Using the script is simple and can be summarized as:
 
 1. Create a Request object
 2. Subscribe
