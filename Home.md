@@ -38,6 +38,7 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 * [Make sure you read this before starting](https://github.com/Atmosphere/atmosphere/wiki/WebServer-Issues)
 
 ## <font color="green">References</font> 
+* [Getting started with Cometd](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-Cometd)
 * [Getting Started with the Sample](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-samples)
 * [Supported WebServers and Browsers](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers)
 * [Atmosphere PlugIns and Extensions](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-PlugIns-and-Extensions)
@@ -51,4 +52,3 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 * [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
 * [jquery-socket and Atmosphere](https://github.com/flowersinthesand/jquery-socket/wiki/Sample)
 * [Spring, WebSocket and Atmosphere](https://github.com/ghillert/atmosphere-spring-web-mvc)
-
