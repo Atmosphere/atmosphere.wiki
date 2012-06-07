@@ -22,6 +22,7 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 * [Using Meteor API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling)
 * [Using AtmosphereHandler API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
 * [Using Socket.IO](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Socket.IO)
+* [Writing HTML5 Server Side Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Side-Events)
 * [Tricks and Tips](https://github.com/Atmosphere/atmosphere/wiki/Tricks-and-Tips)
 
 ## <font color="green">Advanced Topics</font>
