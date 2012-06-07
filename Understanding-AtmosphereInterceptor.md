@@ -3,7 +3,7 @@ The Framework ships with several implementation of [AtmosphereInterceptor](). In
 * [JSONPAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/JSONPAtmosphereInterceptor.html): Add supports for JSONP/Callback transport. Installed by default.
 * [AtmosphereResourceLifecycleInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/AtmosphereResourceLifecycleInterceptor.html): Manage the life cycle of an AtmosphereResource. By default, the interceptor always suspend GET requests, and automatically resume/flush/handle the Response's state.
 * [MessageLengthInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/MessageLengthInterceptor.html): An interceptor that add a special String "|" at the end of a broadcasted message, allowing the atmosphere.js javascript client to detect if one or several messages where aggregated in one write operations and delivered as a single message. 
-*[BroadcastOnPostAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/BroadcastOnPostAtmosphereInterceptor.html) : An interceptor that broadcast the request's body after it has been delivered to an AtmosphereHandler.
+* [BroadcastOnPostAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/BroadcastOnPostAtmosphereInterceptor.html) : An interceptor that broadcast the request's body after it has been delivered to an AtmosphereHandler.
 
 ### Reducing the number of code in your application
 Without interceptor, an AtmosphereHandler would looks like
