@@ -5,9 +5,50 @@ The Framework ships with several implementation of [AtmosphereInterceptor](). In
 * [MessageLengthInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/MessageLengthInterceptor.html): An interceptor that add a special String "|" at the end of a broadcasted message, allowing the atmosphere.js javascript client to detect if one or several messages where aggregated in one write operations and delivered as a single message. 
 *[BroadcastOnPostAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/BroadcastOnPostAtmosphereInterceptor.html) : An interceptor that broadcast the request's body after it has been delivered to an AtmosphereHandler.
 
-For example, if you don't want to manage the AtmosphereResource lifecycle, you can do:
+### Reducing the number of code in your application
+Without interceptor, an AtmosphereHandler would looks like
 ```java
-@AtmosphereHandlerService(path = "/chat", interceptors= {"org.atmosphere.interceptor.AtmosphereResourceLifecycleInterceptor"})
+@AtmosphereHandlerService(path="/chat")
+public class ChatAtmosphereHandler implements AtmosphereHandler {
+
+    @Override
+    public void onRequest(AtmosphereResource r) throws IOException {
+
+        AtmosphereRequest req = r.getRequest();
+        // First, tell Atmosphere to allow bi-directional communication by suspending.
+        if (req.getMethod().equalsIgnoreCase("GET")) {
+                r.suspend();
+        // Second, broadcast message to all connected users.
+        } else if (req.getMethod().equalsIgnoreCase("POST")) {
+            r.getBroadcaster().broadcast(req.getReader().readLine().trim());
+        }
+    }
+
+    @Override
+    public void onStateChange(AtmosphereResourceEvent event) throws IOException {
+        AtmosphereResource r = event.getResource();
+        AtmosphereResponse res = r.getResponse();
+
+        if (event.isSuspended()) {
+            ...
+
+            switch (r.transport()) {
+                case JSONP:
+                case AJAX:
+                case LONG_POLLING:
+                    event.getResource().resume();
+                    break;
+                default:
+                    res.getWriter().flush();
+                    break;
+            }
+        } 
+    }
+```
+Now let the framework manage the Atmosphereresource dore :
+```java
+@AtmosphereHandlerService(path = "/chat", interceptors=
+{"org.atmosphere.interceptor.AtmosphereResourceLifecycleInterceptor"})
 public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
 
     @Override
@@ -27,7 +68,8 @@ public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
 ```
 Better, if you don't want to handle the broadcast operation as well, just do:
 ```java
-@AtmosphereHandlerService(path = "/chat", interceptors= {"org.atmosphere.interceptor.AtmosphereResourceLifecycleInterceptor",
+@AtmosphereHandlerService(path = "/chat", interceptors= 
+{"org.atmosphere.interceptor.AtmosphereResourceLifecycleInterceptor",
 "org.atmosphere.interceptor.BroadcastOnPostAtmosphereInterceptor"})
 public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
 
