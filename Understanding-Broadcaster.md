@@ -1,9 +1,14 @@
 ### Understanding Broadcaster
 A Broadcaster implements the publish/subscribe paradigm. An application can subscribe to one or many Broadcaster to get notified about events.  By default, a single Broadcaster is created by the framework and associated with every new [AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource). The default Broadcaster's id is always "/*", which means that if you invoke
 ```java
- broadcaster.broadcast("hello");
+ Future<Object> f = broadcaster.broadcast("hello");
 ```
-all AtmosphereResource will gets notified and will have a chance to handle the event. You can associate a Broadcaster with an AtmosphereResource by doing
+all AtmosphereResource will gets notified and will have a chance to handle the event. By default, broadcaster.broadcast("hello") is an asynchronous operation and won't block. If you want to get notified when the asynchronous execution complete, you can use the returned Future
+```java
+  Future<Object> f = broadcaster.broadcast("hello");
+  f.get(); // blocking until broadcast completed.
+```
+You can associate a Broadcaster with an AtmosphereResource by doing
 ```java
   atmosphereResource.setBroadcaster(broadcaster);
 ```
