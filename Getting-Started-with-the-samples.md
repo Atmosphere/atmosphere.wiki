@@ -187,15 +187,22 @@ If you plan to use Spring or GWT, take a look at their specific samples.
         <td>[Wicket](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/ClockPanel.java)</td>
     </tr>
     <tr>
-        <td>[socketio-chat](https://oss.sonatype.org/content/repositories/snapshots/org/atmosphere/samples/atmosphere-socketio-chat/1.0.0-SNAPSHOT/)</td>
+        <td>[socketio-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-socketio%22)</td>
         <td>This sample demonstrates how the SocketIO library can be used, trsnaparently, using an AtmosphereHandler</td>
-        <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere/blob/master/samples/socketio-chat/src/main/java/org/atmosphere/samples/chat/SocketIOChatAtmosphereHandler.java#L37)</td>
+        <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere/blob/master/samples/socketio-chat/src/main/java/org/atmosphere/samples/chat/SocketIOChatAtmosphere.java)</td>
         <td>[SocketIO](https://github.com/Atmosphere/atmosphere/blob/master/samples/socketio-chat/src/main/webapp/javascript/application.js#L1)</td>
     </tr>
     </tr>
         <tr>
-        <td>[native-socketio-chat](https://oss.sonatype.org/content/repositories/snapshots/org/atmosphere/samples/atmosphere-nativesocketio-chat/1.0.0-SNAPSHOT/)</td>
+        <td>[native-socketio-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-socketio%22)</td>
         <td>This sample demonstrates how the SocketIO library and natively extending the SocketIO protocol on the server side</td>
-        <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere/blob/master/samples/native-socketio-chat/src/main/java/org/atmosphere/samples/chat/ChatAtmosphereHandler.java#L37)</td>
+        <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere/blob/master/samples/native-socketio-chat/src/main/java/org/atmosphere/samples/chat/ChatAtmosphereHandler.java)</td>
         <td>[SocketIO](https://github.com/Atmosphere/atmosphere/blob/master/samples/native-socketio-chat/src/main/webapp/index.html#L1)</td>
+    </tr>
+    </tr>
+        <tr>
+        <td>[cometd/bayeux protocol](https://oss.sonatype.org/content/repositories/snapshots/org/atmosphere/samples/atmosphere-cometd-demo/)</td>
+        <td>This sample deploy the [Cometd official](http://cometd.org/) demo on top of Atmosphere</td>
+        <td></td>
+        <td></td>
     </tr>
