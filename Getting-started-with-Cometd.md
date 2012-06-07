@@ -5,9 +5,9 @@ To use Cometd extension, define in your web.xml
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-cometd</artifactId>
-            <version>[version]</version>
+            <version>...</version>
         </dependency>
-``` 
+```
 Next, in your web.xml, replace the normal CometdServlet with the Atmosphere's one called [org.atmosphere.cometd.CometdServlet](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cometd/CometdServlet.html)
 ```xml
     <servlet>
