@@ -38,10 +38,6 @@ Next, in your web.xml, replace the normal CometdServlet with the Atmosphere's on
             <param-value>0</param-value>
         </init-param>
         <init-param>
-            <param-name>transports</param-name>
-            <param-value>org.cometd.websocket.server.WebSocketTransport</param-value>
-        </init-param>
-        <init-param>
             <param-name>services</param-name>
             <param-value>org.cometd.examples.ChatService</param-value>
         </init-param>
