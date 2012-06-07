@@ -1,5 +1,5 @@
 ### Understanding Broadcaster
-A Broadcaster implements the publish/subscribe paradigm. An application can subscribe to one or many Broadcaster to get notified about events.  By default, a single Broadcaster is created by the framework and associated with every new [AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource). The default Broadcaster's id is always "/*", which means that if you invoke
+A [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html) implements the publish/subscribe paradigm. An application can subscribe to one or many Broadcaster to get notified about events.  By default, a single Broadcaster is created by the framework and associated with every new [AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource). The default Broadcaster's id is always "/*", which means that if you invoke
 ```java
  Future<Object> f = broadcaster.broadcast("hello");
 ```
