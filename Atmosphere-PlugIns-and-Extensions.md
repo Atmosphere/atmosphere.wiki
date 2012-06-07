@@ -11,6 +11,9 @@ The [Vaadin](https://vaadin.com/home) Framework supports Atmosphere via the [Don
 ### Grails
 The [Grails Framework](http://grails.org/) supports Atmosphere via the [Atmosphere Grails PlugIn](http://grails.org/plugin/atmosphere) 
 
+### Grails-Event-Push
+Another great Grails extension is the [Grails Event Push](https://github.com/smaldini/grails-events-push), which is an client-side events bus based.
+
 ### RichFaces
 The JSF [RichFaces](http://www.jboss.org/richfaces) supports Atmosphere via the [a4j:push](http://showcase.richfaces.org/richfaces/component-sample.jsf?demo=push) extension
 
