@@ -5,7 +5,8 @@ HTML5 Server Side Events (SSE) are getting more and more adopted and support for
 This is where Atmosphere comes to the rescue. With Atmosphere, you don't have to add anything special to have SSE supported by your application. Event better, you can ask Atmosphere to fallback to another technique if SSE is not supported. As an example, you can ask for WebSocket or Long-Polling to be used when SSE is not available. Atmosphere will transparently fall back. On the server side, you don't need to care about anything as Atmosphere will do it for you. As an example, let's write a simple Chat application using Atmosphere and Jersey (but not the Jersey SSE implementation!).
 
 First, let's define a super simple Jersey Resource:
-<pre>  1 @Path("/")
+```java 
+  1 @Path("/")
   2 public class ResourceChat {
   3 
   4     @Suspend(contentType = "application/json")
@@ -20,11 +21,13 @@ First, let's define a super simple Jersey Resource:
  13     public Response broadcast(Message message) {
  14          return new Response(message.author, message.message);
  15     }
- 16 }</pre>
+ 16 }
+```
 The important code here is line 4, where the Atmosphere Suspend annotation is used to suspend to tell Atmosphere to not commit the response, e.g leave the connection open. Under the hood it means the Atmosphere native SSE implementation will be enabled and SSE message transparently handled. With line 10, we are telling Atmosphere to broadcast the message back the client to all suspended connections, or stated differently, to all our connected Browser, supporting SSE or not. This is important to not here that if the remote browser isn't supporting SSE, a fallback transport will be used. For that sample let's use long-polling, but if you are using Internet Explorer 10 we could have chosen WebSockets as a fallback mechanism. <a href="http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-sse-rest-chat%22">You can download the server code (complete sample) here</a>.
 
 No on the client side, all we need to do is to tell Atmosphere to use SSE as its main transport (<a href="https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-rest-chat/src/main/webapp/jquery/application.js">complete code here</a>):
-<pre>  1 var request = { url: document.location.toString() + 'chat',
+```js
+  1 var request = { url: document.location.toString() + 'chat',
   2     contentType : "application/json",
   3     logLevel : 'debug',
   4     transport : 'sse' ,
@@ -67,8 +70,8 @@ No on the client side, all we need to do is to tell Atmosphere to use SSE as its
            'Sorry, but there s some problem with your '
  38                 + 'socket or the server is down' }));
  39 };
- 40                                                                                                                                                          
- 41 var subSocket = socket.<span style="color:#ff6600;">subscribe</span>(request);</pre>
+ 40  var subSocket = socket.subscribe(request);
+```
 Important code here is line 1 where we create a request and configuring SSE as the main transport and Long-Polling as a fallback transport. Note that we could replace SSE with WebSocket and our application <span style="text-decoration:underline;">WILL STILL WORK, WITHOUT ANY CHANGES NEEDED ON THE SERVER SIDE!!!</span> Line 8, 14 and 36 are used to define some function that will be invoked when the connection gets established, when messages are received and when network errors occurs. And your application will works everywhere Servlet 2.5 is supported. So the question is: Why using private/non portable API and worse, special API just to support only Server Side Events? Don't go that route and use Atmosphere, and get all for free!
 
 For any questions or to download Atmosphere Client and Server Framework, go to our <a href="http://github.com/Atmosphere/atmosphere">main site</a>, use our <a href="http://groups.google.com/group/atmosphere-framework">Google Group forum</a>, <a href="http://twitter.com/atmo_framework">follow the team</a> or <a href="http://twitter.com/jfarcand">myself</a> and tweet your questions there! .
