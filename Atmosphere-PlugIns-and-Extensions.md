@@ -55,7 +55,10 @@ The atmosphere-jms plugin allows the use of [JMS](http://en.wikipedia.org/wiki/J
 The atmosphere-xmpp plugin allows the use of the [XMPP](http://en.wikipedia.org/wiki/Java_Message_Service) protocol to distribute Atmosphere's Broadcast into the cloud. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/pom.xml) or [download](http://search.maven.org/#search|ga|1|atmosphere%20xmpp) [Modify jQuery PubSub](http://search.maven.org/#search|ga|1|atmosphere%20pubsub)
 
 ### JAXRS 2
-The The atmosphere-jaxrs2 allows the use of the upcoming JAX RS 2 Sepcification. The work in progress JAX-RS 2.0 specification introduces a new async API (which strangely looks like Atmosphere’s own API ;-) ). Atmosphere supports the new Suspend annotation and the ExecutionContext class. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jaxrs2-chat/src/main/java/org/atmosphere/samples/chat/jersey/Jaxrs2Chat.java) or [download](http://search.maven.org/#search|ga|1|atmosphere%20jaxrs) 
+Th atmosphere-jaxrs2 allows the use of the upcoming JAX RS 2 Sepcification. The work in progress JAX-RS 2.0 specification introduces a new async API (which strangely looks like Atmosphere’s own API ;-) ). Atmosphere supports the new Suspend annotation and the ExecutionContext class. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jaxrs2-chat/src/main/java/org/atmosphere/samples/chat/jersey/Jaxrs2Chat.java) or [download](http://search.maven.org/#search|ga|1|atmosphere%20jaxrs) 
+
+### Cometd/Bayeux Protocol
+The [Cometd/Bayeux Protocol](http://cometd.org) is supported by Atmosphere. Any existing applications can use the atmosphere-cometd extension to bring portability and WebSockets supports, and get free from having to run on Jetty only. 
 
 ### Jetty Early WebSocket Implementation
 This module add Atmosphere WebSockets support to early Jetty WebSocket implementation (Jetty version 7.2 and lower). [info](http://groups.google.com/group/atmosphere-framework/browse_thread/thread/72602326d6fe436b) [download](http://search.maven.org/#search|ga|1|atmosphere%20jetty)
