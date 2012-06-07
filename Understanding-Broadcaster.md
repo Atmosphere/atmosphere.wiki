@@ -29,9 +29,11 @@ You can create channel (or Broadcaster) on the fly, using the [BroadcasterFactor
 
 ### MetaBroadcaster
 The [MetaBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/index.html?org/atmosphere/cpr/MetaBroadcaster.html) utility class can be really helpful when you want to broadcast messages to all or a subset of existing Broadcaster. For example, executing
+
 ```java
-  MetaBroadcaster.getDefault().broadcast("/*", "hello world");
-``` 
+MetaBroadcaster.getDefault().broadcast("/", "hello world");
+```
+
 will broadcast the "hello world" message to all AtmosphereResource associated to all Broadcaster. To be more specific, assume you create
 ```java
   BroadcasterFactory.getDefault().get("/a");
