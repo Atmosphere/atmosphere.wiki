@@ -70,7 +70,7 @@ Better, if you don't want to handle the broadcast operation as well, just do:
 ```java
 @AtmosphereHandlerService(path = "/chat", interceptors= 
 {"org.atmosphere.interceptor.AtmosphereResourceLifecycleInterceptor",
-"org.atmosphere.interceptor.BroadcastOnPostAtmosphereInterceptor"})
+ "org.atmosphere.interceptor.BroadcastOnPostAtmosphereInterceptor"})
 public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
 
     @Override
