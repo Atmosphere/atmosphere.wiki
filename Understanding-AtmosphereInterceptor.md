@@ -24,13 +24,15 @@ You can also define them in web/atmosphere.xml
 ```
 or per AtmosphereHandler in atmosphere.xml
 ```xml
-  <atmosphere-handler support-session="true"
-		context-root="/*" class-name="..."
-		broadcaster="..."
-		broadcasterCache=""
-		broadcastFilterClasses=""
-                interceptorClasses=""
-		comet-support="">
+<atmosphere-handler 
+    support-session="true"
+    context-root="/*" class-name="..."
+    broadcaster="..."
+    broadcasterCache=""
+    broadcastFilterClasses=""
+    interceptorClasses=""
+    comet-support=""
+>
 ```
 
 AtmosphereInterceptor allows an application to customize the request/response before they get delivered to the AtmosphereHandler. Atmosphere ships with several implementation:
