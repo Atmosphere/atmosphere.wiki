@@ -249,7 +249,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
 ## Supported Browsers
 The current list of Browsers have been tested with Atmosphere using the [jQuery.atmosphere.js](https://github.com/Atmosphere/atmosphere/blob/master/modules/jquery/src/main/webapp/jquery/jquery.atmosphere.js#L27) Javascript library and the transport they supports.
 
-<table width=100% height=100%>
+<table>
     <tr>
         <td>Browser</td>
         <td>Version</td>
