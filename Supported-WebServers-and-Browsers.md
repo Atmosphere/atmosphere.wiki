@@ -2,17 +2,25 @@
 
 The following table describes what Atmosphere supports. Currently Atmosphere can emulate Comet when native Comet support is not available (Websocket emulation is not yet supported).
 
+NC: Native Comet
+NWS:Native WebSockets
+W: WebSockets
+LP: Long-Polling
+HS: Http Streaming
+J: JSONP
+SSE: Server Sides Events 
+
 <table>
     <tr>
         <td>Server</td>
         <td>Version</td>
-        <td>Native Comet</td>
-        <td>Native WebSocket</td>
-        <td>WebSockets</td>
-        <td>Long-Polling</td>
-        <td>Http Streaming</td>
-        <td>JSONP</td>
-        <td>Server Side Events</td>
+        <td>NC</td>
+        <td>NWS</td>
+        <td>W</td>
+        <td>LP</td>
+        <td>HS</td>
+        <td>J</td>
+        <td>SSE</td>
     </tr>
     <tr>
         <td>Netty</td>
