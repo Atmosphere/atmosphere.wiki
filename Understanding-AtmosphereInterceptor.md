@@ -49,7 +49,7 @@ public class ChatAtmosphereHandler implements AtmosphereHandler {
 Now let the framework manage the Atmosphereresource dore :
 ```java
 @AtmosphereHandlerService(path = "/chat", interceptors=
-{"org.atmosphere.interceptor.AtmosphereResourceLifecycleInterceptor"})
+{AtmosphereResourceLifecycleInterceptor.class})
 public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
 
     @Override
@@ -70,8 +70,8 @@ public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
 Better, if you don't want to handle the broadcast operation as well, just do:
 ```java
 @AtmosphereHandlerService(path = "/chat", interceptors= 
-{"org.atmosphere.interceptor.AtmosphereResourceLifecycleInterceptor",
- "org.atmosphere.interceptor.BroadcastOnPostAtmosphereInterceptor"})
+{AtmosphereResourceLifecycleInterceptor.class,
+ BroadcastOnPostAtmosphereInterceptor.class})
 public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
 
     @Override
