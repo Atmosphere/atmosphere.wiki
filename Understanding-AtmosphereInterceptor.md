@@ -1,4 +1,39 @@
-The Framework ships with several implementation of [AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism). Interceptor are called before and after AtmosphereHandler. They allow an application to customize the request/response before they get delivered to the AtmosphereHandler. Atmosphere ships with several implementation:
+The Framework ships with several implementation of [AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism). Interceptor are called before and after AtmosphereHandler. You can define AtmosphereInterceptor that apply to all AtmosphereHandler by annotating them using:
+```java
+ @AtmosphereInterceptorService
+```
+or per Meteor or AtmosphereHandler using
+```java
+ @MeteorService(interceptors={...})
+
+ @AtmosphereHandlerService(interceptors={...})  
+```
+You can also define them in web/atmosphere.xml
+```xml
+   // application.xml
+   <applicationConfig>
+      <param-name>org.atmosphere.cpr.AtmosphereInterceptor</param-name>
+      <param-value>list of classes</param-value>
+   </applicationConfig>
+
+   // web.xml
+   <init-param>
+      <param-name>org.atmosphere.cpr.AtmosphereInterceptor</param-name>
+      <param-value>list of classes</param-value>
+   </init-param>
+```
+or per AtmosphereHandler in atmosphere.xml
+```xml
+  <atmosphere-handler support-session="true"
+		context-root="/*" class-name="..."
+		broadcaster="..."
+		broadcasterCache=""
+		broadcastFilterClasses=""
+                interceptorClasses=""
+		comet-support="">
+```
+
+AtmosphereInterceptor allows an application to customize the request/response before they get delivered to the AtmosphereHandler. Atmosphere ships with several implementation:
 * [SSEAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/SSEAtmosphereInterceptor.html): Add supports for HTML5 Server Side Events. Installed by default.
 * [CometdAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cometd/CometdAtmosphereInterceptor.html): The support for the [Cometd](http://cometd.org) framework.
 * [JSONPAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/JSONPAtmosphereInterceptor.html): Add supports for JSONP/Callback transport. Installed by default.
