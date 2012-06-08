@@ -13,7 +13,8 @@ Without interceptor, an AtmosphereHandler would looks like
 public class ChatAtmosphereHandler implements AtmosphereHandler {
 
     @Override
-    public void onRequest(AtmosphereResource r) throws IOException {
+    public void onRequest(AtmosphereResource r) 
+           throws IOException {
 
         AtmosphereRequest req = r.getRequest();
         // First, tell Atmosphere to allow bi-directional communication by suspending.
@@ -26,7 +27,8 @@ public class ChatAtmosphereHandler implements AtmosphereHandler {
     }
 
     @Override
-    public void onStateChange(AtmosphereResourceEvent event) throws IOException {
+    public void onStateChange(AtmosphereResourceEvent event) 
+            throws IOException {
         AtmosphereResource r = event.getResource();
         AtmosphereResponse res = r.getResponse();
 
@@ -53,12 +55,14 @@ Now let the framework manage the Atmosphereresource dore :
 public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
 
     @Override
-    public void onRequest(AtmosphereResource r) throws IOException {
+    public void onRequest(AtmosphereResource r) 
+           throws IOException {
         r.getBroadcaster().broadcast(r.getRequest().getReader().readLine());
     }
 
     @Override
-    public void onStateChange(AtmosphereResourceEvent event) throws IOException {
+    public void onStateChange(AtmosphereResourceEvent event) 
+           throws IOException {
         AtmosphereResource r = event.getResource();
         AtmosphereResponse res = r.getResponse();
 
@@ -75,11 +79,13 @@ Better, if you don't want to handle the broadcast operation as well, just do:
 public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
 
     @Override
-    public void onRequest(AtmosphereResource r) throws IOException {
+    public void onRequest(AtmosphereResource r) 
+       throws IOException {
     }
 
     @Override
-    public void onStateChange(AtmosphereResourceEvent event) throws IOException {
+    public void onStateChange(AtmosphereResourceEvent event) 
+           throws IOException {
         AtmosphereResource r = event.getResource();
         AtmosphereResponse res = r.getResponse();
 
