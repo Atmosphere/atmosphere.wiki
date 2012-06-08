@@ -17,7 +17,8 @@ public class ChatAtmosphereHandler implements AtmosphereHandler {
            throws IOException {
 
         AtmosphereRequest req = r.getRequest();
-        // First, tell Atmosphere to allow bi-directional communication by suspending.
+        // First, tell Atmosphere
+        // to allow bi-directional communication by suspending.
         if (req.getMethod().equalsIgnoreCase("GET")) {
                 r.suspend();
         // Second, broadcast message to all connected users.
