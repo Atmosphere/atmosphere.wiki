@@ -44,3 +44,4 @@
 * [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
 * [jquery-socket and Atmosphere](https://github.com/flowersinthesand/jquery-socket/wiki/Sample)
 * [Spring, WebSocket and Atmosphere](https://github.com/ghillert/atmosphere-spring-web-mvc)
+* [Starting with atmosphere framework, GWT and Maven under Eclipse](http://technovergence-en.blogspot.nl/2011/03/starting-with-atmosphere-framework-gwt.html)
