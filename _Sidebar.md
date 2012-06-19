@@ -14,6 +14,7 @@
 * [Using Meteor API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling)
 * [Using AtmosphereHandler API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
 * [Using Socket.IO](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Socket.IO)
+* [Using GWT](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-GWT)
 * [Writing HTML5 Server Side Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Side-Events-%28SSE%29)
 * [Tricks and Tips](https://github.com/Atmosphere/atmosphere/wiki/Tricks-and-Tips)
 
