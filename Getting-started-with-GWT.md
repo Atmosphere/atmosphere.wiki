@@ -36,7 +36,7 @@ You will need the following dependencies to get started:
     </dependencies>
 ```
 The atmosphere-gwt-client has scope **provided** because these Java classes will be transformed to javascript and are included into the resulting war package.You should select the slf4j package for the logging framework that you will use. Here we selected the jdk14 bridge for java.util.logging.
-You can defined the following properties for convenience and we will refer to them in this document:
+You can define the following properties for convenience and we will refer to them in this document:
 ```
     <properties>
         <gwtModule>org.atmosphere.samples.GWTDemo</gwtModule>
