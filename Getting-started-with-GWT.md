@@ -40,11 +40,9 @@ You can defined the following properties for convenience and we will refer to th
 ```
     <properties>
         <gwtModule>org.atmosphere.samples.GWTDemo</gwtModule>
-        <war.target>${basedir}/src/main/webapp</war.target>
         <gwt.compiler.force>false</gwt.compiler.force>
         <gwt.draftCompile>false</gwt.draftCompile>
         <gwt.style>OBF</gwt.style>
-        <outputDir>${war.target}/WEB-INF/classes</outputDir>
     </properties>
 ```
 <gwtModule> defines the basename and package of your main .gwt.xml file. So in the case of the gwt-demo it is located in src/main/resources/org/atmosphere/samples/GWTDemo.gwt.xml
