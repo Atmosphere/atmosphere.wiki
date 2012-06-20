@@ -55,4 +55,4 @@ Read more about the [GWT Maven Plugin](http://mojo.codehaus.org/gwt-maven-plugin
 
 ## Tips & Tricks
 ### Spinning cursor in Chrome (Webkit) browsers
-Try and start the client (AtmosphereClient.start()) [scheduleDeferred](http://google-web-toolkit.googlecode.com/svn/javadoc/2.0/com/google/gwt/core/client/Scheduler.html#scheduleDeferred(com.google.gwt.core.client.Scheduler.ScheduledCommand))
+Try and start the client (AtmosphereClient.start()) [scheduleDeferred](http://google-web-toolkit.googlecode.com/svn/javadoc/2.0/com/google/gwt/core/client/Scheduler.html#scheduleDeferred(com.google.gwt.core.client.Scheduler.ScheduledCommand\))
