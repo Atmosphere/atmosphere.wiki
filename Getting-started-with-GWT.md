@@ -51,5 +51,8 @@ You can define the following properties for convenience and we will refer to the
 What you should do is specify <noServer>true</noServer> in the configuration of the maven-gwt-plugin and deploy the war to your tomcat server.
 After the war is deploy you should run "mvn gwt:run" and the shell will start without starting the build-in jetty. Now you type the url of your page that is hosted by tomcat and add "?gwt.codesvr=127.0.0.1:9997" to the url. This will redirect the javascript to the gwt shell.
 
-
 Read more about the [GWT Maven Plugin](http://mojo.codehaus.org/gwt-maven-plugin/)
+
+## Tips & Tricks
+### Spinning cursor in Chrome (Webkit) browsers
+Try and start the client (AtmosphereClient.start()) [scheduleDeferred](http://google-web-toolkit.googlecode.com/svn/javadoc/2.0/com/google/gwt/core/client/Scheduler.html#scheduleDeferred(com.google.gwt.core.client.Scheduler.ScheduledCommand))
