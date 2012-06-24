@@ -1,4 +1,4 @@
-<font color="green">If you are planning to write pure WebSocket application, the [WebSocketHandler]() API is for you. If your application will use other transport like long-polling and http-streaming, or if you want to delegate WebSocket messages to your [AtmosphereHandler](), take a look at the [WebSocketProtocol]() documentation.</font>
+<font color="green">If you are planning to write pure WebSocket application, the [WebSocketHandler]() API is for you. If your application will use other transport like long-polling and http-streaming, or if you want to delegate WebSocket messages to your [AtmosphereHandler](), take a look at the [WebSocketProtocol](https://github.com/Atmosphere/atmosphere/wiki/Writing-WebSocket-Sub-Protocol) documentation.</font>
 
 ## WebSocketHandler
 A WebSocketHandler is simple implementation of a WebSocketProtocol. The abstract class is defined as:
