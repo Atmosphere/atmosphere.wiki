@@ -9,3 +9,21 @@ If you are planning to use WebSocket with Atmosphere, make sure you understand t
             <param-value>...METHOD...</param-value>
         </init-param>
 ```
+You can also configure the maximum of time a connection can stay idle by adding, in web/application.xml
+```xml
+        <init-param>
+            <param-name>org.atmosphere.websocket.maxIdleTime</param-name>
+            <param-value>{ default is 5 minutes } </param-value>
+        </init-param>
+```
+You can also configure the maximum size of message sent:
+```xml
+        <init-param>
+            <param-name>org.atmosphere.websocket.maxTextMessageSize</param-name>
+            <param-value>{ default is 8192 } </param-value>
+        </init-param>
+        <init-param>
+            <param-name>org.atmosphere.websocket.maxBinaryMessageSize</param-name>
+            <param-value>{ default is 8192 } </param-value>
+        </init-param>
+```
