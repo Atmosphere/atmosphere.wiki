@@ -8,7 +8,7 @@
 * [Understanding BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter)
 * [Understanding Atmosphere's Events Listeners](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-Listener)
 * [Understanding AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereInterceptor)
-* [FAQ](https://github.com/Atmosphere/atmosphere/wiki/Tricks-and-Tips)
+* [FAQ](https://github.com/Atmosphere/atmosphere/wiki/Frequently-Asked-Questions)
 
 ## <font color="green">15 Minutes Tutorial</font>
 * [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)

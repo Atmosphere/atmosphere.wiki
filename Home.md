@@ -16,6 +16,7 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 * [Understanding BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter)
 * [Understanding Atmosphere's Events Listeners](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-Listener)
 * [Understanding AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereInterceptor)
+* [FAQ](https://github.com/Atmosphere/atmosphere/wiki/Frequently-Asked-Questions)
 
 ## <font color="green">15 Minutes Tutorial</font>
 * [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
@@ -23,7 +24,6 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 * [Using AtmosphereHandler API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
 * [Using Socket.IO](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Socket.IO)
 * [Writing HTML5 Server Side Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Side-Events-%28SSE%29)
-* [FAQ](https://github.com/Atmosphere/atmosphere/wiki/Tricks-and-Tips)
 
 ## <font color="green">Advanced Topics</font>
 * [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
