@@ -350,7 +350,7 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.cpr.AtmosphereInterceptor</td>
         <td></td>
-        <td>A list of <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html">AtmosphereInterceptor</a> to install.</td>
+        <td>A comma-separated list of <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html">AtmosphereInterceptor</a> instances to be installed.</td>
         <td></td>
 
     </tr>
