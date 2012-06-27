@@ -12,8 +12,6 @@ var request = new jQuery.atmopshere.AtmosphereRequest();
 var subSocket = socket.subscribe(request);
 subSocket.push(data);
 ```
-
-***
 ## <font color="green">Atmosphere.js Main Method</font>
 The first steps when writing client side application with Atmosphere is to get a reference to the main Atmosphere's client object
 
