@@ -8,6 +8,7 @@
 * [Understanding BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter)
 * [Understanding Atmosphere's Events Listeners](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-Listener)
 * [Understanding AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereInterceptor)
+* [FAQ](https://github.com/Atmosphere/atmosphere/wiki/Tricks-and-Tips)
 
 ## <font color="green">15 Minutes Tutorial</font>
 * [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
@@ -16,7 +17,6 @@
 * [Using Socket.IO](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Socket.IO)
 * [Using GWT](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-GWT)
 * [Writing HTML5 Server Side Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Side-Events-%28SSE%29)
-* [Tricks and Tips](https://github.com/Atmosphere/atmosphere/wiki/Tricks-and-Tips)
 
 ## <font color="green">Advanced Topics</font>
 * [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
