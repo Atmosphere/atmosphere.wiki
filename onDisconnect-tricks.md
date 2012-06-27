@@ -11,7 +11,7 @@ public class MyDisconnectListener extends AtmosphereResourceEventListenerAdapter
     }
 }
 ```
-There is some restrictions:
+There are some restrictions:
 * If your application is using the BlockingIOCometSupport, onDisconnect will not be called.
 * If you are using Jetty (all version), onDisconnect will not be called.
 
