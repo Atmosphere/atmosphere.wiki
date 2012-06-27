@@ -9,4 +9,4 @@ Workaround: No workaround, Atmosphere will handle the disconnection and recover 
 [ClassCastException with Spring](https://issues.apache.org/bugzilla/show_bug.cgi?id=53067)
 Workaround: Upgrade Atmosphere 1.0.0-SNAPSHOT or 0.9.4
 
-[Safari 5.x doesn't work with Tomcat 7.0.29](https://github.com/Atmosphere/atmosphere/wiki/Safari-and-WebSockets-Issues)
+[Firefox 10 and lower AND Safari 5.x doesn't work with Tomcat 7.0.29](https://github.com/Atmosphere/atmosphere/wiki/Safari-and-WebSockets-Issues)
