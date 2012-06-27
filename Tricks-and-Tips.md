@@ -1,2 +1,2 @@
-[How to discover supported transport between browsers and server](https://github.com/Atmosphere/atmosphere/wiki/How-to-discover-supported-transport-between-browsers-and-server)
-[Multiply messages arrives as single response body](https://github.com/Atmosphere/atmosphere/wiki/Multiply-messages-arrives-as-single-response-body)
+* [How to discover supported transport between browsers and server](https://github.com/Atmosphere/atmosphere/wiki/How-to-discover-supported-transport-between-browsers-and-server)
+* [Multiply messages arrives as single response body](https://github.com/Atmosphere/atmosphere/wiki/Multiply-messages-arrives-as-single-response-body)
