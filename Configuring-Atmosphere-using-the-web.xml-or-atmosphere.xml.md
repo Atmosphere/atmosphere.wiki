@@ -86,7 +86,7 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     </tr>
     <tr>
         <td>org.atmosphere.cpr.sessionSupport</td>
-        <td>false</td>
+        <td>true</td>
         <td>Tell Atmosphere to use HttpSession to store its internal object.</td>
         <td>If you are planning to share Atmosphere's internal object like BroadcasterFactory in a cluster or accross requests, set that value to true so Atmosphere will store those object in the session instead of request's attributes. See the <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/FrameworkConfig.html">FrameworkConfig</a> class for a list of internal shareable object.</td>
     </tr>
