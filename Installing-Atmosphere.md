@@ -55,6 +55,7 @@ The AtmosphereServlet is defined as:
 ```
 The available init-param are described in that [document](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml).
 ### AtmosphereFilter
+<font color="red">The AtmosphereFilter only supports Servlet 3.0 WebServer, Jetty and GlassFish. WebLogic and Tomcat aren't supported.</font>
 The AtmosphereFilter is defined as:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
