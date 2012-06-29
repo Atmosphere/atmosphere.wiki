@@ -4,6 +4,7 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 ## Installing Atmosphere
 * [Terminology](https://github.com/Atmosphere/atmosphere/wiki/Terminology)
 * [Getting Started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
+* [Structure of an Atmosphere Application](https://github.com/Atmosphere/atmosphere/wiki/Structure-of-an-Atmosphere's-Application)
 
 ## <font color="green">Concepts & Architecture</font>
 * [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
