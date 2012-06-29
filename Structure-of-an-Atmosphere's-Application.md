@@ -1,4 +1,4 @@
-An Atmosphere's application structure must always contains the following files in order to maintains portability amongst WebServer
+An Atmosphere's application structure must always contains the following files in order to maintains portability amongst WebServers
 ```bash
 ./META-INF
 ./META-INF/context.xml                             (1)
@@ -29,3 +29,22 @@ Tomcat 6 only:
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
 ```
+Tomcat 7 only:
+```bash
+./META-INF
+./META-INF/context.xml                           
+./WEB-INF/lib/atmosphere-compat-jbossweb-1.0.0.jar 
+./WEB-INF/lib/atmosphere-compat-tomcat-1.0.0.jar  
+./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
+./WEB-INF/lib/slf4j-api-1.6.1.jar                  
+```
+JBoss only:
+```bash
+./WEB-INF
+./WEB-INF/context.xml                              
+./WEB-INF/lib/atmosphere-compat-tomcat7-1.0.0.jar  
+./WEB-INF/lib/atmosphere-compat-tomcat7-1.0.0.jar  
+./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
+./WEB-INF/lib/slf4j-api-1.6.1.jar                  
+```
+Finally, if you are only deploying on WebServers that supports Servlet 3.0 by default, you can completely remove the context.xml file.
