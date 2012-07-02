@@ -8,7 +8,7 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
 * LP: Long-Polling
 * HS: Http Streaming
 * J: JSONP
-* SSE: Server Sides Events 
+* SSE: Server-Sent Events 
 
 <table>
     <tr>
@@ -265,7 +265,7 @@ The current list of Browsers have been tested with Atmosphere using the [jQuery.
         <td>Long-Polling</td>
         <td>Http Streaming</td>
         <td>JSONP</td>
-        <td>Server Side Events</td>
+        <td>Server-Sent Events</td>
     </tr>
     <tr>
         <td>Firefox</td>
