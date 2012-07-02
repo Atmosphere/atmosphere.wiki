@@ -16,7 +16,7 @@
 * [Using AtmosphereHandler API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
 * [Using Socket.IO](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Socket.IO)
 * [Using GWT](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-GWT)
-* [Writing HTML5 Server Side Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Side-Events-%28SSE%29)
+* [Writing HTML5 Server Sent Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Side-Events-%28SSE%29)
 * [Using the JAXRS 2 API](https://github.com/Atmosphere/atmosphere/wiki/Using-JAXRS-2-Async-API/)
 
 ## <font color="green">Advanced Topics</font>
