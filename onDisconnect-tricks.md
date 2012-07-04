@@ -19,7 +19,7 @@ The workaround, for those restrictions, it to fake detection by adding, win web/
 ```xml
         <init-param>
             <param-name>org.atmosphere.cpr.CometSupport.maxInactiveActivity</param-name>
-            <param-value>30000param-value>
+            <param-value>30000</param-value>
         </init-param>
 ```
 That will check if an connection has been idle more than 30 seconds and close it, like the disconnect detection would have done.
