@@ -12,7 +12,7 @@ public class MyDisconnectListener extends AtmosphereResourceEventListenerAdapter
 }
 ```
 There are some restrictions:
-* If your application is using the BlockingIOCometSupport, onDisconnect will not be called.
+* If your application is using the BlockingIOCometSupport (Tomcat's default connector), onDisconnect will not be called.
 * If you are using Jetty (all version), onDisconnect will not be called.
 
 The workaround, for those restrictions, it to fake detection by adding, win web/application.xml
