@@ -6,7 +6,7 @@ The `jQuery.atmosphere.js` client supports many features. This document describe
 4. Publish Messages
 
 As simple as
-```javascript
+```js
 var socket = $.atmosphere
 var request = new jQuery.atmopshere.AtmosphereRequest();
 var subSocket = socket.subscribe(request);
@@ -16,12 +16,12 @@ subSocket.push(data);
 The first steps when writing client side application with Atmosphere is to get a reference to the main Atmosphere's client object
 
 The available method when doing
-```javascript
+```js
 var socket = $.atmosphere() 
 ```
 are
 ### **subscribe**(AtmosphereRequest)
-Subscribe or connect to the remote server. The request's transport will be used. if the transport is not supported by the client or server, the _request.fallbackTransport_ will be used. See [this page](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) for the list of supported by browsers and servers
+Subscribe or connect to the remote server. The request's transport will be used. If the transport is not supported by the client or server, the _request.fallbackTransport_ will be used. See [this page](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) for the list of supported by browsers and servers. This function return an AtmosphereRequest (called socket above) that can be used to push messages to the server. For example, it the websocket transport is used, the websocket connection can be re-used for pushing messages. For other transport, a new connection will be made every time the socket.push method is used. 
 ### **push(AtmosphereRequest)**
 Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is <font color="green">polling, long-polling, streaming, jsonp or sse</font>. The same connection will be reused if transport is websocket.
 ### **push(data)**
