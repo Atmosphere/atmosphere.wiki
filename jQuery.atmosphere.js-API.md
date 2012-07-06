@@ -22,12 +22,10 @@ var socket = $.atmosphere()
 are
 ### **subscribe**(AtmosphereRequest)
 Subscribe or connect to the remote server. The request's transport will be used. If the transport is not supported by the client or server, the _request.fallbackTransport_ will be used. See [this page](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) for the list of supported by browsers and servers. This function return an AtmosphereRequest (called socket above) that can be used to push messages to the server. For example, it the websocket transport is used, the websocket connection can be re-used for pushing messages. For other transport, a new connection will be made every time the socket.push method is used. 
-### **push(AtmosphereRequest)**
+### **publish(AtmosphereRequest)**
 Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is <font color="green">polling, long-polling, streaming, jsonp or sse</font>. The same connection will be reused if transport is websocket.
-### **push(data)**
-Same as push(AtmosphereRequest), but by only passing data using {}
-### **close()**
-Close the connection.
+### **unsubscribe()**
+Unsubscribe, or close the connection
 
 
 ## <font color="green">jQuery.atmopshere.AtmosphereRequest</font>
@@ -122,6 +120,10 @@ Invoked when the client reconnect to the server
 Invoked when the request.transport value is polling and a response was sent back by the server.
 #### **onTransportFailed**(errorMsg, AtmosphereRequest)
 Invoked when the request.transport fail because it is not supported by the client or the server. You can reconfigure a new transport (request.transport) from that function.
+### **push(AtmosphereRequest)**
+Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is <font color="green">polling, long-polling, streaming, jsonp or sse</font>. The same connection will be reused if transport is websocket.
+### **push(data)**
+Same as push(AtmosphereRequest), but by only passing data using {}
 
 ## <font color="green">AtmosphereResponse</font>
 The AtmosphereResponse which gets passed to AtmosphereRequest's function is defined as
@@ -209,6 +211,5 @@ or
 ```javascript
     subSocket.push(JSON.stringify({ author: author, message: msg }));
 ```
-
 
 
