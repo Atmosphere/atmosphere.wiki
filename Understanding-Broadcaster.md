@@ -84,6 +84,15 @@ is equivalent of doing:
          }
    }, 10, TimeUnits.SECONDS)
 ```
+
+Finally, MetaBroadcaster also support BroadcastListener
+```java
+MetaBroadcaster.getDefault().addBroadcasterListener(new BroadcasterListener() {
+   public void onComplete(Broadcater b) {
+       // do something
+   }
+}.broadcastTo("/*", hello");
+```
 ### BroadcasterConfig
 A unique instance of [BroadcasterConfig](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html) is always associated with a Broadcaster. You can use a BroadcasterConfig to set ExecutorServices, add [BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter) and set a [BroadcasterCache](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcasterCache). 
 
