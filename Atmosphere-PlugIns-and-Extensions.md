@@ -1,4 +1,7 @@
 ## External PlugIns
+### PrimeFaces
+The [PrimeFaces](http://www.primefaces.org/) natively supports the AtmosphereFramework. See there Push Component and Samples for more information.
+
 ### Netty Framework
 The Netty Framework can runs Atmosphere natively. Check the [NettoSphere](https://github.com/Atmosphere/nettosphere) pages for more information.
 
@@ -19,9 +22,6 @@ The JSF [RichFaces](http://www.jboss.org/richfaces) supports Atmosphere via the 
 
 ### Scalatra
 The [Scalatra](http://www.scalatra.org/) framework supports Atmosphere. As [simple as](https://github.com/scalatra/scalatra/blob/develop/example/src/main/scala/org/scalatra/MeteorChatExample.scala#L1) 
-
-### PrimesFaces
-Not natively supported, but easy to integrate with [PrimeFaces](http://ovaraksin.blogspot.ca/2011/09/atmosphere-and-jsf-are-good-friends.html)
 
 ### Apache Tuscany
 The [Apache Tuscany](http://tuscany.apache.org/) framework ships [with a binding](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.apache.tuscany.sca%22%20AND%20a%3A%22tuscany-binding-comet-runtime%22) for Atmosphere.
