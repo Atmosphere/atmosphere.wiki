@@ -1,6 +1,6 @@
 ## External PlugIns
 ### PrimeFaces
-The [PrimeFaces](http://www.primefaces.org/) natively supports the Atmosphere Framework. See there Push Component and Samples for more information.
+The [PrimeFaces](http://www.primefaces.org/) natively supports the Atmosphere Framework. See it live [Samples](http://www.primefaces.org/showcase-labs/push/index.jsf) for more information.
 
 ### Netty Framework
 The Netty Framework can runs Atmosphere natively. Check the [NettoSphere](https://github.com/Atmosphere/nettosphere) pages for more information.
