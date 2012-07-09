@@ -8,7 +8,7 @@ all AtmosphereResource will gets notified and will have a chance to handle the e
   Future<Object> f = broadcaster.broadcast("hello");
   f.get(); // blocking until broadcast completed.
 ```
-or you can add a [BroadcasterListener(http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterListener.html) that will be invoked when the broadcast operation completes.
+or you can add a [BroadcasterListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterListener.html) that will be invoked when the broadcast operation completes.
 ```java
 broadcaster.addBroadcasterListener(new BroadcasterListener() {
    public void onComplete() {
