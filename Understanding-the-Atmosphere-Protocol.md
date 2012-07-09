@@ -1,4 +1,4 @@
-The Atmosphere Framework uses a really simple communication protocol between its supported client and the core server component. By default, Atmosphere attach, to the request URI, a list of query string that are used by the core server component. It can also set those value as requests headers if required. The mandatory key/value lists are:
+The Atmosphere Framework uses a really simple communication protocol between its supported client and the core server component. By default, atmosphere.js attach, to the request URI, a list of query string that are used by the core server component. It can also set those value as requests headers if required. If are planning to write an Atmosphere enabled client, the mandatory keys/values are:
 
 * **X-Atmosphere-Framework** = _version_ 
   The lowest Atmosphere's version supported
@@ -15,7 +15,8 @@ For example, a request may looks like
 ```
 T 127.0.0.1:57618 -> 127.0.0.1:8080 [AP]
 GET /chat?X-Atmosphere-tracking-id=e24de98c-6624-c552-5572-6edbffd270e3&
-X-Atmosphere-Framework=1.0&X-Atmosphere-Transport=long-polling&X-Cache-Date=134183423411&_=1341834834155 HTTP/1.1.
+X-Atmosphere-Framework=1.0&X-Atmosphere-Transport=long-polling&X-Cache-Date=134183423411
+&_=1341834834155 HTTP/1.1.
 Host: 127.0.0.1:8080.
 User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:13.0) Gecko/20100101 Firefox/13.0.
 Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8.
