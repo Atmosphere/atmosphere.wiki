@@ -4,3 +4,4 @@
 * [Detecting Browser's closing a connection](https://github.com/Atmosphere/atmosphere/wiki/onDisconnect-tricks)
 * [ClassNotFoundException at Startup](https://github.com/Atmosphere/atmosphere/wiki/ClassNotFoundException-at-startup)
 * [Enabling HttpSession support](https://github.com/Atmosphere/atmosphere/wiki/Enabling-HttpSession-Support)
+* [Sending Binary Data using WebSocket](https://github.com/Atmosphere/atmosphere/wiki/Sending-Binary-Data-with-WebSocket)
