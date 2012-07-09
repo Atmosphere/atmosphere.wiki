@@ -22,7 +22,7 @@
 ## <font color="green">Advanced Topics</font>
 * [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
 * [Writing WebSocket sub protocol](https://github.com/Atmosphere/atmosphere/wiki/Writing-WebSocket-Sub-Protocol)
-
+* [Configuring Atmopshere for the Cloud]https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-the-Cloud
 
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
