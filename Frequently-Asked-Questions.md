@@ -5,3 +5,4 @@
 * [ClassNotFoundException at Startup](https://github.com/Atmosphere/atmosphere/wiki/ClassNotFoundException-at-startup)
 * [Enabling HttpSession support](https://github.com/Atmosphere/atmosphere/wiki/Enabling-HttpSession-Support)
 * [Sending Binary Data using WebSocket](https://github.com/Atmosphere/atmosphere/wiki/Sending-Binary-Data-with-WebSocket)
+* [Retrieving the original AtmosphereResource with WebSocket](https://github.com/Atmosphere/atmosphere/wiki/Retrieving-the-original-AtmosphereResource-with-WebSocket)
