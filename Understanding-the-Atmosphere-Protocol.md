@@ -8,11 +8,14 @@ The Atmosphere Framework uses a really simple communication protocol between its
   The transport used for that connection.
 * X-Atmosphere-tracking-id: _value_
   Originally set to 0, this value will be set by the server in order to uniquely track the client.
+* _timeStamp
+  a unique value starting with _ . This is required to prevent browsers from caching request.
 
 For example, a request may looks like
 ```
 T 127.0.0.1:57618 -> 127.0.0.1:8080 [AP]
-GET /chat?X-Atmosphere-tracking-id=e24de98c-6624-c552-5572-6edbffd270e3&X-Atmosphere-Framework=1.0&X-Atmosphere-Transport=long-polling&X-Cache-Date=1341834234110&Content-Type=application/json&_=1341834834155 HTTP/1.1.
+GET /chat?X-Atmosphere-tracking-id=e24de98c-6624-c552-5572-6edbffd270e3&
+X-Atmosphere-Framework=1.0&X-Atmosphere-Transport=long-polling&X-Cache-Date=134183423411&_=1341834834155 HTTP/1.1.
 Host: 127.0.0.1:8080.
 User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.7; rv:13.0) Gecko/20100101 Firefox/13.0.
 Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8.
