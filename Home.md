@@ -39,6 +39,9 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 ## <font color="red">Known WebServer Issues</font>
 * [Make sure you read this before starting](https://github.com/Atmosphere/atmosphere/wiki/WebServer-Issues)
 
+## <font color="green">Useful tips for Framework Integrator</font>
+* [Understanding the Atmosphere Protocol](https://github.com/Atmosphere/atmosphere/wiki/Understanding-the-Atmosphere-Protocol)
+
 ## <font color="green">References</font> 
 * [Getting started with Cometd](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-Cometd)
 * [Getting Started with the Sample](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-samples)
