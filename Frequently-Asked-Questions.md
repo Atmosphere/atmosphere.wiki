@@ -6,4 +6,4 @@
 * [Enabling HttpSession support](https://github.com/Atmosphere/atmosphere/wiki/Enabling-HttpSession-Support)
 * [Sending Binary Data using WebSocket](https://github.com/Atmosphere/atmosphere/wiki/Sending-Binary-Data-with-WebSocket)
 * [Retrieving the original AtmosphereResource with WebSocket](https://github.com/Atmosphere/atmosphere/wiki/Retrieving-the-original-AtmosphereResource-with-WebSocket)
-* [Server Side Broadcasts Communication from Server Sides Non Http initiated Broadcast](https://github.com/Atmosphere/atmosphere/wiki/Server-Side-Broadcasts--OR-Communication-from-Server-Sides--OR--Non-Http-initiated-Broadcast)
+* [HOW TO execute : Server Side Broadcasts OR Communication from Server Sides OR Non HTTP initiated Broadcast](https://github.com/Atmosphere/atmosphere/wiki/Server-Side-Broadcasts--OR-Communication-from-Server-Sides--OR--Non-Http-initiated-Broadcast)
