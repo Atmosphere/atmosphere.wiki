@@ -24,6 +24,7 @@
 * [Writing WebSocket sub protocol](https://github.com/Atmosphere/atmosphere/wiki/Writing-WebSocket-Sub-Protocol)
 * [Configuring Atmopshere for the Cloud](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-the-Cloud)
 * [Injecting Atmosphere's Components in Jersey](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere's-Components-in-Jersey)
+* * [Sharing connection between Browser's windows and tabs](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
 
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
