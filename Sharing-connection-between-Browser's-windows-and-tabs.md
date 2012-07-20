@@ -4,5 +4,5 @@ By default, the atmosphere.js library will open a new connection (based on the a
   request.shared = true;
   request.transport = 'websocket'
   $.atmosphere.subscribe(request);
-``
+```
 Now every time a new windows/tabs is opened, the connection will be shared and all events occurring on that connection will be dispatched to all windows/tabs.
