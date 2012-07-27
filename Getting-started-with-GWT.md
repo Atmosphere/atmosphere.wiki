@@ -8,13 +8,13 @@ You will need the following dependencies to get started:
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-gwt-client</artifactId>
-            <version>1.0.0.beta1</version>
+            <version>{version}</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-gwt-server</artifactId>
-            <version>1.0.0.beta1</version>
+            <version>{version}</version>
         </dependency>
         <dependency>
             <groupId>com.google.gwt</groupId>
