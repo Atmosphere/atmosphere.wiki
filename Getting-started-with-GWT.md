@@ -122,6 +122,8 @@ Next you will need to define and configure the maven-gwt-plugin. This can be don
 ```
 You will need to adapt this to your own project specifics.
 
+## Setting up your web.xml
+You can read how to setup your AtmosphereServlet here: 
 ## Setting up your .gwt.xml
 You will need to add the following to your .gwt.xml file apart from the usual stuff you need in there
 ```xml
