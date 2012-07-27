@@ -162,6 +162,11 @@ and construct the url you need to connect to the AtmosphereServlet.
 These three, serializer, listener and url, allow you to construct the AtmosphereClient.
 Now all you need to do is call start() and you are on your way to receive events on the listener.
 
+## Where to go from here
+Well you could explore the [Javadoc](http://atmosphere.github.com/atmosphere/apidocs/) and the [Samples](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-samples)
+Especially the samples will give you a better idea of what is possible.
+It is possible to share connections between browser windows using AtmosphereProxy and there is a project atmosphere-gwt-js that allows you to use the generated GWT javascript in your own pure javascript application without having a dependeny on GWT. See the atmosphere-gwt-jsdemo for an example implementation.
+
 ## Running the GWT shell while deployed in a JavaEE container of your choice
 What you should do is specify <noServer>true</noServer> in the configuration of the maven-gwt-plugin and deploy the war to your tomcat server.
 After the war is deploy you should run "mvn gwt:run" and the shell will start without starting the build-in jetty. Now you type the url of your page that is hosted by tomcat and add "?gwt.codesvr=127.0.0.1:9997" to the url. This will redirect the javascript to the gwt shell.
@@ -171,3 +176,7 @@ Read more about the [GWT Maven Plugin](http://mojo.codehaus.org/gwt-maven-plugin
 ## Tips & Tricks
 ### Spinning cursor in Chrome (Webkit) browsers
 Try and start the client (AtmosphereClient.start()) [scheduleDeferred](http://google-web-toolkit.googlecode.com/svn/javadoc/2.0/com/google/gwt/core/client/Scheduler.html#scheduleDeferred(com.google.gwt.core.client.Scheduler.ScheduledCommand\))
+
+## TODO
+* Document the AtmosphereProxy
+* Document atmosphere-gwt-js
