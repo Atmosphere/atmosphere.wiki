@@ -43,9 +43,84 @@ You can define the following properties for convenience and we will refer to the
         <gwt.compiler.force>false</gwt.compiler.force>
         <gwt.draftCompile>false</gwt.draftCompile>
         <gwt.style>OBF</gwt.style>
+        <outputDir>${war.target}/WEB-INF/classes</outputDir>
     </properties>
 ```
 `<gwtModule>` defines the basename and package of your main .gwt.xml file. So in the case of the gwt-demo it is located in src/main/resources/org/atmosphere/samples/GWTDemo.gwt.xml
+
+Next you will need to define and configure the maven-gwt-plugin. This can be done in multiple ways, but what has worked well for the samples is the following:
+```xml
+    <build>
+        <outputDirectory>${outputDir}</outputDirectory>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>gwt-maven-plugin</artifactId>
+                <version>${gwt-version}</version>
+                <configuration>
+                    <module>${gwtModule}</module>
+                    <gwtVersion>${gwt-version}</gwtVersion>
+                    <runTarget>http://localhost:8888/gwtDemo/gwtDemo.jsp</runTarget>
+                    <noServer>false</noServer>
+                    <sourcesOnPath>true</sourcesOnPath>
+                    <hostedWebapp>${war.target}</hostedWebapp>
+                </configuration>
+                <executions>
+                    <execution>
+                        <configuration>
+                            <extraJvmArgs>-Xmx512m</extraJvmArgs>
+                        </configuration>
+                        <goals>
+                            <goal>compile</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+
+            <plugin>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>2.3.2</version>
+                <configuration>
+                    <encoding>UTF-8</encoding>
+                    <source>1.6</source>
+                    <target>1.6</target>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <artifactId>maven-clean-plugin</artifactId>
+                <version>2.4</version>
+                <configuration>
+                    <filesets>
+                        <fileset>
+                            <directory>${outputDir}</directory>
+                        </fileset>
+                        <fileset>
+                            <directory>${war.target}/gwtDemo</directory>
+                        </fileset>
+                        <fileset>
+                            <directory>${war.target}/WEB-INF/lib</directory>
+                            <includes>
+                                <include>*.jar</include>
+                            </includes>
+                        </fileset>
+                        <fileset>
+                            <directory>${war.target}/WEB-INF/deploy</directory>
+                        </fileset>
+                        <fileset>
+                            <directory>${basedir}/src/main</directory>
+                            <includes>
+                                <directory>gwt-unitCache/**</directory>
+                            </includes>
+                        </fileset>
+                    </filesets>
+                </configuration>
+            </plugin>
+
+        </plugins>
+    </build>
+```
+You will need to adapt this to your own project specifics.
 
 ## Setting up your .gwt.xml
 You will need to add the following to your .gwt.xml file apart from the usual stuff you need in there
