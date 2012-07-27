@@ -7,3 +7,4 @@
 * [Sending Binary Data using WebSocket](https://github.com/Atmosphere/atmosphere/wiki/Sending-Binary-Data-with-WebSocket)
 * [Retrieving the original AtmosphereResource with WebSocket](https://github.com/Atmosphere/atmosphere/wiki/Retrieving-the-original-AtmosphereResource-with-WebSocket)
 * [HOW TO execute : Server Side Broadcasts OR Communication from Server Sides OR Non HTTP initiated Broadcast](https://github.com/Atmosphere/atmosphere/wiki/Server-Side-Broadcasts--OR-Communication-from-Server-Sides--OR--Non-Http-initiated-Broadcast)
+* [NullPointerException on Broadcast](https://github.com/Atmosphere/atmosphere/wiki/DEBUG-o.atmosphere.cpr.DefaultBroadcaster---Failed-to-execute-a-write-operation-for-Broadcaster)
