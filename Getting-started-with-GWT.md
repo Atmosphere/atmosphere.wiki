@@ -47,6 +47,49 @@ You can define the following properties for convenience and we will refer to the
 ```
 <gwtModule> defines the basename and package of your main .gwt.xml file. So in the case of the gwt-demo it is located in src/main/resources/org/atmosphere/samples/GWTDemo.gwt.xml
 
+## Setting up your client code
+... TODO ...
+
+**AtmosphereListener Javadoc**
+
+    void onConnected(int heartbeat,
+               int connectionID)
+    The connection has been established
+    Parameters:
+    heartbeat - This is the interval with which the server will send heartbeats
+    connectionID - This is the unique number that identifies this connection
+
+    void onBeforeDisconnected()
+    Send just before the connection is stopped (this can happen also because the window is being closed)
+
+    void onDisconnected()
+    The connection has disconnected. When the disconnect was unexpected the connecting will be refreshed.
+
+    void onError(Throwable exception,
+           boolean connected)
+    An error has occurred.
+    Parameters:
+    exception -
+    connected - This will indicate whether the connection is still alive
+
+    void onHeartbeat()
+    The connection has received a heartbeat. When a heartbeat is not received at the expected time, the connection is
+    assumed to be dead and a new one is established.
+
+    void onRefresh()
+    The connection will be refreshed by the client. This will occur to prevent data from accumulating in the clients comet
+    implementation and slowing down message processing. Normally you don't need to do anything with this event. It signals
+    the start of a scheduled reconnection. A new connection will be established and the current connection is only dropped
+    when the new connection has become alive.
+
+    void onAfterRefresh()
+    You will receive this after a connection has been refreshed or re-established and is ready to process new events.
+
+    void onMessage(List<?> messages)
+    A batch of messages from the server has arrived.
+    Parameters:
+    messages -
+    
 ## Running the GWT shell while deployed in a JavaEE container of your choice
 What you should do is specify <noServer>true</noServer> in the configuration of the maven-gwt-plugin and deploy the war to your tomcat server.
 After the war is deploy you should run "mvn gwt:run" and the shell will start without starting the build-in jetty. Now you type the url of your page that is hosted by tomcat and add "?gwt.codesvr=127.0.0.1:9997" to the url. This will redirect the javascript to the gwt shell.
