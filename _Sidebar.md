@@ -18,13 +18,14 @@
 * [Using GWT](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-GWT)
 * [Writing HTML5 Server-Sent Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Sent-Events-%28SSE%29)
 * [Using the JAXRS 2 API](https://github.com/Atmosphere/atmosphere/wiki/Using-JAXRS-2-Async-API/)
+* [Getting Started with GWT](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-GWT)
 
 ## <font color="green">Advanced Topics</font>
 * [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
 * [Writing WebSocket sub protocol](https://github.com/Atmosphere/atmosphere/wiki/Writing-WebSocket-Sub-Protocol)
 * [Configuring Atmopshere for the Cloud](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-the-Cloud)
 * [Injecting Atmosphere's Components in Jersey](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere's-Components-in-Jersey)
-* * [Sharing connection between Browser's windows and tabs](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
+* [Sharing connection between Browser's windows and tabs](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
 
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
