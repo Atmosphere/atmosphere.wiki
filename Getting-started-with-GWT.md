@@ -45,7 +45,17 @@ You can define the following properties for convenience and we will refer to the
         <gwt.style>OBF</gwt.style>
     </properties>
 ```
-<gwtModule> defines the basename and package of your main .gwt.xml file. So in the case of the gwt-demo it is located in src/main/resources/org/atmosphere/samples/GWTDemo.gwt.xml
+`<gwtModule>` defines the basename and package of your main .gwt.xml file. So in the case of the gwt-demo it is located in src/main/resources/org/atmosphere/samples/GWTDemo.gwt.xml
+
+## Setting up your .gwt.xml
+You will need to add the following to your .gwt.xml file apart from the usual stuff you need in there
+```xml
+<inherits name="org.atmosphere.gwt.Client"/>
+<inherits name="com.google.gwt.logging.Logging"/>
+<set-property name="gwt.logging.logLevel" value="INFO"/>
+<set-property name="gwt.logging.popupHandler" value="DISABLED"/>
+````
+Of course you are free to setup the GWT logging differently.
 
 ## Setting up your client code
 ... TODO ...
