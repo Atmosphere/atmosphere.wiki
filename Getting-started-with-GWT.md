@@ -122,8 +122,18 @@ Next you will need to define and configure the maven-gwt-plugin. This can be don
 ```
 You will need to adapt this to your own project specifics.
 
-## Setting up your web.xml
-You can read how to setup your AtmosphereServlet here: 
+## Setting up your AtmosphereServlet
+After setting up your AtmosphereServlet in your web.xml you will need to add the following init parameter to you servlet:
+```xml
+<init-param>
+    <!-- prevent deadlocks -->
+    <param-name>org.atmosphere.disableOnStateEvent</param-name>
+    <param-value>true</param-value>
+</init-param>
+```
+Which is described here [Configuring Atmosphere using the web.xml](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml)
+Simply put: you are in trouble if you dont use this parameter :-)
+
 ## Setting up your .gwt.xml
 You will need to add the following to your .gwt.xml file apart from the usual stuff you need in there
 ```xml
