@@ -1,6 +1,6 @@
 The Atmosphere Framework supports the [Cometd/Bayeux Protocol](http://cometd.org) framework. All existing applications can be deployed without any change. The big difference is you can now run your Cometd application on all [supported](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) WebServers, not only on Jetty. The WebSockets supports is also portable, e.g you can run WebSocket apps on top of Tomcat 7.0.27, which support WebSockets.
 
-To use Cometd extension, define in your web.xml
+To use Cometd extension, define in your pom.xml
 ```xml
         <dependency>
             <groupId>org.atmosphere</groupId>
