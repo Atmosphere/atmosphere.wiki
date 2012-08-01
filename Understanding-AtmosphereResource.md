@@ -49,10 +49,10 @@ An AtmosphereResource has a unique identifier that can be retrieved using
 ```
 Since, by default, an AtmosphereResource is always associated with one or several Broadcasters, you can store that unique id and later retrieve its associated AtmosphereResource using the [AtmosphereResourceFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceFactory.html):
 ```java
-  AtmosphereResource r = AtmosphereResourceFactor.find(uuid);
+  AtmosphereResource r = AtmosphereResourceFactory.find(uuid);
 ```
-The AtmosphereResourceFactor will looks inside all available Broadcasters. You can also remove an AtmosphereResource from all Broadcasters by doing
+The AtmosphereResourceFactory will look inside all available Broadcasters. You can also remove an AtmosphereResource from all Broadcasters by doing
 ```java
-   AtmosphereResource r = AtmosphereResourceFactor.remove(uuid);
+   AtmosphereResource r = AtmosphereResourceFactory.remove(uuid);
 ```
 That means no more events will be written back to the client, unless you use the AtmosphereResource.write API directly.
