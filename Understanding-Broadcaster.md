@@ -11,7 +11,7 @@ all AtmosphereResource will gets notified and will have a chance to handle the e
 or you can add a [BroadcasterListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterListener.html) that will be invoked when the broadcast operation completes.
 ```java
 broadcaster.addBroadcasterListener(new BroadcasterListener() {
-   public void onComplete(Broadcater b) {
+   public void onComplete(Broadcaster b) {
        // do something
    }
 }.broadcast("hello");
@@ -88,7 +88,7 @@ is equivalent of doing:
 Finally, MetaBroadcaster also support BroadcastListener
 ```java
 MetaBroadcaster.getDefault().addBroadcasterListener(new BroadcasterListener() {
-   public void onComplete(Broadcater b) {
+   public void onComplete(Broadcaster b) {
        // do something
    }
 }.broadcastTo("/*", hello");
