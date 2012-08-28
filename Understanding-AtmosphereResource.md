@@ -56,3 +56,10 @@ The AtmosphereResourceFactory will look inside all available Broadcasters. You c
    AtmosphereResource r = AtmosphereResourceFactory.remove(uuid);
 ```
 That means no more events will be written back to the client, unless you use the AtmosphereResource.write API directly.
+
+###Retrieving the original AtmosphereResource with WebSocket
+To support WebSocket the same way as other transport, Atmosphere, by default, creates an AtmosphereResource for the handshake operation, and new AtmosphereResource every time a new websocket message is received. In case your application needs to retrieve the original one, e.g the one used for the handshake, just using the following attribute from any AtmosphereRequest:
+```java
+   String uuid = (String)request.getAttribute(ApplicationConfig.SUSPENDED_ATMOSPHERE_RESOURCE_UUID);
+   AtmosphereResource resource =AtmosphereResourceFactory.getDefault().find(uuid);
+```
