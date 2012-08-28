@@ -6,3 +6,12 @@ If you broadcast multiples messages and the underlying Server buffer them in mem
           <param-value>org.atmosphere.client.MessageLengthInterceptor</param-value>
         </init-param>
 ```
+On the client side, just set trackMessageLength : true
+```javascript
+    var request = { url: document.location.toString() + 'chat',
+                    contentType : "application/json",
+                    logLevel : 'debug',
+                    transport : 'sse' ,
+                    trackMessageLength : true,
+                    fallbackTransport: 'long-polling'};
+```
