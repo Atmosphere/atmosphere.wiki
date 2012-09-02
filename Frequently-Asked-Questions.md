@@ -1,5 +1,5 @@
 * [How to discover supported transport between browsers and server](https://github.com/Atmosphere/atmosphere/wiki/How-to-discover-supported-transport-between-browsers-and-server)
-* [Multiply messages arrives as single response body](https://github.com/Atmosphere/atmosphere/wiki/Multiply-messages-arrives-as-single-response-body)
+* [Multiply messages arrives as single response body or messages are incomplete](https://github.com/Atmosphere/atmosphere/wiki/Multiply-messages-arrives-as-single-response-body-or-message-received-are-incomplete)
 * [Configuring WebSocket default protocol](https://github.com/Atmosphere/atmosphere/wiki/WebSocket-default-protocol-configuration)
 * [Detecting Browser's closing a connection](https://github.com/Atmosphere/atmosphere/wiki/onDisconnect-tricks)
 * [ClassNotFoundException at Startup](https://github.com/Atmosphere/atmosphere/wiki/ClassNotFoundException-at-startup)
