@@ -13,6 +13,7 @@ Be careful when using the TrackMessageSizeInterceptor because all the write oper
           <param-value>org.atmosphere.client.TrackMessageSizeFilter</param-value>
         </init-param>
 ```
+Be careful as well when using the TrackMessageSizeInterceptor and Jersey. If you write a chunk larger than the default Jersey's internal buffer, the interceptor will not be able to properly works and will wrongly mark the message as smaller. The solution in that case is to increase the Jersey's internal buffer.
 On the client side, just set trackMessageLength : true
 ```javascript
     var request = { url: document.location.toString() + 'chat',
