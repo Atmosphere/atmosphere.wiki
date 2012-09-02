@@ -6,7 +6,7 @@ If you broadcast multiples messages and the underlying Server buffer them in mem
           <param-value>org.atmosphere.client.TrackMessageSizeInterceptor</param-value>
         </init-param>
 ```
-Be careful when using the TrackMessageSizeInterceptor because all the write operations will be manipulated by the interceptor. If you are using the Jersey extension and serve pages using a Resource, it is recommended to use the TrackMessageLengthFilter instead, in which case the manipulation will only happens to the message broadcasted using Broadcaster.broadcast(...):
+Be careful when using the TrackMessageSizeInterceptor because all the write operations will be manipulated by the interceptor. If you are using the Jersey extension and serve pages using a Resource, it is recommended to use the [TrackMessageLengthFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/TrackMessageSizeFilter.html) instead, in which case the manipulation will only happens to the message broadcasted using Broadcaster.broadcast(...):
 ```xml
         <init-param>
           <param-name>org.atmosphere.cpr.broadcastFilterClasses</param-name>
