@@ -15,10 +15,8 @@ Be careful when using the TrackMessageSizeInterceptor because all the write oper
 ```
 Be careful as well when using the TrackMessageSizeInterceptor and Jersey. If you write a chunk larger than the default Jersey's internal buffer, the interceptor will not be able to properly works and will wrongly mark the message as smaller. The solution in that case is to [increase the Jersey's internal buffer](http://jersey.java.net/nonav/apidocs/1.11/jersey/constant-values.html#com.sun.jersey.core.util.ReaderWriter.DEFAULT_BUFFER_SIZE).
 
-If you need to broadcast object instead of String, the TrackMessageSizeFilter won't work because it only support String. In that case you can write your own BroadcasterFilter:
+If you need to **broadcast object instead of String,** the TrackMessageSizeFilter won't work because it only support String. In that case you can write your own BroadcasterFilter:
 ```java
-package org.atmosphere.samples.chat.jersey;
-
 import org.atmosphere.cpr.AtmosphereRequest;
 import org.atmosphere.cpr.AtmosphereResource;
 import org.atmosphere.cpr.PerRequestBroadcastFilter;
@@ -40,7 +38,7 @@ public class ResponseSizeFilter implements PerRequestBroadcastFilter {
             String msg = null;
             try {
                 msg = mapper.writeValueAsString(message);
-                r.getResponse().write(msg.length() + "|");
+                r.getResponse().write(msg.length() + "\r\n".length() + "|" );
             } catch (IOException e) {
             }
         }
