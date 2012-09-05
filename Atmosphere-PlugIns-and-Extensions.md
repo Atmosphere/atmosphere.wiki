@@ -6,7 +6,7 @@ The [PrimeFaces](http://www.primefaces.org/) natively supports the Atmosphere Fr
 The Netty Framework can runs Atmosphere natively. Check the [NettoSphere](https://github.com/Atmosphere/nettosphere) pages for more information.
 
 ### Wicket
-The [Apache Wicket](http://wicket.apache.org/) framework supports Atmosphere (Wicket Atmosphere module). There is a an [official integration with 6.0.0-beta2](http://wicket.apache.org/2012/05/29/wicket-6.0.0-beta2-released.html).
+The [Apache Wicket](http://wicket.apache.org/) framework supports Atmosphere (Wicket Atmosphere module). There is a an [official integration with 6.0.0](http://wicket.apache.org/2012/05/29/wicket-6.0.0-beta2-released.html).
 
 ### Vaadin
 The [Vaadin](https://vaadin.com/home) Framework supports Atmosphere via the [DontPush addon](https://vaadin.com/directory#addon/dontpush-ozonelayer)
