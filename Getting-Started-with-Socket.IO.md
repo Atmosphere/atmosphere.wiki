@@ -89,7 +89,7 @@ $(function () {
     });
 
     socket.on('error', function (e) {
-        content.html($('<p>'', { text: 'Sorry, '
+        content.html($('<p>', { text: 'Sorry, '
             + 'but there s some problem with your '
             + 'socket or the server is down' }));
     });
