@@ -118,7 +118,7 @@ Invoked when an unexpected error occurs
 Invoked when the client reconnect to the server
 #### **onMessagePublished**(AtmosphereRequest, AtmosphereResponse)
 Invoked when the request.transport value is polling and a response was sent back by the server.
-#### **onTransportFailed**(errorMsg, AtmosphereRequest)
+#### **onTransportFailure**(errorMsg, AtmosphereRequest)
 Invoked when the request.transport fail because it is not supported by the client or the server. You can reconfigure a new transport (request.transport) from that function.
 ### **push(AtmosphereRequest)**
 Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is <font color="green">polling, long-polling, streaming, jsonp or sse</font>. The same connection will be reused if transport is websocket.
@@ -211,5 +211,4 @@ or
 ```javascript
     subSocket.push(JSON.stringify({ author: author, message: msg }));
 ```
-
 
