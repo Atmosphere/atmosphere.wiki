@@ -17,7 +17,6 @@ For example,
     var request = { url: document.location.toString() + 'chat',
                     webSocketUrl : '/room1',
                     webSocketPathDelimiter : "@@" }
-};
 ```
 Doing:
 ```javascript
