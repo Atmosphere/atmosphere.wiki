@@ -5,7 +5,7 @@ When using WebSockets, you can enable a really simple WebSocket Sub-Protocol to 
       <param-value>@@</param-value>
     </init-param>
 ```
-On the client side, you enable it by doing:
+The path can be any character and that will be used to find the websocket message. On the client side, you enable it by doing:
 ```javascript
     var request = { url: document.location.toString() + 'chat',
                     webSocketUrl : '/a URI relative to the url value',
