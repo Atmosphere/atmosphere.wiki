@@ -26,3 +26,40 @@ You can also configure them at runtime, per Broadcaster, by doing
 ```java
    Broadcaster.getBroadcasterConfig().setBroadcasterCache(new MyBroadcasterCache());
 ```
+### Filtering Cached Message
+You can filter the messages who get cached inside a BroadcasterCache by adding one of more [BroadcasterCacheInspector], which is a simple interface defined as:
+```java
+public interface BroadcasterCacheInspector {
+    /**
+     * Inspect the {@link BroadcasterCache.Message} and return true if the message can be cached, false if not. A
+     * Message can also be modified
+     * @param message {@link BroadcasterCache.Message}
+     * @return true if allowed to be cached, false if not.
+     */
+    boolean inspect(BroadcasterCache.Message message);
+}
+```
+Return true means the message will be cached. You can also modify the message (and change it) inside the inspect method.
+
+You can programmatically add inspectors by doing:
+```java
+   myBroadcaster.getBroadcasterCache().inspector(new BroadcasterCacheInspector() {
+            @Override
+            public boolean inspect(BroadcasterCache.Message message) {
+                //Allow all messages to be cached
+                return true;
+            }
+        });
+```
+or use the @BroadcasterCacheInspectorService annotation
+```java
+@BroadcasterCacheInspector
+public class MyInspector implements BroadcasterCacheInspector {
+       @Override
+       public boolean inspect(BroadcasterCache.Message message) {
+           //Allow all messages to be cached
+           return true;
+       }
+}
+```
+
