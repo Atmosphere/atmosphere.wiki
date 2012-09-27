@@ -1,4 +1,4 @@
-Proxies and firewalls can something close inactive connections. To prevent them from closing a connection using streaming, server side events and websocket, you can install an heartbeat AtmosphereInterceptor that will write whitespace after 30 seconds of inactivity, keeping the connection active. For that, just add in you web/application.xml
+Proxies and firewalls can something close inactive connections. To prevent them from closing a connection when using streaming, server side events or websocket transport, you can install an heartbeat AtmosphereInterceptor that will write whitespace after 30 seconds of inactivity, keeping the connection active. For that, just add in you web/application.xml
 ```xml
    // application.xml
    <applicationConfig>
