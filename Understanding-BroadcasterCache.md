@@ -26,6 +26,13 @@ You can also configure them at runtime, per Broadcaster, by doing
 ```java
    Broadcaster.getBroadcasterConfig().setBroadcasterCache(new MyBroadcasterCache());
 ```
+When used with BroadcastFilter, you can control which of the original or the filtered message gets cached by using
+```xml
+      <init-param>
+            <param-name>org.atmosphere.cpr.BroadcasterCache.strategy</param-name>
+            <param-value>beforeFilter|afterFilter</param-value>
+       </init-param>
+```
 ### Filtering Cached Message
 You can filter the messages who get cached inside a BroadcasterCache by adding one of more [BroadcasterCacheInspector], which is a simple interface defined as:
 ```java
@@ -62,4 +69,3 @@ public class MyInspector implements BroadcasterCacheInspector {
        }
 }
 ```
-
