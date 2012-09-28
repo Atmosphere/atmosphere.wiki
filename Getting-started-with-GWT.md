@@ -178,6 +178,19 @@ Read more about the [GWT Maven Plugin](http://mojo.codehaus.org/gwt-maven-plugin
 ### Spinning cursor in Chrome (Webkit) browsers
 Try and start the client (AtmosphereClient.start()) [scheduleDeferred](http://google-web-toolkit.googlecode.com/svn/javadoc/2.0/com/google/gwt/core/client/Scheduler.html#scheduleDeferred(com.google.gwt.core.client.Scheduler.ScheduledCommand\))
 
+### IE is not working properly
+When you are using IE 8 or IE 9 the client code is setup by default to use the XDomainRequest Object. This can sometimes give problems. For instance cookies are not send so the client tries to put the session ID in the url. If you continue to have problems with IE 8 or IE 9 you could try to use the older transport mechanism based on the IFrame Comet technique for IE 6. To enable this transport you need to put this in your Module.gwt.xml:
+```xml
+<replace-with class="org.atmosphere.gwt.client.impl.IEHTMLFileCometTransport">
+    <when-type-is class="org.atmosphere.gwt.client.impl.CometTransport"/>
+    <any>
+        <when-property-is name="user.agent" value="ie6"/>
+        <when-property-is name="user.agent" value="ie8"/>
+        <when-property-is name="user.agent" value="ie9"/>
+    </any>
+</replace-with>
+```
+
 ## TODO
 * Document the AtmosphereProxy
 * Document atmosphere-gwt-js
