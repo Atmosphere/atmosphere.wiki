@@ -33,6 +33,11 @@ When used with BroadcastFilter, you can control which of the original or the fil
             <param-value>beforeFilter|afterFilter</param-value>
        </init-param>
 ```
+**Finally**, if you are using BroadcasterCache without extending the [AbstractReflectorAtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/handler/AbstractReflectorAtmosphereHandler.html), your AtmosphereHandler.onStateChange will be invoked with an AtmosphereResourceEvent which will returns:
+```java
+   List<Object> cachedMessage = (List<Object>) atmosphereResourceEvent.getMessage(); 
+```
+It is recommended to extend AbstractReflectorAtmosphereHandler or make sure the above case is well handled.
 ### Filtering Cached Message
 You can filter the messages who get cached inside a BroadcasterCache by adding one of more [BroadcasterCacheInspector], which is a simple interface defined as:
 ```java
