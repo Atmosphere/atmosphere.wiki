@@ -12,7 +12,7 @@ An Atmosphere's application structure must always contains the following files i
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  (7)
 ```
 
-* (1) Required to execute on Tomcat
+* (1) Required to execute on Tomcat when (4) or (5) is included
 * (2) Required to execute on JBoss
 * (3) Required to execute on all WebServer, optional in JBoss
 * (4) Required to execute on all WebServer, optional in Tomcat 6
