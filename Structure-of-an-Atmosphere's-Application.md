@@ -24,7 +24,6 @@ You can remove some of the file if you don't need portability. For example
 Tomcat 6 only:
 ```bash
 ./META-INF
-./META-INF/context.xml                             
 ./WEB-INF/lib/atmosphere-compat-jbossweb-1.0.0.jar 
 ./WEB-INF/lib/atmosphere-compat-tomcat7-1.0.0.jar  
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
@@ -33,7 +32,6 @@ Tomcat 6 only:
 Tomcat 7 only:
 ```bash
 ./META-INF
-./META-INF/context.xml                           
 ./WEB-INF/lib/atmosphere-compat-jbossweb-1.0.0.jar 
 ./WEB-INF/lib/atmosphere-compat-tomcat-1.0.0.jar  
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
@@ -42,7 +40,6 @@ Tomcat 7 only:
 JBoss only:
 ```bash
 ./WEB-INF
-./WEB-INF/context.xml                              
 ./WEB-INF/lib/atmosphere-compat-tomcat7-1.0.0.jar  
 ./WEB-INF/lib/atmosphere-compat-tomcat7-1.0.0.jar  
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
