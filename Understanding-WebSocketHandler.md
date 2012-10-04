@@ -55,7 +55,9 @@ public class WebSocketChat extends WebSocketHandlerAdapter {
 
     @Override
     public void onOpen(WebSocket webSocket) throws IOException {
-        webSocket.resource().setBroadcaster(BroadcasterFactory.getDefault().lookup("/chat", true));
+        // Create a communication channel called 'chat' to share messages received.
+        webSocket.resource().setBroadcaster(
+              BroadcasterFactory.getDefault().lookup("/chat", true));
     }
 
     public void onTextMessage(WebSocket webSocket, String message) throws IOException {
