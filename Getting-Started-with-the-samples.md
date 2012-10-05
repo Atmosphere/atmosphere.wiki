@@ -39,7 +39,7 @@ If you plan to use Spring or GWT, take a look at their specific samples.
     <tr>
         <td>[chat-guice](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-guice-chat%22)</td>
         <td>This sample demonstrate the use of Google Guice with Atmosphere. The Chat application is implemented using @Suspend and @Broadcast annotation</td>
-        <td>[Guice](https://github.com/Atmosphere/atmosphere-extensions//blob/master/guice/modules/src/chat-guice/src/main/java/org/atmosphere/samples/guice/GuiceChatModule.java) [Jersey Resource](https://github.com/Atmosphere/atmosphere/blob/master/samples/chat-guice/src/main/java/org/atmosphere/samples/guice/ResourceChat.java)</td>
+        <td>[Guice](https://github.com/Atmosphere/atmosphere-extensions/blob/master/guice/samples/chat-guice/src/main/java/org/atmosphere/samples/guice/GuiceChatConfig.java#L58) [Jersey Resource](https://github.com/Atmosphere/atmosphere-extensions/blob/master/guice/samples/chat-guice/src/main/java/org/atmosphere/samples/guice/ResourceChat.java)</td>
         <td>Javascript Functions demonstrating [WebSocket, falling back to Long-Polling](https://github.com/Atmosphere/atmosphere/blob/master/samples/chat-guice/src/main/webapp/jquery/application.js)</td>
     </tr>
     <tr>
@@ -51,38 +51,32 @@ If you plan to use Spring or GWT, take a look at their specific samples.
     <tr>
         <td>[di-guice-sample](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-di-guice-sample%22)</td>
         <td>The sample demonstrates the use of Atmosphere's Dependencies Injection using Guice</td>
-        <td>[Jersey Resource](https://github.com/Atmosphere/atmosphere/blob/master/samples/di-guice-sample/src/main/java/org/atmosphere/samples/di/guice/MessageResource.java) [Guice](https://github.com/Atmosphere/atmosphere/blob/master/samples/di-guice-sample/src/main/java/org/atmosphere/samples/di/guice/GuiceContextListener.java)</td>
-        <td>[Javascript Callback](https://github.com/Atmosphere/atmosphere/blob/master/samples/di-guice-sample/src/main/webapp/index.html#L46)</td>
+        <td>[Jersey Resource](https://github.com/Atmosphere/atmosphere-extensions/blob/master/guice/samples/di-guice-sample/src/main/java/org/atmosphere/samples/di/guice/MessageResource.java) [Guice](https://github.com/Atmosphere/atmosphere-extensions/blob/master/guice/samples/di-guice-sample/src/main/java/org/atmosphere/samples/di/guice/GuiceContextListener.java)</td>
+        <td>[Javascript Callback](https://github.com/Atmosphere/atmosphere-extensions/blob/master/guice/samples/di-guice-sample/src/main/webapp/index.html#L46)</td>
     </tr>
     <tr>
         <td>[gwt-demo](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-gwt-demo%22)</td>
         <td>This samples demonstrates the use of the Atmosphere GWT extension. To start type "mvn gwt:run"</td>
-        <td>[GWT](https://github.com/Atmosphere/atmosphere/blob/master/samples/gwt-demo/src/main/java/org/atmosphere/samples/server/AtmosphereHandler.java)</td>
-        <td>[GWT](https://github.com/Atmosphere/atmosphere/blob/master/samples/gwt-demo/src/main/java/org/atmosphere/samples/client/GWTDemo.java)</td>
+        <td>[GWT](https://github.com/Atmosphere/atmosphere-extensions/blob/master/gwt/samples/gwt-demo/src/main/java/org/atmosphere/samples/server/AtmosphereHandler.java)</td>
+        <td>[GWT](https://github.com/Atmosphere/atmosphere-extensions/blob/master/gwt/samples/gwt-demo/src/main/java/org/atmosphere/samples/client/GWTDemo.java)</td>
     </tr>
     <tr>
         <td>[gwt-jsdemo](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-gwt-jsdemo%22)</td>
         <td>This sample demonstrates the use of the GWT Javascript client</td>
-        <td>[GWT](https://github.com/Atmosphere/atmosphere/blob/master/samples/gwt-jsdemo/src/main/webapp/index.html)</td>
-        <td>[GWT Javascript Library](https://github.com/Atmosphere/atmosphere/blob/master/samples/gwt-jsdemo/src/main/webapp/index.html)</td>
+        <td>[GWT](https://github.com/Atmosphere/atmosphere-extensions/blob/master/gwt/samples/gwt-jsdemo/src/main/webapp/index.html)</td>
+        <td>[GWT Javascript Library](https://github.com/Atmosphere/atmosphere-extensions/blob/master/gwt/samples/gwt-jsdemo/src/main/webapp/index.html)</td>
     </tr>
 <tr>
         <td>[gwt-chat](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-gwt-chat%22)</td>
         <td>This sample demonstrates the use of the GWT Javascript client to create multiple chatrooms. It shows how to use the connection url and broadcasters to seperate messages into different communication channels. To start type "mvn gwt:run"</td>
-        <td>[ChatHandler (AtmosphereGwtHandler)](https://github.com/Atmosphere/atmosphere/blob/master/samples/gwt-chat/src/main/java/org/atmosphere/samples/server/ChatHandler.java)</td>
-        <td>[GWT Chat Code](https://github.com/Atmosphere/atmosphere/blob/master/samples/gwt-chat/src/main/java/org/atmosphere/samples/client/GWTDemo.java)</td>
+        <td>[ChatHandler (AtmosphereGwtHandler)](https://github.com/Atmosphere/atmosphere-extensions/blob/master/gwt/samples/gwt-chat/src/main/java/org/atmosphere/samples/server/ChatHandler.java)</td>
+        <td>[GWT Chat Code](https://github.com/Atmosphere/atmosphere-extensions/blob/master/gwt/samples/gwt-chat/src/main/java/org/atmosphere/samples/client/GWTDemo.java)</td>
     </tr>
     <tr>
         <td>[gwt-conn-share](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-gwt-connection-sharing%22)</td>
         <td>This sample demonstrates the use of the AtmosphereProxy on the client. It is an intelligent wrapper for the AtmosphereClient connection that is able to share the connection between multiple windows. It detects this automatically and is able to detect when a window is closed and the master connection needs to be reestablished from another window. All incoming and outgoing events are bubbled to all the client windows. Outgoing events are routed to the correct window that has the master connection. It is also possible to broadcast messages locally, which means the message gets send to all the client windows, but not to the server. To start type "mvn gwt:run"</td>
-        <td>[AtmosphereGwtHandler](https://github.com/Atmosphere/atmosphere/blob/master/samples/gwt-conn-share/src/main/java/org/atmosphere/samples/server/AtmosphereHandler.java)</td>
-        <td>[GWT Code](https://github.com/Atmosphere/atmosphere/blob/master/samples/gwt-conn-share/src/main/java/org/atmosphere/samples/client/GWTDemo.java)</td>
-    </tr>
-    <tr>
-        <td>[jaxrs2-chat](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22atmosphere-jaxrs2-chat%22)</td>
-        <td>This samples demonstrates the use of JAX RS Specification 2 using the @Context, ExecutionContext and @Suspend annotation</td>
-        <td>[Jersey Resource](https://github.com/Atmosphere/atmosphere/blob/master/samples/jaxrs2-chat/src/main/java/org/atmosphere/samples/chat/jersey/Jaxrs2Chat.java)</td>
-        <td>Javascript Functions demonstrating [WebSocket, falling back to Long-Polling](https://github.com/Atmosphere/atmosphere/blob/master/samples/jaxrs2-chat/src/main/webapp/jquery/application.js)</td>
+        <td>[AtmosphereGwtHandler](https://github.com/Atmosphere/atmosphere-extensions/blob/master/gwt/samples/gwt-conn-share/src/main/java/org/atmosphere/samples/server/AtmosphereHandler.java)</td>
+        <td>[GWT Code](https://github.com/Atmosphere/atmosphere-extensions/blob/master/gwt/samples/gwt-conn-share/src/main/java/org/atmosphere/samples/client/GWTDemo.java)</td>
     </tr>
     <tr>
         <td>[jquery-atmospherehandler-pubsub](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-atmospherehandler-pubsub%22)</td>
@@ -141,14 +135,14 @@ If you plan to use Spring or GWT, take a look at their specific samples.
     <tr>
         <td>[spring-tiles](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-spring-tiles%22)</td>
         <td>This sample demonstrates how to use the Spring and Tiles Framework with AtmosphereHandler. The sample implements a pubsub application</td>
-        <td>[Spring Controller](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-tiles/src/main/java/org/atmosphere/samples/pubsub/spring/PubSubController.java)</td>
-        <td>[Javascript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-tiles/src/main/webapp/pages/pubsubHeader.jsp#L6)</td>
+        <td>[Spring Controller](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/samples/spring-tiles/src/main/java/org/atmosphere/samples/pubsub/spring/PubSubController.java)</td>
+        <td>[Javascript Function](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/samples/spring-tiles/src/main/webapp/pages/pubsubHeader.jsp#L6)</td>
     </tr>
     <tr>
         <td>[spring-websocket](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-spring-websocket%22)</td>
         <td>This sample demonstrates the use of Spring with Atmosphere WebSocketHandler, Meteor and AtmosphereHandler</td>
-        <td>[Meteor](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-websocket/src/main/java/org/atmosphere/samples/pubsub/utils/AtmosphereUtils.java#L31) [Service](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-websocket/src/main/java/org/atmosphere/samples/pubsub/services/ChatService.java) [WebSocketProtocol](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-websocket/src/main/java/org/atmosphere/samples/pubsub/config/protocol/DelegatingWebSocketProtocol.java)</td>
-        <td>[Spring View](https://github.com/Atmosphere/atmosphere/blob/master/samples/spring-websocket/src/main/webapp/WEB-INF/views/home.jsp#L9)</td>
+        <td>[Meteor](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/samples/spring-websocket/src/main/java/org/atmosphere/samples/pubsub/utils/AtmosphereUtils.java#L31) [Service](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/samples/spring-websocket/src/main/java/org/atmosphere/samples/pubsub/services/ChatService.java) [WebSocketProtocol](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/samples/spring-websocket/src/main/java/org/atmosphere/samples/pubsub/config/protocol/DelegatingWebSocketProtocol.java)</td>
+        <td>[Spring View](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/samples/spring-websocket/src/main/webapp/WEB-INF/views/home.jsp#L9)</td>
     </tr>
     <tr>
         <td>[sse-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-chat-sse%22)</td>
@@ -169,39 +163,27 @@ If you plan to use Spring or GWT, take a look at their specific samples.
         <td>[JavaScript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/twitter-live-feed/src/main/webapp/index.html#L34)</td>
     </tr>
     <tr>
-        <td>[wicket-clock](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-wicket-clock%22)</td>
-        <td>This sample demonstrates how Atmosphere can be used with the Wicket Framework</td>
-        <td>[Meteor](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/PushPage.java#L40)</td>
-        <td>[Wicket](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/ClockPanel.java)</td>
-    </tr>
-    <tr>
         <td>[twitter-live-feed](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-twitter-live-feed%22)</td>
         <td>This sample demonstrates how to use jQuery.atmosphere.js to implements a real time Twitter Search using a simple Jersey Resource. It also demonstrate how BroadcastFilter can be used to mark to handle large set of data to send back to the client</td>
         <td>[Jersey Resource](https://github.com/Atmosphere/atmosphere/blob/master/samples/twitter-live-feed/src/main/java/org/atmosphere/samples/twitter/TwitterFeed.java#L48)</td>
         <td>[JavaScript Function](https://github.com/Atmosphere/atmosphere/blob/master/samples/twitter-live-feed/src/main/webapp/index.html#L34)</td>
     </tr>
     <tr>
-        <td>[wicket-clock](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-wicket-clock%22)</td>
-        <td>This sample demonstrates how Atmosphere can be used with the Wicket Framework</td>
-        <td>[Meteor](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/PushPage.java#L40)</td>
-        <td>[Wicket](https://github.com/Atmosphere/atmosphere/blob/master/samples/wicket-clock/src/main/java/org/atmosphere/samples/wicket/ClockPanel.java)</td>
-    </tr>
-    <tr>
         <td>[socketio-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-socketio%22)</td>
         <td>This sample demonstrates how the SocketIO library can be used, transparently, using an AtmosphereHandler</td>
-        <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere/blob/master/samples/socketio-chat/src/main/java/org/atmosphere/samples/chat/SocketIOChatAtmosphere.java)</td>
-        <td>[SocketIO](https://github.com/Atmosphere/atmosphere/blob/master/samples/socketio-chat/src/main/webapp/javascript/application.js#L1)</td>
+        <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere-extensions/blob/master/socketio/samples/socketio-chat/src/main/java/org/atmosphere/samples/chat/SocketIOChatAtmosphere.java)</td>
+        <td>[SocketIO](https://github.com/Atmosphere/atmosphere-extensions/blob/master/socketio/samples/socketio-chat/src/main/webapp/javascript/application.js#L1)</td>
     </tr>
     </tr>
         <tr>
         <td>[native-socketio-chat](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-socketio%22)</td>
         <td>This sample demonstrates how the SocketIO library and natively extending the SocketIO protocol on the server side</td>
-        <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere/blob/master/samples/native-socketio-chat/src/main/java/org/atmosphere/samples/chat/ChatAtmosphereHandler.java)</td>
-        <td>[SocketIO](https://github.com/Atmosphere/atmosphere/blob/master/samples/native-socketio-chat/src/main/webapp/index.html#L1)</td>
+        <td>[AtmosphereHandler](https://github.com/Atmosphere/atmosphere-extensions/blob/master/socketio/samples/native-socketio-chat/src/main/java/org/atmosphere/samples/chat/ChatAtmosphereHandler.java)</td>
+        <td>[SocketIO](https://github.com/Atmosphere/atmosphere-extensions/blob/master/socketio/samples/native-socketio-chat/src/main/webapp/index.html#L1)</td>
     </tr>
     </tr>
         <tr>
-        <td>[cometd/bayeux protocol](https://oss.sonatype.org/content/repositories/snapshots/org/atmosphere/samples/atmosphere-cometd-demo/)</td>
+        <td>[cometd/bayeux protocol](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-cometd%2/)</td>
         <td>This sample deploy the [Cometd official](http://cometd.org/) demo on top of Atmosphere</td>
         <td></td>
         <td></td>
