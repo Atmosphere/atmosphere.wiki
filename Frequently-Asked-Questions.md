@@ -13,3 +13,4 @@
 * [Build-in WebSocket Protocol and how to use it](https://github.com/Atmosphere/atmosphere/wiki/Using-the-build-in-WebSocket-Protocol)
 * [Enabling WebLogic 11 and lower native asynchronous support](https://github.com/Atmosphere/atmosphere/wiki/Enabling-Native-Support-for-WebLogic-11x-and-lower)
 * [Keeping a connection active using an Heartbeat AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Keeping-a-connection-active-using-an-Heartbeat-AtmosphereInterceptor)
+* [Enabling CORS](https://github.com/Atmosphere/atmosphere/wiki/Enabling-CORS)
