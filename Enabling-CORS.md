@@ -30,6 +30,7 @@ public class CorsFilter implements Filter{
 On atmosphere.js side, make sure you configure the enableXDR to true:
 ```js
   AtmosphereRequest request = new $.atmosphere.AtmosphereRequest();
-  request. enableXDR = true;
+  request.enableXDR = true;
+  request.readResponseHeaders = false;
 ```
 Search the [mailing list](https://groups.google.com/group/atmosphere-framework?pli=1) as well for proxies information.
