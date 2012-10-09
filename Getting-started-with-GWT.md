@@ -191,6 +191,10 @@ When you are using IE 8 or IE 9 the client code is setup by default to use the X
 </replace-with>
 ```
 
+### Problems connecting with the Avira virus scanner
+The problem is the avira antivir browser protection. This antivirus tool tries unsuccessfully to unpack the datastreams, whereupon the connection seems to be closed. 
+The avira problem can be solved by either closing the browser protection tool of the virus software or there is possibility to exclude domains in the tool preferences settings. (Thanks to Sam Reciter)
+
 ## TODO
 * Document the AtmosphereProxy
 * Document atmosphere-gwt-js
