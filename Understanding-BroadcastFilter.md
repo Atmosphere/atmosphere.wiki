@@ -1,6 +1,6 @@
 <font color="green">To begin, make sure you have read the [Understanding Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) document before reading this one.</font> 
 
-[BroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) and [PerRequestBroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html) are useful for transforming, accumulating or discarding broadcasted messages. BroadcastFilter are defined as:
+[BroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) and [PerRequestBroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html) are useful for transforming, accumulating or discarding broadcasted messages. BroadcastFilter is defined as:
 ```java
     /**
      * Transform or Filter a message. Return BroadcastAction(ACTION.ABORT, message)
@@ -12,7 +12,7 @@
      */
     BroadcastAction filter(Object originalMessage, Object message);
 ```
-When invoking [Broadcaster#broadcast](), the list of BroadcastFilter are serialized invoked, giving an application a chance to play with the message before it gets delivered to the browser. The list of BroadcastFilter are always invoked first, followed by PerrequestBroadcastFilter. A [BroadcastAction]() is used to tell the framework to deliver or not the message to the browser. As an example, the following BroadcastFilter accumulates String until it large enough, reducing the number of write operation:
+When invoking [Broadcaster#broadcast](), all BroadcastFilters are applied, giving an application a chance to play with the message before it gets delivered to the browser. The list of BroadcastFilter objects is always invoked first, followed by PerrequestBroadcastFilter objects. A [BroadcastAction]() is used to tell the framework, whether or not to deliver a message to the browser. As an example, the following BroadcastFilter accumulates String objects, until the resulting String is large enough, reducing the number of write operations:
 ```java
 public class StringFilterAggregator implements BroadcastFilter {
 
@@ -44,7 +44,7 @@ public class StringFilterAggregator implements BroadcastFilter {
     }
 }
 ```
-Until the maxBufferedString size is reached, messages will be buffered. BroadcastAction are simply defined as
+Until the maxBufferedString size is reached, messages will be buffered. BroadcastAction is defined as:
 ```java
     public class BroadcastAction {
 
@@ -84,7 +84,7 @@ Until the maxBufferedString size is reached, messages will be buffered. Broadcas
     }
 ```
 
-The PerRequestBroadcastFilter extends BroadcastFilter by allowing to manipulate the AtmosphereResource associated with the Browser. This is useful when you need to customize message based on some headers, browsers (like user-agent), etc. The API is defined as:
+The PerRequestBroadcastFilter extends BroadcastFilter by allowing to manipulate the AtmosphereResource associated with the browser. This is useful when you need to customize a message based on some headers, browsers (like user-agent), etc. The API is defined as:
 ```java
 public interface PerRequestBroadcastFilter extends BroadcastFilter {
 
@@ -101,7 +101,7 @@ public interface PerRequestBroadcastFilter extends BroadcastFilter {
     BroadcastAction filter(AtmosphereResource atmosphereResource, Object originalMessage, Object message);
 }
 ```
-As an example, the following PerRequestBroadcastFilter customizes the message using the JSONP technique
+As an example, the following PerRequestBroadcastFilter customizes the message using the JSONP technique:
 ```java
 public class JSONPTransportFilter implements PerRequestBroadcastFilter {
     @Override
