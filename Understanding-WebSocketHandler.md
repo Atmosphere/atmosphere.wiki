@@ -65,4 +65,5 @@ public class WebSocketChat extends WebSocketHandlerAdapter {
         Broadcaster b = r.getBroadcaster();
         b.broadcast(mapper.writeValueAsString(mapper.readValue(message, Data.class)));
     }
+}
 ```
