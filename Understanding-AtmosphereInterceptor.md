@@ -1,4 +1,4 @@
-The Framework ships with several implementation of [AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism). Interceptor are called before and after AtmosphereHandler. You can define AtmosphereInterceptor that apply to all AtmosphereHandler by annotating them using:
+The framework ships with several implementation of [AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism). Interceptors are called before and after AtmosphereHandler. You can define AtmosphereInterceptors that apply to all AtmosphereHandlers by annotating them using:
 ```java
  @AtmosphereInterceptorService
 ```
@@ -8,19 +8,19 @@ or per Meteor or AtmosphereHandler using
 
  @AtmosphereHandlerService(interceptors={...})  
 ```
-You can also define them in web/atmosphere.xml
+You can also define them in web.xml/atmosphere.xml
 ```xml
-   // application.xml
-   <applicationConfig>
-      <param-name>org.atmosphere.cpr.AtmosphereInterceptor</param-name>
-      <param-value>list of classes</param-value>
-   </applicationConfig>
-
    // web.xml
    <init-param>
       <param-name>org.atmosphere.cpr.AtmosphereInterceptor</param-name>
       <param-value>list of classes</param-value>
    </init-param>
+
+   // application.xml
+   <applicationConfig>
+      <param-name>org.atmosphere.cpr.AtmosphereInterceptor</param-name>
+      <param-value>list of classes</param-value>
+   </applicationConfig>
 ```
 or per AtmosphereHandler in atmosphere.xml
 ```xml
@@ -39,12 +39,12 @@ AtmosphereInterceptor allows an application to customize the request/response be
 * [SSEAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/SSEAtmosphereInterceptor.html): Add supports for HTML5 Server Side Events. Installed by default.
 * [CometdAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cometd/CometdAtmosphereInterceptor.html): The support for the [Cometd](http://cometd.org) framework.
 * [JSONPAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/JSONPAtmosphereInterceptor.html): Add supports for JSONP/Callback transport. Installed by default.
-* [AtmosphereResourceLifecycleInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/AtmosphereResourceLifecycleInterceptor.html): Manage the life cycle of an AtmosphereResource. By default, the interceptor always suspend GET requests, and automatically resume/flush/handle the Response's state.
-* [MessageLengthInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/MessageLengthInterceptor.html): An interceptor that add a special String "|" at the end of a broadcasted message, allowing the atmosphere.js javascript client to detect if one or several messages where aggregated in one write operations and delivered as a single message. 
-* [BroadcastOnPostAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/BroadcastOnPostAtmosphereInterceptor.html) : An interceptor that broadcast the request's body after it has been delivered to an AtmosphereHandler.
+* [AtmosphereResourceLifecycleInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/AtmosphereResourceLifecycleInterceptor.html): Manage the life cycle of an AtmosphereResource. By default, the interceptor always suspends GET requests, and automatically resumes/flushes/handles the response's state.
+* [MessageLengthInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/MessageLengthInterceptor.html): An interceptor that adds a special String "|" at the end of a broadcasted message, allowing the atmosphere.js javascript client to detect if one or several messages where aggregated in one write operations and delivered as a single message. 
+* [BroadcastOnPostAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/BroadcastOnPostAtmosphereInterceptor.html): An interceptor that broadcasts the request's body after it has been delivered to an AtmosphereHandler.
 
-### Reducing the number of code in your application
-Without interceptor, an AtmosphereHandler would looks like
+### Reducing the lines of code in your application
+Without interceptor, an AtmosphereHandler would look like
 ```java
 @AtmosphereHandlerService(path="/chat")
 public class ChatAtmosphereHandler implements AtmosphereHandler {
@@ -86,7 +86,7 @@ public class ChatAtmosphereHandler implements AtmosphereHandler {
         } 
     }
 ```
-Now let the framework manage the Atmosphereresource dore :
+Now let the framework manage the AtmosphereResource:
 ```java
 @AtmosphereHandlerService(path = "/chat", interceptors=
 {AtmosphereResourceLifecycleInterceptor.class})
