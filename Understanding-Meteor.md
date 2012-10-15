@@ -1,6 +1,6 @@
-The [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) API is an high level wrapper around an [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html) and targeted at Servlet based application. A Meteor uses a special implementation of the AtmosphereHandler API called [ReflectorServletProcessor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/handler/ReflectorServletProcessor.html) to deliver Atmosphere's events via a single and unified Meteor API. 
+The [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) API is a high level wrapper around an [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html) and targeted at Servlet based applications. A Meteor uses a special implementation of the AtmosphereHandler API called [ReflectorServletProcessor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/handler/ReflectorServletProcessor.html) to deliver Atmosphere's events via a single and unified Meteor API. 
 
-You can retrieve Meteor, from any Servlet Based implementation, by simply doing:
+You can retrieve Meteor, from any Servlet based implementation, simply by doing:
 ```java
   Meteor m = Meteor.build(httpServletRequest);
 ```
