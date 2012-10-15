@@ -1,4 +1,4 @@
-The AtmosphereFramework supports several events listeners that can be used to monitor when a connection gets suspended, resumed, timed out or cancelled. Those listeners can be used to track and clean state associated with a connection. 
+The Atmosphere Framework supports several event listeners that can be used to monitor when a connection gets suspended, resumed, timed out or canceled. Those listeners can be used to track and clean the state that is associated with a connection.
 
 ### Using an AsyncSupportListener
 You can configure [AsyncSupportListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AsyncSupportListener.html) by implementing the interface and by annotating it using an [AsyncSupportListenerService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/AsyncSupportListenerService.html) annotation. The interface is defined as:
@@ -10,24 +10,28 @@ public interface AsyncSupportListener {
      * @param response an AtmosphereResponse
      */
     void onSuspend(AtmosphereRequest request, AtmosphereResponse response);
+
     /**
      * Invoked when an AtmosphereResource gets resumed
      * @param request an AtmosphereRequest
      * @param response an AtmosphereResponse
      */
     void onResume(AtmosphereRequest request, AtmosphereResponse response);
+
     /**
      * Invoked when an AtmosphereResource gets timed out
      * @param request an AtmosphereRequest
      * @param response an AtmosphereResponse
      */
     void onTimeout(AtmosphereRequest request, AtmosphereResponse response);
+
     /**
      * Invoked when an AtmosphereResource gets closed
      * @param request an AtmosphereRequest
      * @param response an AtmosphereResponse
      */
     void onClose(AtmosphereRequest request, AtmosphereResponse response);
+
     /**
      * Invoked when an AtmosphereResource gets destroyed
      * @param request an AtmosphereRequest
@@ -39,7 +43,7 @@ public interface AsyncSupportListener {
 The Atmosphere Framework will invoke each method based on the life cycle of the connection.
 
 ### Using AtmosphereResource
-If you are using Atmosphere's Runtime module and have implemented an [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html), you can add an [AtmosphereResourceEventListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html) 
+If you are using Atmosphere's Runtime module and have implemented an [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html), you can add an [AtmosphereResourceEventListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html):
 ```java
 public interface AtmosphereResourceEventListener {
 
@@ -133,9 +137,9 @@ by doing
 ```
 
 ### Using the @Suspend annotation or SuspendResponse
-If you are using Atmosphere's Jersey module, you can add listeners by adding them using the [@Suspend](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/annotation/Suspend.html) annotation
+If you are using Atmosphere's Jersey module, you can add listeners by adding them using the [@Suspend](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/annotation/Suspend.html) annotation:
 ```java
-   @Suspend(listeners="coma separated class that implement AtmosphereResourceEventListener"
+   @Suspend(listeners="comma-separated list of classes that implement AtmosphereResourceEventListener"
 ```
 Or programmatically using the [SuspendResponse](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/SuspendResponse.html) API:
 ```java
