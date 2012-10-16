@@ -195,6 +195,11 @@ When you are using IE 8 or IE 9 the client code is setup by default to use the X
 The problem is the avira antivir browser protection. This antivirus tool tries unsuccessfully to unpack the datastreams, whereupon the connection seems to be closed. 
 The avira problem can be solved by either closing the browser protection tool of the virus software or there is possibility to exclude domains in the tool preferences settings. (Thanks to Sam Reciter)
 
+### Using a BroadcasterCache
+
+As you can see in issue #14 the HeaderBroadcasterCache is not supported (yet) by the GWT module unfortunately. I think its probably easy, I just have not had time to do it.
+However other BroadcasterCache methods can work, for instance we had build a custom BroadcasterCache on top of Atmosphere/GWT which is able to filter and route information channels based on the class type of the objects that are sent. What we did was to give each message a unique number (which was just a serverside atomic integer) and this number would always increase not decrease. Then the client would store the number of each last message received. Whenever a new connection needed to be reestablished the lastMessageId would be send as an url parameter. Our custom cache would pick this up and send all the messages in the cache that have a message id higher than the lastMessageId. 
+
 ## TODO
 * Document the AtmosphereProxy
 * Document atmosphere-gwt-js
