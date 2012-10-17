@@ -42,7 +42,7 @@ To use Atmosphere with other REST framework, all you need to do is to configure 
 ```
 And then in your resource you can retrieve the Atmosphere's object by doing:
 ```java
-@Path("/)
+@Path("/")
 public class Foo {
    @Context HttpSrevletRequest req;
    @Path("/suspend")
