@@ -36,7 +36,7 @@ To use Atmosphere with other REST framework, all you need to do is to configure 
                         context-root="/*"
                         class-name="org.atmosphere.handler.ReflectorServletProcessor">
         <property name="servletClassName"  
-                 value="org.jboss.resteasy.plugins.server.servlet.HttpServletDispatcher"/>
+              value="org.jboss.resteasy.plugins.server.servlet.HttpServletDispatcher"/>
     </atmosphere-handler>
 </atmosphere-handlers>
 ```
@@ -49,13 +49,15 @@ public class Foo {
    public Response suspend() {
           AtmosphereResource r = (AtmosphereResource)
                 req.getAttribute("org.atmosphere.cpr.AtmosphereResource");
-          r.setBroadcaster(BroadcasterFactory.getDefault().lookup("/myChannel")).suspend();
+          r.setBroadcaster(BroadcasterFactory.getDefault().lookup("/myChannel"))
+           .suspend();
    }
 
    @POST
    @Path("/broadcast")
    public String broadcast(String message) {
        BroadcasterFactory.getDefault().get("/myChannel").broadcast(messages);
+       return "OK";
    }
 }
 ```
