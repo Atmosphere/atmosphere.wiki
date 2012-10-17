@@ -1,11 +1,38 @@
 To use Atmosphere with other REST framework, all you need to do is to configure their servlet in atmosphere.xml
 ```xml
 <atmosphere-handlers>
-    <!-- Jersey -->
+    <!-- CXF -->
     <atmosphere-handler support-session="false"
                         context-root="/*"
-                        class-name="org.apache.cxf.transport.servlet.CXFServlet">
-        <property name="servletClassName" value="com.sun.jersey.spi.container.servlet.ServletContainer"/>
+                        class-name="org.atmosphere.handler.ReflectorServletProcessor">
+        <property name="servletClassName" value="org.apache.cxf.transport.servlet.CXFServlet"/>
+    </atmosphere-handler>
+</atmosphere-handlers>
+
+<atmosphere-handlers>
+    <!-- RestLet -->
+    <atmosphere-handler support-session="false"
+                        context-root="/*"
+                        class-name="org.atmosphere.handler.ReflectorServletProcessor">
+        <property name="servletClassName" value="org.restlet.ext.servlet.ServerServlet"/>
+    </atmosphere-handler>
+</atmosphere-handlers>
+
+<atmosphere-handlers>
+    <!-- Wink -->
+    <atmosphere-handler support-session="false"
+                        context-root="/*"
+                        class-name="org.atmosphere.handler.ReflectorServletProcessor">
+        <property name="servletClassName" value="org.apache.wink.server.internal.servlet.RestServlet"/>
+    </atmosphere-handler>
+</atmosphere-handlers>
+
+<atmosphere-handlers>
+    <!-- RESTEasy -->
+    <atmosphere-handler support-session="false"
+                        context-root="/*"
+                        class-name="org.atmosphere.handler.ReflectorServletProcessor">
+        <property name="servletClassName" value="org.jboss.resteasy.plugins.server.servlet.HttpServletDispatcher"/>
     </atmosphere-handler>
 </atmosphere-handlers>
 ```
