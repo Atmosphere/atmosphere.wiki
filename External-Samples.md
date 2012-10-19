@@ -6,3 +6,4 @@
 * [ExtJs](https://github.com/ralscha/ext-atmosphere)
 * [Wicket Quick Start](https://github.com/papegaaij/wicket-atmosphere-quickstart)
 * [Scala and Meteor](https://github.com/sroebuck/scala-meteor-chat)
+* [MapPush](https://github.com/ncolomer/MapPush)
