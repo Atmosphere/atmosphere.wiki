@@ -67,3 +67,25 @@ public class WebSocketChat extends WebSocketHandlerAdapter {
     }
 }
 ```
+You can also stream WebSocket messages (text or binary) instead of letting the underlying WebServer do it for you by implementing the WebSocketStreamingHandler:
+```java
+public interface WebSocketStreamingHandler extends WebSocketHandler {
+
+    /**
+     * Invoked when a byte message is received.
+     *
+     * @param webSocket a {@link WebSocket}
+     * @param inputStream
+     */
+    void onBinaryStream(WebSocket webSocket, InputStream inputStream) throws IOException;
+
+    /**
+     * Invoked when a String message is received
+     *
+     * @param webSocket a {@link WebSocket}
+     * @param reader
+     */
+    void onTextStream(WebSocket webSocket, Reader reader) throws IOException;
+
+}
+```
