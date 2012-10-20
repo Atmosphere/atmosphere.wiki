@@ -16,3 +16,4 @@
 * [Enabling CORS](https://github.com/Atmosphere/atmosphere/wiki/Enabling-CORS)
 * [Using RESTEasy, Wink, Restlet or CXF with Atmosphere](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-with-RestEasy,-Restlet,-CXF-or-Wink)
 * [Streaming WebSocket's text or binary](https://github.com/Atmosphere/atmosphere/wiki/Understanding-WebSocketHandler)
+* [AtmosphereHandler not being found, when using NetBeans IDE](https://github.com/Atmosphere/atmosphere/wiki/AtmosphereHandler-not-being-found,-when-using-NetBeans-IDE)
