@@ -11,7 +11,7 @@ or in atmosphere.xml
 ```xml
         <applicationConfig>
             <param-name>org.atmosphere.cpr.AtmosphereInterceptor</param-name>
-            <param-value>org.foo.BarrWebSocketProtocol</param-value>
+            <param-value>org.foo.BarWebSocketProtocol</param-value>
         </applicationConfig>
 ```
 
