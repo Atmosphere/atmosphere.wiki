@@ -11,4 +11,4 @@ Workaround: Upgrade Atmosphere 1.0.0-SNAPSHOT or 0.9.4
 
 [Firefox 10, Safari 5.x doesn't work with Tomcat 7.0.27 and up](https://github.com/Atmosphere/atmosphere/wiki/Safari-and-WebSockets-Issues)
 
-[onDisconnect not called on Win X64](https://issues.apache.org/bugzilla/show_bug.cgi?id=54022.)
+[onDisconnect not called on Win X64](https://issues.apache.org/bugzilla/show_bug.cgi?id=54022)
