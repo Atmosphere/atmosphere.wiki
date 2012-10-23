@@ -7,8 +7,8 @@ The `jQuery.atmosphere.js` client supports many features. This document describe
 
 As simple as
 ```js
-var socket = $.atmosphere
-var request = new jQuery.atmopshere.AtmosphereRequest();
+var socket = $.atmosphere;
+var request = new $.atmopshere.AtmosphereRequest();
 var subSocket = socket.subscribe(request);
 subSocket.push(data);
 ```
@@ -211,4 +211,3 @@ or
 ```javascript
     subSocket.push(JSON.stringify({ author: author, message: msg }));
 ```
-
