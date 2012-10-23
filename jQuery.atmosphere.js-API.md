@@ -98,6 +98,8 @@ Track the size of the received request. This attribute must be used with the hel
 This attribute is useful when your server side component send large chunked message. Using the trackMessageLength, the client will make sure the message has been fully received before invoking the callback. If not set, the callback might be invoked with partial message.
 #### **messageDelimiter** [default = '|']
 The token that delimit the message when the _trackMessageLength_ attribute is used.
+#### **shared** [default = 'false']
+When set to true, Atmospere will share a connection between different browser tabs and windows. Otherwise, a new connection will be established for each tab/window. [Also see this example.](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
 ### <font color="blue">Functions</font>
 #### **callback(AtmosphereResponse)** [default = null] 
 A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
