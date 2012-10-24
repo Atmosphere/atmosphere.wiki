@@ -1,5 +1,5 @@
 ## Atmosphere 0.9 API changes
-Starting with Atmosphere 0.9, both client and server has none backward API changes. That means an application that was written agains version lower than 0.9 may not work. If you are using atmosphere-jersey, you don't need to change anything.
+Starting with Atmosphere 0.9, both client and server have none backward API changes. That means an application that was written agains version lower than 0.9 may not work. If you are using atmosphere-jersey, you don't need to change anything.
 
 ### atmosphere-runtime
 
