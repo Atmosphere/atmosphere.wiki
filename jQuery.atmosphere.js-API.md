@@ -64,7 +64,7 @@ When the streaming transport is used, the maximum size of the body received. Onc
 #### **logLevel** [default = 'info'] 
 The log level. Value allowed are 'info', 'debug' and 'error'
 #### **transport** [default = 'long-polling'] 
-The transport Atmosphere will use between the client and server. Allowed value are <font color="green">**polling**,**long-polling**, **streaming**, **jsonp**, **sse** and **websocket**</font>
+The transport Atmosphere will use between the client and server. Allowed value are <font color="green">**polling**, **long-polling**, **streaming**, **jsonp**, **sse** and **websocket**</font>
 #### **fallbackTransport** [default = 'streaming'] 
 If either the client or server isn't able to support the selected 'transport', the fallback value will be used. Allowed value are **polling**, **long-polling**, **streaming**, **jsonp**, **sse** and **websocket**
 #### **fallbackMethod** [default = 'GET']
