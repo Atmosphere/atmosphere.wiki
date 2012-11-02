@@ -42,7 +42,7 @@ Tomcat 7 only:
 JBoss only:
 ```bash
 ./WEB-INF
-./WEB-INF/lib/atmosphere-compat-tomcat7-1.0.0.jar  
+./WEB-INF/lib/atmosphere-compat-tomcat-1.0.0.jar  
 ./WEB-INF/lib/atmosphere-compat-tomcat7-1.0.0.jar  
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
