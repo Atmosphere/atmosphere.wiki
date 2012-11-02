@@ -20,7 +20,9 @@ An Atmosphere's application structure must always contains the following files i
 * (6) Atmosphere's core classes, always required.
 * (7) Logging library, always required.
 
-You can remove some of the file if you don't need portability. For example
+You can remove some of the file if you don't need portability.  
+For example: 
+
 Tomcat 6 only:
 ```bash
 ./META-INF
