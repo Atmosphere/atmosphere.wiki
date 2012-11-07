@@ -179,14 +179,6 @@ You can also associate [BroadcasterLifeCyclePolicyListener](http://atmosphere.gi
 ```java
  b.addBroadcasterLifeCyclePolicyListener(new BroadcasterLifeCyclePolicyListener() {...});
 ```
-## Recovering a destroyed Broadcaster
-A Broadcaster may have been destroyed but still available from the BroadcasterFactory. To re-use destroyed broadcaster, you can add, in web/application.xml
-```xml
-        <init-param>
-            <param-name>org.atmosphere.cpr.recoverFromDestroyedBroadcaster</param-name>
-            <param-value>true</param-value>
-        </init-param>
-````
 so instead of creating a new one, the "destroyed" one will be marked as "alive" and can be re-used.
 ##### Using web/atmosphere.xml
 In web.xml
@@ -203,3 +195,11 @@ or in atmosphere.xml
             <param-value>IDLE</param-value>
         </applicationConfig>
 ```
+#### Recovering a destroyed Broadcaster
+A Broadcaster may have been destroyed but still available from the BroadcasterFactory. To re-use destroyed broadcaster, you can add, in web/application.xml
+```xml
+        <init-param>
+            <param-name>org.atmosphere.cpr.recoverFromDestroyedBroadcaster</param-name>
+            <param-value>true</param-value>
+        </init-param>
+````
