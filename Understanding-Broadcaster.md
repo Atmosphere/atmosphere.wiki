@@ -3,7 +3,7 @@ A [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/c
 ```java
  Future<Object> f = broadcaster.broadcast("hello");
 ```
-all AtmosphereResource objects will get notified and will have a chance to handle the event. By default, broadcaster.broadcast("hello") is an asynchronous operation and won't block. If you want to get notified when the asynchronous execution complete, you can either use the returned Future
+all AtmosphereResource objects associated with the broadcaster will get notified and will have a chance to handle the event. By default, broadcaster.broadcast("hello") is an asynchronous operation and won't block. If you want to get notified when the asynchronous execution complete, you can either use the returned Future
 ```java
   Future<Object> f = broadcaster.broadcast("hello");
   f.get(); // blocking until broadcast completed.
