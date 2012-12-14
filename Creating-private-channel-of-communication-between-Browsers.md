@@ -4,7 +4,9 @@ Broadcaster privateChannel = BroadcasterFactory.getDefault().lookup("/private", 
 ```
 Next you need to associate the AtmosphereResource, who represent the browser/user to that Broadcaster
 ```java
-privateChannel.addAtmosphereResource(atmosphereResource_browser1).addAtmosphereResource(atmosphereResource_browser2);
+privateChannel
+   .addAtmosphereResource(atmosphereResource_browser1)
+   .addAtmosphereResource(atmosphereResource_browser2);
 ```
 You are now ready to broadcast to both browsers/users privately
 ```
