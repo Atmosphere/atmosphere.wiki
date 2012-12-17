@@ -18,3 +18,4 @@
 * [Streaming WebSocket's text or binary](https://github.com/Atmosphere/atmosphere/wiki/Understanding-WebSocketHandler)
 * [AtmosphereHandler not being found, when using NetBeans IDE](https://github.com/Atmosphere/atmosphere/wiki/AtmosphereHandler-not-being-found,-when-using-NetBeans-IDE)
 * [Creating private channel of communication between Browsers](https://github.com/Atmosphere/atmosphere/wiki/Creating-private-channel-of-communication-between-Browsers)
+* [Configuring the maximum threads used by a Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Configuring-the-maximum-threads-used-by-a-Broadcaster)
