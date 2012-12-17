@@ -10,9 +10,9 @@ is important for your application or not.
 
 By default, the order is guarantee, e.g invoking
 ```java
-broadcaster.broadcast("message-1);
-broadcaster.broadcast("message-2);
-broadcaster.broadcast("message-3);
+broadcaster.broadcast("message-1");
+broadcaster.broadcast("message-2");
+broadcaster.broadcast("message-3");
 ```
 will be received by the client as:
 ```
