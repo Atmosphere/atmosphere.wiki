@@ -1,4 +1,4 @@
-## [FAQ](https://github.com/Atmosphere/atmosphere/wiki/Frequently-Asked-Questions)
+## <font color="red"[FAQ](https://github.com/Atmosphere/atmosphere/wiki/Frequently-Asked-Questions)
 
 ## <font color="green">Concepts & Architecture</font>
 * [Understanding AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource)
