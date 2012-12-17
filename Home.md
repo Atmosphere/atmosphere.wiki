@@ -1,10 +1,10 @@
 ## Introduction
 The Atmosphere Framework is designed to make it easier to build Asynchronous Web applications that include a mix of WebSocket, Comet and RESTful behavior. The Atmosphere Framework is portable and can be deployed on _any Web Server that supports the Servlet Specification 2.3_. 
 
-## FAQ
+## <font color="red">FAQ
 * [FAQ](https://github.com/Atmosphere/atmosphere/wiki/Frequently-Asked-Questions)
 
-## Installing Atmosphere
+## <font color="green">Installing Atmosphere
 * [Terminology](https://github.com/Atmosphere/atmosphere/wiki/Terminology)
 * [Getting Started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
 * [Structure of an Atmosphere Application](https://github.com/Atmosphere/atmosphere/wiki/Structure-of-an-Atmosphere's-Application)
