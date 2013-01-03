@@ -8,7 +8,7 @@
 * [Sending Binary Data using WebSocket](https://github.com/Atmosphere/atmosphere/wiki/Sending-Binary-Data-with-WebSocket)
 * [Retrieving the original AtmosphereResource with WebSocket](https://github.com/Atmosphere/atmosphere/wiki/Retrieving-the-original-AtmosphereResource-with-WebSocket)
 * [HOW TO execute : Server Side Broadcasts OR Communication from Server Sides OR Non HTTP initiated Broadcast](https://github.com/Atmosphere/atmosphere/wiki/Server-Side-Broadcasts--OR-Communication-from-Server-Sides--OR--Non-Http-initiated-Broadcast)
-* [NullPointerException on Broadcast](https://github.com/Atmosphere/atmosphere/wiki/DEBUG-o.atmosphere.cpr.DefaultBroadcaster---Failed-to-execute-a-write-operation-for-Broadcaster)
+* [NullPointerException/IllegalStateException on Broadcast](https://github.com/Atmosphere/atmosphere/wiki/DEBUG-o.atmosphere.cpr.DefaultBroadcaster---Failed-to-execute-a-write-operation-for-Broadcaster)
 * [Using the beforeUnload Javascript function](https://github.com/Atmosphere/atmosphere/wiki/Logic-for-application-that-want-use-beforeunload-event-for-unsubscribing)
 * [Build-in WebSocket Protocol and how to use it](https://github.com/Atmosphere/atmosphere/wiki/Using-the-build-in-WebSocket-Protocol)
 * [Enabling WebLogic 11 and lower native asynchronous support](https://github.com/Atmosphere/atmosphere/wiki/Enabling-Native-Support-for-WebLogic-11x-and-lower)
