@@ -62,5 +62,4 @@ The Atmosphere Framework is designed to make it easier to build Asynchronous Web
 
 ## <font color="green">External Documentations</font> 
 * [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
-* [jquery-socket and Atmosphere](https://github.com/flowersinthesand/jquery-socket/wiki/Sample)
 * [Spring, WebSocket and Atmosphere](https://github.com/ghillert/atmosphere-spring-web-mvc)
