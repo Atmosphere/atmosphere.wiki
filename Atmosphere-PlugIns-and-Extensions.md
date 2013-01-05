@@ -26,8 +26,8 @@ The [Scalatra](http://www.scalatra.org/) framework supports Atmosphere. As [simp
 ### Apache Tuscany
 The [Apache Tuscany](http://tuscany.apache.org/) framework ships [with a binding](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.apache.tuscany.sca%22%20AND%20a%3A%22tuscany-binding-comet-runtime%22) for Atmosphere.
 
-### jQuery-socket
-The [jQuery-Socket](https://github.com/flowersinthesand/jquery-socket) javascript library supports Atmosphere. See there [samples](https://github.com/flowersinthesand/jquery-socket/wiki/Sample) page for more information.
+### Portal
+The [Portal](https://github.com/flowersinthesand/portal-java) framework supports Atmosphere via the [portal-atmosphere](https://github.com/flowersinthesand/portal-java/tree/master/atmosphere) module.
 
 ## Atmosphere PlugIns 
 ### SocketIO
