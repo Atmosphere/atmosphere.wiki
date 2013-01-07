@@ -44,7 +44,7 @@ And then in your resource you can retrieve the Atmosphere's object by doing:
 ```java
 @Path("/")
 public class Foo {
-   @Context HttpSrevletRequest req;
+   @Context HttpServletRequest req;
    @Path("/suspend")
    public Response suspend() {
           AtmosphereResource r = (AtmosphereResource)
