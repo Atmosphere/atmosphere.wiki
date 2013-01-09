@@ -20,15 +20,16 @@ Because jboss-websockets works with AS 7.1.2+ only, you need to build it also li
 ```
 And finally, APR should be enabled as described by Mike Brock:
 
-> To Configure APR in JBoss AS 7.1.x:
->
-> In domain/configuration/domain.xml: Change Line:
->
-    <subsystem xmlns="urn:jboss:domain:web:1.1" default-virtual-server="default-host" native="false">           
-> to:
->
-    <subsystem xmlns="urn:jboss:domain:web:1.1" default-virtual-server="default-host" native="true">
+To Configure APR in JBoss AS 7.1.x:
 
+In domain/configuration/domain.xml: Change Line:
+```xml
+    <subsystem xmlns="urn:jboss:domain:web:1.1" default-virtual-server="default-host" native="false">           
+```
+to:
+```xml
+    <subsystem xmlns="urn:jboss:domain:web:1.1" default-virtual-server="default-host" native="true">
+```
 For more information about websockets in JBoss, check out these pages:
 * <https://github.com/Atmosphere/jboss-websockets>
 * <https://community.jboss.org/wiki/WebsocketSupportInAS7>
