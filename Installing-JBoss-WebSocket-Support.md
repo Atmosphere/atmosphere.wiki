@@ -24,12 +24,14 @@ To Configure APR in JBoss AS 7.1.x:
 
 In domain/configuration/domain.xml: Change Line:
 ```xml
-    <subsystem xmlns="urn:jboss:domain:web:1.1" default-virtual-server="default-host" native="false">           
+    <subsystem xmlns="urn:jboss:domain:web:1.1" 
+        default-virtual-server="default-host" native="false">           
 ```
 to:
 ```xml
-    <subsystem xmlns="urn:jboss:domain:web:1.1" default-virtual-server="default-host" native="true">
+    <subsystem xmlns="urn:jboss:domain:web:1.1"
+          default-virtual-server="default-host" native="true">
 ```
 For more information about websockets in JBoss, check out these pages:
-* <https://github.com/Atmosphere/jboss-websockets>
-* <https://community.jboss.org/wiki/WebsocketSupportInAS7>
+* [jboss-websockets](https://github.com/Atmosphere/jboss-websockets)
+* [WebsocketSupportInAS7](https://community.jboss.org/wiki/WebsocketSupportInAS7)
