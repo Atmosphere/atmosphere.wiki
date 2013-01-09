@@ -20,3 +20,4 @@
 * [Creating private channel of communication between Browsers](https://github.com/Atmosphere/atmosphere/wiki/Creating-private-channel-of-communication-between-Browsers)
 * [Configuring the maximum threads used by a Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Configuring-the-maximum-threads-used-by-a-Broadcaster)
 * [How to run Atmosphere behind Apache WebServer](https://github.com/Atmosphere/atmosphere/wiki/How-to-run-Atmosphere-behind-Apache-WebServer)
+* [Installing WebSocket Support for JBoss 7.1.2 and up](https://github.com/Atmosphere/atmosphere/wiki/Installing-JBoss-WebSocket-Support)
