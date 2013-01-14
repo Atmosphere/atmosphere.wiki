@@ -147,4 +147,4 @@ $(function () {
     }
 });
 ```
-The key part is the socket.on('chat message', message) which will be invoked every time a new chat message is published. That's IT! Pretty simple, it is? Now, depending on the browser you are using, Websockets or Long-polling will be used, TRANSPARENTLY! You can browse the <a href="https://github.com/Atmosphere/atmosphere/tree/master/samples/socketio-chat">complete code here</a>.
+The key part is the socket.on('chat message', message) which will be invoked every time a new chat message is published. That's IT! Pretty simple, it is? Now, depending on the browser you are using, Websockets or Long-polling will be used, TRANSPARENTLY! You can browse the <a href="https://github.com/Atmosphere/atmosphere-extensions/tree/master/socketio/samples/socketio-chat">complete code here</a>.
