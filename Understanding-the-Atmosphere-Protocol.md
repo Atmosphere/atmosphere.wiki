@@ -7,9 +7,9 @@ The Atmosphere Framework uses a really simple communication protocol between its
 * **X-Atmosphere-Transport**: _sse|websocket|long-polling|streaming|ajax|jsonp_
   The transport used for that connection.
 * **X-Atmosphere-tracking-id**: _value_
-  Originally set to 0, this value will be set by the server in order to uniquely track the client.
+  Originally set to 0, this value will be set by the server in order to uniquely track the client and sent back as a response's header of the same name.
 * **_timeStamp**
-  a unique value starting with _ . This is required to prevent browsers from caching request.
+  a unique value starting with _ . This is required to prevent browsers/proxy from caching request.
 
 For example, a request may looks like
 ```
@@ -24,5 +24,4 @@ Accept-Language: en-us,en;q=0.5.
 Accept-Encoding: gzip, deflate.
 Connection: keep-alive.
 Referer: http://127.0.0.1:8080/.
-Cookie: nikio.guid=890066de-f3ad-4e33-a96a-a80c6fc1d4a7.
 ```
