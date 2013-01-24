@@ -41,7 +41,7 @@ When used with BroadcastFilter, you can control which of the original or the fil
 ```
 It is recommended to extend AbstractReflectorAtmosphereHandler or make sure the above case is well handled.
 
-### Filtering Cached Messages
+### Filtering Cached Messages (supported with Atmosphere 1.1 and up)
 You can filter the messages that get cached inside a BroadcasterCache by adding one or more [BroadcasterCacheInspector], which is a simple interface defined as:
 ```java
 public interface BroadcasterCacheInspector {
