@@ -21,7 +21,7 @@ Another great Grails extension is the [Grails Event Push](https://github.com/sma
 The JSF [RichFaces](http://www.jboss.org/richfaces) supports Atmosphere via the [a4j:push](http://showcase.richfaces.org/richfaces/component-sample.jsf?demo=push) extension
 
 ### Scalatra
-The [Scalatra](http://www.scalatra.org/) framework supports Atmosphere. As [simple as](https://github.com/scalatra/scalatra/blob/develop/example/src/main/scala/org/scalatra/MeteorChatExample.scala#L1) 
+The [Scalatra](http://www.scalatra.org/) framework supports Atmosphere. See the [Atmosphere guide](http://scalatra.org/2.2/guides/async/atmosphere.html) from the official documentation which showcases Scalatra's support for Atmosphere route binding and server-side events, including sample code.
 
 ### Apache Tuscany
 The [Apache Tuscany](http://tuscany.apache.org/) framework ships [with a binding](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.apache.tuscany.sca%22%20AND%20a%3A%22tuscany-binding-comet-runtime%22) for Atmosphere.
