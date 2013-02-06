@@ -21,4 +21,5 @@
 * [Configuring the maximum threads used by a Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Configuring-the-maximum-threads-used-by-a-Broadcaster)
 * [How to run Atmosphere behind Apache WebServer](https://github.com/Atmosphere/atmosphere/wiki/How-to-run-Atmosphere-behind-Apache-WebServer)
 * [Installing WebSocket Support for JBoss 7.1.2 and up](https://github.com/Atmosphere/atmosphere/wiki/Installing-JBoss-WebSocket-Support)
-* [Timing out WebSocket Connection](https://github.com/Atmosphere/atmosphere/wiki/Timing-out-WebSocket-Connection)
+* [Timing out idle WebSocket Connection](https://github.com/Atmosphere/atmosphere/wiki/Timing-out-WebSocket-Connection)
+* [Timing out Broadcaster's write operation](https://github.com/Atmosphere/atmosphere/wiki/Timing-out-Broadcater's-write-operation)
