@@ -23,3 +23,4 @@
 * [Installing WebSocket Support for JBoss 7.1.2 and up](https://github.com/Atmosphere/atmosphere/wiki/Installing-JBoss-WebSocket-Support)
 * [Timing out idle WebSocket Connection](https://github.com/Atmosphere/atmosphere/wiki/Timing-out-WebSocket-Connection)
 * [Timing out Broadcaster's write operation](https://github.com/Atmosphere/atmosphere/wiki/Timing-out-Broadcater's-write-operation)
+* [What does this means? The WebSocket handshake succeeded](https://github.com/Atmosphere/atmosphere/wiki/What-does-this-means%3F-The-WebSocket-handshake-succeeded)
