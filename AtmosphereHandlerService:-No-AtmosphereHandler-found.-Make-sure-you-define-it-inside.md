@@ -1,7 +1,8 @@
 If you see the following exception when using the @AtmosphereHandlerService exception
 ```java
 [org.atmosphere.cpr.AsynchronousProcessor] No AtmosphereHandler found. 
-Make sure you define it inside META-INF/atmosphere.xml or annotate using @AtmosphereHandlerService.
+Make sure you define it inside META-INF/atmosphere.xml 
+or annotate using @AtmosphereHandlerService.
 ```
 Make sure you have added the Annotation Processor to your WEB-INF/lib:
 ```xml
