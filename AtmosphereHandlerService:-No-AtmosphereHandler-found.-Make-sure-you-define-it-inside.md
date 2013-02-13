@@ -14,7 +14,8 @@ Make sure you have added the Annotation Processor to your WEB-INF/lib:
 ```
 If found, the following message will be displayed at deployment time
 ```java
-Atmosphere is using org.atmosphere.cpr.DefaultAnnotationProcessor for processing annotations
+Atmosphere is using org.atmosphere.cpr.DefaultAnnotationProcessor 
+for processing annotations
 ```
 If you did that and still see the exception, it means the Annotation Processor wasn't been able to find your AtmosphereHandler, try to add the following in your web.xml
 ```xml
