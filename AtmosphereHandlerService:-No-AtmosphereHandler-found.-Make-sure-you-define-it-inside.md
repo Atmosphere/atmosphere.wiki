@@ -9,7 +9,7 @@ Make sure you have added the Annotation Processor to your WEB-INF/lib:
         <dependency>
             <groupId>eu.infomas</groupId>
             <artifactId>annotation-detector</artifactId>
-            <version>3.0.`</version>
+            <version>3.0.1</version>
         </dependency>
 ```
 If found, the following message will be displayed at deployment time
