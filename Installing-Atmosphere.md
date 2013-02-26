@@ -1,4 +1,4 @@
-## Configuring pom.xml
+## Configuring pom.xm
 To install The Atmosphere Framework, you first need to install [Maven](), and add the following dependency in your pom.xml
 ```xml
             <dependency>
