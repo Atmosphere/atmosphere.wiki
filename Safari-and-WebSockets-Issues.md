@@ -85,7 +85,7 @@ Now if you can't any of the stable WebServer, you can still use WebSockets. All 
     }
 
     @Override
-    public void <span style="color:#ff6600;">doFilter</span>(ServletRequest request, 
+    public void doFilter(ServletRequest request, 
                          ServletResponse response, 
                          FilterChain chain) 
         throws IOException, ServletException {
