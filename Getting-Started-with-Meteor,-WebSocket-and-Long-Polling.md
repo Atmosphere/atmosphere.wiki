@@ -1,7 +1,7 @@
 This document describes how to get started with the Atmosphere Framework. This document will demonstrates how to use [atmosphere.js](https://github.com/Atmosphere/atmosphere/blob/master/modules/jquery/src/main/webapp/jquery/jquery.atmosphere.js#L27) client and the Meteor extension point. If you aren't planning to use the Meteor extension, see Getting started with [Atmosphere Jersey](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket), [AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler%2C-WebSocket-and-Long-Polling/) or [WebSocketProtocol]() documents. 
 
 ## <font color="green">Note</font>
-<font color="green">This sample uses Websocket for main transport and long-polling for fallback transport. You can change both transport at any time, e.g use sse (Server Side Events) as transport and streaming as fallback transport.</font>
+<font color="green">This sample uses WebSocket for main transport and long-polling for fallback transport. You can change both transport at any time, e.g use sse (Server Side Events) as transport and streaming as fallback transport.</font>
 
 ## Prerequisites
 An Atmosphere application use the .war format and can be deployed anywhere .war are supported (ex: Tomcat, Jetty, GlassFish). For this tutorial it is assumed you already worked with Maven. If you want to use WebSockets, make sure you deploy the application using Tomcat 7.0.27, GlassFish 3.1.2 or Jetty 7.5.1 or an higher version of those WebServer.
@@ -157,7 +157,7 @@ Line by line explanation:
 
 **Line 51** : Once we are ready, _socket.subscribe(request)_ will connect to the server, and return a subSocket that can be used to push messages back to the server.
 
-**Line 62**: here we are using the subSocket connection retrieved from the _socket_). If the browser is using Websocket, the _subSocket_ connection will be the same WebSocket than _socket_. If long-polling is used, _subSocket_ will use another connection to push message back to the server.
+**Line 62**: here we are using the subSocket connection retrieved from the _socket_). If the browser is using WebSocket, the _subSocket_ connection will be the same WebSocket than _socket_. If long-polling is used, _subSocket_ will use another connection to push message back to the server.
 
 **Line 72** : This function display the received message on the screen.
 
