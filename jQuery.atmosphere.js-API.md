@@ -1,4 +1,4 @@
-The `jQuery.atmosphere.js` client supports many features. This document describes all the features and how to use it. Using the script is simple and can be summarized as:
+The `jQuery.atmosphere.js` client supports many features. This document describes all the features and how to use them. Using the script is simple and can be summarized as:
 
 1. Create a Request object
 2. Subscribe
@@ -13,19 +13,19 @@ var subSocket = socket.subscribe(request);
 subSocket.push(data);
 ```
 ## <font color="green">Atmosphere.js Main Method</font>
-The first steps when writing client side application with Atmosphere is to get a reference to the main Atmosphere's client object
+The first step when writing a client side application with Atmosphere is to get a reference to the main Atmosphere's client object.
 
-The available method when doing
+The available methods when doing
 ```js
 var socket = $.atmosphere() 
 ```
 are
 ### **subscribe**(AtmosphereRequest)
-Subscribe or connect to the remote server. The request's transport will be used. If the transport is not supported by the client or server, the _request.fallbackTransport_ will be used. See [this page](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) for the list of supported by browsers and servers. This function return an AtmosphereRequest (called socket above) that can be used to push messages to the server. For example, it the websocket transport is used, the websocket connection can be re-used for pushing messages. For other transport, a new connection will be made every time the socket.push method is used. 
+Subscribe or connect to the remote server. The request's transport will be used. If the transport is not supported by the client or server, the _request.fallbackTransport_ will be used. See [this page](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) for the list of supported by browsers and servers. This function returns an AtmosphereRequest (called socket above) that can be used to push messages to the server. For example, if the websocket transport is used, the websocket connection can be reused for pushing messages. For other transport, a new connection will be made every time the socket.push method is used. 
 ### **publish(AtmosphereRequest)**
-Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is <font color="green">polling, long-polling, streaming, jsonp or sse</font>. The same connection will be reused if transport is websocket.
+Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection reused. A new connection will be used when selected transport is <font color="green">polling, long-polling, streaming, jsonp or sse</font>. The same connection will be reused if transport is websocket.
 ### **unsubscribe()**
-Unsubscribe, or close the connection
+Unsubscribe or close the connection.
 
 
 ## <font color="green">jQuery.atmopshere.AtmosphereRequest</font>
