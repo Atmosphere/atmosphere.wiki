@@ -107,7 +107,7 @@ Now if you can't any of the stable WebServer, you can still use WebSockets. All 
                 }
             }
         }
-        <span style="color:#0000ff;">chain.doFilter(request, response);</span>
+        chain.doFilter(request, response);
     }
 ```
 All you need to define, in web.xml, the version you don't want to support
