@@ -13,7 +13,7 @@ If you are using Atmosphere, please help this project by adding your company to 
 * [Structure of an Atmosphere Application](https://github.com/Atmosphere/atmosphere/wiki/Structure-of-an-Atmosphere's-Application)
 
 ## Step by Step Tutorials
-* Understanding [Atmosphere](http://async-io.org/tutorial.html)
+* Understanding [Atmosphere](http://async-io.org/tutorial.html) : Writing a Cloud Enabled Application.
 
 ## <font color="green">Concepts & Architecture</font>
 * [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
