@@ -25,7 +25,7 @@ First, let's define a super simple Jersey Resource:
 ```
 The important code here is line 4, where the Atmosphere Suspend annotation is used to suspend to tell Atmosphere to not commit the response, e.g leave the connection open. Under the hood it means the Atmosphere native SSE implementation will be enabled and SSE message transparently handled. With line 10, we are telling Atmosphere to broadcast the message back the client to all suspended connections, or stated differently, to all our connected Browser, supporting SSE or not. This is important to not here that if the remote browser isn't supporting SSE, a fallback transport will be used. For that sample let's use long-polling, but if you are using Internet Explorer 10 we could have chosen WebSockets as a fallback mechanism. <a href="http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-sse-rest-chat%22">You can download the server code (complete sample) here</a>.
 
-No on the client side, all we need to do is to tell Atmosphere to use SSE as its main transport (<a href="https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-rest-chat/src/main/webapp/jquery/application.js">complete code here</a>):
+Now on the client side, all we need to do is to tell Atmosphere to use SSE as its main transport (<a href="https://github.com/Atmosphere/atmosphere/blob/master/samples/sse-rest-chat/src/main/webapp/jquery/application.js">complete code here</a>):
 ```js
   1 var request = { url: document.location.toString() + 'chat',
   2     contentType : "application/json",
