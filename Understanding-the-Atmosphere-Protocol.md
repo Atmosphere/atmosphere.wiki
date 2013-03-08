@@ -1,9 +1,9 @@
-The Atmosphere Framework uses a really simple communication protocol between its supported client and the core server component. By default, atmosphere.js attach, to the request URI, a list of query string that are used by the core server component. It can also set those value as requests headers if required. If are planning to write an Atmosphere enabled client, the mandatory keys/values are:
+The Atmosphere Framework uses a really simple communication protocol between its supported client and the core server component. By default, atmosphere.js attach, to the request URI, a list of query string that are used by the core server component. It can also set those value as requests headers if required. If you are planning to write an Atmosphere enabled client, the mandatory keys/values are:
 
 * **X-Atmosphere-Framework** = _version_ 
   The lowest Atmosphere's version supported
 * **X-Cache-Date** = <value>
-  This header is used to retrieve lost events on the server side. Lost events happens when the browser reload the page, when the connection gets closed or any I/O related issue. The client always first set that value to 0, and after always use the value send back by the server, as a response's header. If the server's value cannot be retrieved, the value should be set to 0 and the server will figure out which events to send back.
+  This header is used to retrieve lost events on the server side. Lost events happens when the browser reloads the page, when the connection gets closed or any I/O related issue. The clients always first set that value to 0, and after always use the value send back by the server, as a response's header. If the server's value cannot be retrieved, the value should be set to 0 and the server will figure out which events to send back.
 * **X-Atmosphere-Transport**: _sse|websocket|long-polling|streaming|ajax|jsonp_
   The transport used for that connection.
 * **X-Atmosphere-tracking-id**: _value_
