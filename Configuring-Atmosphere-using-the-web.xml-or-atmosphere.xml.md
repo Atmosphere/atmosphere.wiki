@@ -15,7 +15,7 @@ The following elements can be utilized to configure your Atmosphere's applicatio
      </applicationConfig>
 ```
 
-<table>
+<TABLE>
     <tr>
         <td>Name</td>
         <td>Default Value</td>
@@ -61,7 +61,7 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.cpr.broadcasterFactory</td>
         <td>org.atmosphere.cpr.DefaultBroadcasterFactory</td>
-        <td>The default BroadcasterFactory class. Default is [DefaultBroadcasterFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcasterFactory.html)</a>
+        <td>The default BroadcasterFactory class. Default is <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcasterFactory.html">DefaultBroadcasterFactory</a>
         </td>
         <td>Change it if you want to use your own implementation</td>
     </tr>
@@ -88,18 +88,18 @@ The following elements can be utilized to configure your Atmosphere's applicatio
         <td>org.atmosphere.cpr.sessionSupport</td>
         <td>true</td>
         <td>Tell Atmosphere to use HttpSession to store its internal object.</td>
-        <td>If you are planning to share Atmosphere's internal object like BroadcasterFactory in a cluster or accross requests, set that value to true so Atmosphere will store those object in the session instead of request's attributes. See the [FrameworkConfig](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/FrameworkConfig.html) class for a list of internal shareable object.</td>
+        <td>If you are planning to share Atmosphere's internal object like BroadcasterFactory in a cluster or accross requests, set that value to true so Atmosphere will store those object in the session instead of request's attributes. See the <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/FrameworkConfig.html">FrameworkConfig</a> class for a list of internal shareable object.</td>
     </tr>
     <tr>
         <td>org.atmosphere.resumeOnBroadcast</td>
         <td>false</td>
-        <td>Force Atmosphere to invoke [AtmosphereResource#resume()](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#resume()) after the first Broadcaster#broadcast(Object) invocation.</td>
+        <td>Force Atmosphere to invoke <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#resume()"AtmosphereResource#resume()</a> after the first Broadcaster#broadcast(Object) invocation.</td>
         <td>Set the value to true if your application is using only long-polling as transport.</td>
     </tr>
     <tr>
         <td>org.atmosphere.cpr.noCacheHeaders</td>
         <td>false</td>
-        <td>Tell Atmosphere to not write the [no-cache](http://en.wikipedia.org/wiki/List_of_HTTP_header_fields) HTTP header.</td>
+        <td>Tell Atmosphere to not write the <a href="http://en.wikipedia.org/wiki/List_of_HTTP_header_fields">no-cache</a> HTTP header.</td>
         <td>Set it to false if your application handles the header itself</td>
     </tr>
     <tr>
@@ -111,13 +111,13 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.cpr.broadcasterLifeCyclePolicy </td>
         <td>NEVER</td>
-        <td>The [BroadcasterLifeCyclePolicy](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterLifeCyclePolicy.html) policy to use</td>
-        <td>Read [this](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) to decide which value to put and prevent OOM</td>
+        <td>The <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterLifeCyclePolicy.html">BroadcasterLifeCyclePolicy</a> policy to use</td>
+        <td>Read <a href="https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster">this</a> to decide which value to put and prevent OOM</td>
     </tr>
     <tr>
         <td>org.atmosphere.websocket.WebSocketProtocol</td>
         <td>org.atmosphere.websocket.protocol.SimpleWebSocketProtocol</td>
-        <td>Tell Atmosphere the [WebSocketProcessor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html) to use. Default is [SimpleWebSocketProtocol](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/SimpleHttpProtocol.html)
+        <td>Tell Atmosphere the <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html">WebSocketProcessor</a> to use. Default is <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/protocol/SimpleHttpProtocol.html">SimpleWebSocketProtocol</a>
         </td>
         <td>Change it if you want to use your own implementation</td>
     </tr>
@@ -164,7 +164,8 @@ The following elements can be utilized to configure your Atmosphere's applicatio
         <td>org.atmosphere.websocket.maxBinaryMessageSize</td>
         <td>-1</td>
         <td>Set the WebSocket mas text size: size=0 max size of text frame aggregation buffer in characters</td>
-        <td>Change it if you want a larger/smaller buffer</td>
+        <td>Change it if you want a larger/smaller buffer/td
+        </td>
     </tr>
     <tr>
         <td>org.atmosphere.cpr.AtmosphereResource</td>
@@ -175,9 +176,9 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.cpr.broadcastFilterClasses</td>
         <td></td>
-        <td>A list of [BroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) separated with coma that will be added to every new [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html)
+        <td>A list of <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html">BroadcastFilter</a> separated with coma that will be added to every new <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html">Broadcaster</a>
         </td>
-        <td>Read the [BroadcastFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) and [PerRequestBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html) API to lean about them.</td>
+        <td>Read the <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html">BroadcastFilter</a> and <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html">PerRequestBroadcaster</a> API to lean about them.</td>
     </tr>
     <tr>
         <td>org.atmosphere.cpr.AtmosphereServlet.resumeAndKeepAlive</td>
@@ -194,8 +195,8 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.disableOnStateEvent</td>
         <td>false</td>
-        <td>Disable invoking [AtmosphereHandler#onStateChange](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html#onStateChange(org.atmosphere.cpr.AtmosphereResourceEvent)) when the connection times out or get cancelled.</td>
-        <td>Set it to true if and only if you are using a [Serializer](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Serializer.html)</a>
+        <td>Disable invoking <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html#onStateChange(org.atmosphere.cpr.AtmosphereResourceEvent">AtmosphereHandler#onStateChange</a>) when the connection times out or get cancelled.</td>
+        <td>Set it to true if and only if you are using a <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Serializer.html">Serializer</a>
         </td>
     </tr>
     <tr>
@@ -213,34 +214,34 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.cpr.padding</td>
         <td>ATMOSPHERE</td>
-        <td>Configure the padding used when streaming is used. Value can be atmosphere or whitespace. Default is ATMOSPHERE [AtmosphereResourceImpl#createStreamingPadding(String)](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceImpl.html#createStreamingPadding(java.lang.String))</td>
+        <td>Configure the padding used when streaming is used. Value can be atmosphere or whitespace. Default is ATMOSPHERE  <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceImpl.html#createStreamingPadding(java.lang.String">AtmosphereResourceImpl#createStreamingPadding(String)</a>)</td>
         <td>Change it only if the default padding is causing issue</td>
     </tr>
     <tr>
         <td>org.atmosphere.cpr.broadcaster.shareableThreadPool</td>
         <td>false</td>
         <td>Configure Broadcaster to share the same java.util.concurrent.ExecutorService amongs them.</td>
-        <td>Set that value to true if you are planning to create a lot of [Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster)</a>
+        <td>Set that value to true if you are planning to create a lot of <a href="https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster">Broadcaster</a>
         </td>
     </tr>
     <tr>
         <td>org.atmosphere.cpr.broadcaster.maxProcessingThreads</td>
         <td>unbounded</td>
-        <td>The maximum number of Thread created when processing broadcast operations [BroadcasterConfig#setExecutorService(java.util.concurrent.ExecutorService)](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html#setExecutorService(java.util.concurrent.ExecutorService))
+        <td>The maximum number of Thread created when processing broadcast operations <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html#setExecutorService(java.util.concurrent.ExecutorService">BroadcasterConfig#setExecutorService(java.util.concurrent.ExecutorService)</a>)
         </td>
         <td>Make sure to set the appropriate value as it can cause broadcast pause if not enough threads are availaible when broadcasting.</td>
     </tr>
     <tr>
     <td>org.atmosphere.cpr.broadcaster.maxAsyncWriteThreads</td>
     <td>unbounded</td>
-    <td>The maximum number of Thread created when writing requests [BroadcasterConfig#setAsyncWriteService(java.util.concurrent.ExecutorService)](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html#setAsyncWriteService(java.util.concurrent.ExecutorService))</td>
+    <td>The maximum number of Thread created when writing requests <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterConfig.html#setAsyncWriteService(java.util.concurrent.ExecutorService">BroadcasterConfig#setAsyncWriteService(java.util.concurrent.ExecutorService)</a>)</td>
     <td>Make sure to set the appropriate value as it can cause broadcast pause if not enough threads are availaible when broadcasting.</td>
 
     <tr>
         <td>org.atmosphere.cpr.maxBroadcasterLifeCyclePolicyIdleTime</td>
         <td>300000</td>
         <td>BroadcasterLifecycle max idle time before executing. Default is 5 minutes.</td>
-        <td>Make sure you read [this](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) before changing the value</td>
+        <td>Make sure you read <a href="https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster">this</a> before changing the value</td>
     </tr>
     <tr>
         <td>org.atmosphere.cpr.recoverFromDestroyedBroadcaster</td>
@@ -263,13 +264,13 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.servlet</td>
         <td></td>
-        <td>The Servlet's name to which Atmosphere will dispatch [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) to.</td>
+        <td>The Servlet's name to which Atmosphere will dispatch <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html">Meteor</a> to.</td>
         <td></td>
     </tr>
     <tr>
         <td>org.atmosphere.filter</td>
         <td></td>
-        <td>The Filter's name to which Atmosphere will dispatch [Meteor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) to.</td>
+        <td>The Filter's name to which Atmosphere will dispatch <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html">Meteor</a> to.</td>
         <td></td>
     </tr>
     <tr>
@@ -300,7 +301,7 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.websocket.bannedVersion</td>
         <td></td>
-        <td>WebSocket version to exclude and downgrade to comet. Version are separated by comma. Use this property with the [WebSocketHandshakeFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketHandshakeFilter.html)
+        <td>WebSocket version to exclude and downgrade to comet. Version are separated by comma. Use this property with the <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketHandshakeFilter.html">WebSocketHandshakeFilter</a>
         </td>
         <td>Set it to -1 if you want to force Atmosphere to re-negotiate the transport with browsers implementing old version of the WebSocket spec (like Safari 5.1)</td>
     </tr>
@@ -332,12 +333,12 @@ The following elements can be utilized to configure your Atmosphere's applicatio
         <td>org.atmosphere.jersey.containerResponseWriterClass</td>
         <td></td>
         <td>Change Jersey's ContainerResponseWriter.</td>
-        <td>See [as an example](http://www.mentby.com/paul-sandoz/access-to-raw-xml-in-jersey.html)</td>
+        <td>See <a href="http://www.mentby.com/paul-sandoz/access-to-raw-xml-in-jersey.html">this</a> as an example</td>
     </tr>
     <tr>
         <td>org.atmosphere.websocket.WebSocketProtocol.executeAsync</td>
         <td>true</td>
-        <td>Execute the [WebSocketProtocol#dispatch](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html#dispatch(org.atmosphere.cpr.AtmosphereRequest)) asynchronously.</td>
+        <td>Execute the <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html#dispatch(org.atmosphere.cpr.AtmosphereRequest">WebSocketProtocol#dispatch</a>) asynchronously.</td>
         <td>Set it to true if you want your application to gets invoked serialialy with websocket messages</td>
     </tr>
     <tr>
@@ -349,7 +350,8 @@ The following elements can be utilized to configure your Atmosphere's applicatio
     <tr>
         <td>org.atmosphere.cpr.AtmosphereInterceptor</td>
         <td></td>
-        <td>A comma-separated list of [AtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html) instances to be installed.</td>
+        <td>A comma-separated list of <a href="http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html">AtmosphereInterceptor</a> instances to be installed.</td>
         <td></td>
+
     </tr>
 </table>
