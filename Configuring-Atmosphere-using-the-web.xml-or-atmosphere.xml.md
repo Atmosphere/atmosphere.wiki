@@ -15,7 +15,7 @@ The following elements can be utilized to configure your Atmosphere's applicatio
      </applicationConfig>
 ```
 
-<table width =10%>
+<table>
     <tr>
         <td>Name</td>
         <td>Default Value</td>
