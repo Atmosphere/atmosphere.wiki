@@ -1,5 +1,5 @@
 ## Atmosphere 0.9 API changes
-Starting with Atmosphere 0.9, both client and server have none backward API changes. That means an application that was written agains version lower than 0.9 may not work. If you are using atmosphere-jersey, you don't need to change anything.
+Starting with Atmosphere 0.9, both client and server have backward incompatible API changes. That means an application that was written against version lower than 0.9 may not work. If you are using atmosphere-jersey, you don't need to change anything.
 
 ### atmosphere-runtime
 
@@ -16,7 +16,7 @@ So you need to remove the generic in your AtmosphereHandler to make it work agai
 * AtmosphereResource and Broadcaster new fluid API. The return type of many of AtmosphereResource and Broadcaster has been changed to return 'this'. Just recompile your application to avoid linkage exception.
 
 ### jQuery.atmosphere.js
-atmosphere.js has been completely rewritten and two backward incompatibility with the previous version
+atmosphere.js has been completely rewritten and has a few backward incompatibilities with the previous version:
 
 * jQuery.atmosphere.subscribe now return a Response object that can be used to push messages. With previous version you needed to call jQuery.atmosphere.response.push to achieve the same functionality. This is no longer supported and you must use the returned object of jQuery.atmosphere.subscribe.
 
@@ -31,4 +31,4 @@ atmosphere.js has been completely rewritten and two backward incompatibility wit
       onError(response): when an unexpected error occurs
       onMessagePublished: when you push a message to the server, the response will be sent to that function
 
-All sample has been re-written and can be used to understand the change. Take a look at the PubSub [Client](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/src/main/webapp/index.html#L7)-[Server](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/src/main/java/org/atmosphere/samples/pubsub/JQueryPubSub.java#L36) or the infamous Chat [Client](https://github.com/Atmosphere/atmosphere/blob/master/samples/chat/src/main/webapp/jquery/application.js#L1)-[Server](https://github.com/Atmosphere/atmosphere/blob/master/samples/chat/src/main/java/org/atmosphere/samples/chat/ChatAtmosphereHandler.java#L32) to realize how simple Atmosphere is!
+All samples have been re-written and can be used to understand the changes. Take a look at the PubSub [Client](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/src/main/webapp/index.html#L7)-[Server](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/src/main/java/org/atmosphere/samples/pubsub/JQueryPubSub.java#L36) or the infamous Chat [Client](https://github.com/Atmosphere/atmosphere/blob/master/samples/chat/src/main/webapp/jquery/application.js#L1)-[Server](https://github.com/Atmosphere/atmosphere/blob/master/samples/chat/src/main/java/org/atmosphere/samples/chat/ChatAtmosphereHandler.java#L32) to realize how simple Atmosphere is!
