@@ -20,7 +20,7 @@ for processing annotations
 If you did that and still see the exception, it means the Annotation Processor wasn't been able to find your AtmosphereHandler, try to add the following in your web.xml
 ```xml
         <init-param>
-            <param-name>org.atmosphere.cpr.atmosphereHandlerPath</param-name>
-            <param-value>PATH TO YOUR EXPLODED APPLICATION</param-value>
+            <param-name>org.atmosphere.cpr.packages</param-name>
+            <param-value>packages of your classes</param-value>
         </init-param>
 ```
