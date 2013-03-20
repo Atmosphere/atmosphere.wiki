@@ -27,3 +27,4 @@
 * [AtmosphereHandlerService: No AtmosphereHandler found. Make sure you define it inside](https://github.com/Atmosphere/atmosphere/wiki/AtmosphereHandlerService:-No-AtmosphereHandler-found.-Make-sure-you-define-it-inside)
 * [Using BroadcasterCache with TrackMessageSizeFilter](https://github.com/Atmosphere/atmosphere/wiki/BroadcasterCache-and-TrackMessageSizeFilter-strategy)
 * [Forcing Servlet 3.0 Async API](https://github.com/Atmosphere/atmosphere/wiki/Forcing-Servlet-3.0-Async-API)
+* [Deploying Atmosphere Jersey in JBoss](https://github.com/Atmosphere/atmosphere/wiki/Deploying-Atmosphere-Jersey-in-JBoss-7.1.x)
