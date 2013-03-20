@@ -23,3 +23,5 @@ The workaround, for those restrictions, it to fake detection by adding, win web/
         </init-param>
 ```
 That will check if an connection has been idle more than 30 seconds and close it, like the disconnect detection would have done.
+
+If you are using Atmosphere 1.0.12 and up, see also [this page](https://github.com/Atmosphere/atmosphere/wiki/Detecting-Browser-close's-situation-when-using-long-polling)
