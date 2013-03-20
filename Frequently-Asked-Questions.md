@@ -26,3 +26,4 @@
 * [What does this means? The WebSocket handshake succeeded](https://github.com/Atmosphere/atmosphere/wiki/What-does-this-means%3F-The-WebSocket-handshake-succeeded)
 * [AtmosphereHandlerService: No AtmosphereHandler found. Make sure you define it inside](https://github.com/Atmosphere/atmosphere/wiki/AtmosphereHandlerService:-No-AtmosphereHandler-found.-Make-sure-you-define-it-inside)
 * [Using BroadcasterCache with TrackMessageSizeFilter](https://github.com/Atmosphere/atmosphere/wiki/BroadcasterCache-and-TrackMessageSizeFilter-strategy)
+* [Forcing Servlet 3.0 Async API](https://github.com/Atmosphere/atmosphere/wiki/Forcing-Servlet-3.0-Async-API)
