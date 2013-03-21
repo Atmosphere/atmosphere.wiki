@@ -1,6 +1,6 @@
 The following message will be displayed if you try to broadcast to an empty Broadcaster
-```
-Invoking BroadcastFilter with dummy AtmosphereResource -1
+```java
+DEBUG o.atmosphere.cpr.DefaultBroadcaster - Invoking BroadcastFilter with dummy AtmosphereResource -1
 ```
 This just means there are no AtmosphereResource available to deliver the message. The message will be passed to BroadcastFilter and will be cached if a BroadcasterCache has been installed. 
 
