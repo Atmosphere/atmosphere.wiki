@@ -29,3 +29,4 @@
 * [Forcing Servlet 3.0 Async API](https://github.com/Atmosphere/atmosphere/wiki/Forcing-Servlet-3.0-Async-API)
 * [Deploying Atmosphere Jersey in JBoss](https://github.com/Atmosphere/atmosphere/wiki/Deploying-Atmosphere-Jersey-in-JBoss-7.1.x)
 * [Detecting Browser close's situation when using long polling](https://github.com/Atmosphere/atmosphere/wiki/Detecting-Browser-close's-situation-when-using-long-polling)
+* [Debug message: Invoking BroadcastFilter with dummy AtmosphereResource] (https://github.com/Atmosphere/atmosphere/wiki/Debug-message:-Invoking-BroadcastFilter-with-dummy-AtmosphereResource)
