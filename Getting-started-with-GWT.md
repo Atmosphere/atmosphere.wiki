@@ -1,1 +1,1 @@
-Moved [here](https://github.com/Atmosphere/atmosphere-extensions/wiki/Using-GWT)
+Moved [here](https://github.com/Atmosphere/atmosphere-extensions/wiki/Atmosphere-GWT)
