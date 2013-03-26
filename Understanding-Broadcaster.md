@@ -168,7 +168,7 @@ and for the one used for the write operation,
         </init-param>
 ```
 
-#### Using BroasdcasterFilter
+#### Using BroadcasterFilter
 Instead of creating several Broadcasters, you can always reduce the number by instead adding [BroadcasterFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) and [PerRequestBroadcasterFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html) to a Broadcaster. You can then filter which broadcasted messages get delivered to which AtmosphereResource (client).
 ```java
  Broadcaster b = BroadcasterFactory.getDefault().get();
