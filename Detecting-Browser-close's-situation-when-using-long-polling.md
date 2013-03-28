@@ -10,6 +10,12 @@ On the client side, make sure you enable the Atmosphere's protocol
     var request = { url: document.location.toString() + 'chat',
         transport : 'long-polling' ,
         **enableProtocol : true**};
+   
+   request.onClose(response) {
+        if (response.state == "unsubscribe") {
+            // Tab/window closed
+        }
+  }
 ```
 On the server side, inside your AtmosphereResourceEventListener#onDisconnect, do:
 ```java
