@@ -9,7 +9,9 @@ The Atmosphere Framework uses a really simple communication protocol between its
 * **X-Atmosphere-tracking-id**: _value_
   Originally set to 0, this value will be set by the server in order to uniquely track the client and sent back as a response's header of the same name.
 * **_timeStamp**
-  a unique value starting with _ . This is required to prevent browsers/proxy from caching request.
+  A unique value starting with _ . This is required to prevent browsers/proxy from caching request.
+* **X-atmo-protocol**
+  Set to true so the server will send back the X-Atmosphere-tracking-id and X-Cache-Date on the first request so all transactions occuring after have the proper value. 
 
 For example, a request may looks like
 ```
