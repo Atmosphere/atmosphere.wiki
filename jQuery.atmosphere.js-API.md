@@ -104,7 +104,7 @@ When set to true, Atmospere will share a connection between different browser ta
 When set to true, the atmosphere.js will send extra requests to handshake some data with the server. For example, the X-Atmosphere-Tracking-uuid will be handshaked before the first application request. A close message will also be sent when the browser tabs/windows are getting close to the server.
 #### **readResponseHeaders** [default = 'true]
 When enableXDR is used or when a request is made via CORS, the browser may refuse to read custom headers like the one Atmosphere is using. Set that value to false to stop reading that value. If enableProtocol is set to true, always set that value to false.
-#### ** maxReconnectOnClose** [default = '5']
+#### **maxReconnectOnClose** [default = '5']
 The maximum reconnect after a connection is marked as 'dead'. The onError will get called after the maximum is reached.
 ### <font color="blue">Functions</font>
 #### **callback(AtmosphereResponse)** [default = null] 
@@ -128,9 +128,9 @@ Invoked when the client reconnect to the server
 Invoked when the request.transport value is polling and a response was sent back by the server.
 #### **onTransportFailure**(errorMsg, AtmosphereRequest)
 Invoked when the request.transport fail because it is not supported by the client or the server. You can reconfigure a new transport (request.transport) from that function.
-### **push(AtmosphereRequest)**
+#### **push(AtmosphereRequest)**
 Publish or push data to the remote server. Depending on the transport used, a new connection will be used or the same connection re-used. A new connection will be used when selected transport is <font color="green">polling, long-polling, streaming, jsonp or sse</font>. The same connection will be reused if transport is websocket.
-### **push(data)**
+#### **push(data)**
 Same as push(AtmosphereRequest), but by only passing data using {}
 
 ## <font color="green">AtmosphereResponse</font>
