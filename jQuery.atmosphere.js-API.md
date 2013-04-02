@@ -57,8 +57,8 @@ The request's content-type
 The request body (required when doing a POST or PUT)
 #### **suspend** [default = 'true'] 
 Suspend the request, always reconnect if the connection gets closed (for whatever reason), independently of the transport used.
-#### **maxRequest** [default = '60'] 
-The maximum number of requests that will be executed. Once the maximum gets reached, the connection will be closed.
+#### **maxRequest** [default = '-1'] 
+The maximum number of requests that will be executed. Once the maximum gets reached, the connection will be closed. Default is -1, which means no limit.
 #### **maxStreamingLength** [default = '10000000'] 
 When the streaming transport is used, the maximum size of the body received. Once reached the connection will be closed and re-opened
 #### **logLevel** [default = 'info'] 
@@ -100,6 +100,12 @@ This attribute is useful when your server side component send large chunked mess
 The token that delimit the message when the _trackMessageLength_ attribute is used.
 #### **shared** [default = 'false']
 When set to true, Atmospere will share a connection between different browser tabs and windows. Otherwise, a new connection will be established for each tab/window. [Also see this example.](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
+#### **enableProtocol** [default = false]
+When set to true, the atmosphere.js will send extra requests to handshake some data with the server. For example, the X-Atmosphere-Tracking-uuid will be handshaked before the first application request. A close message will also be sent when the browser tabs/windows are getting close to the server.
+#### **readResponseHeaders** [default = 'true]
+When enableXDR is used or when a request is made via CORS, the browser may refuse to read custom headers like the one Atmosphere is using. Set that value to false to stop reading that value. If enableProtocol is set to true, always set that value to false.
+#### ** maxReconnectOnClose** [default = '5']
+The maximum reconnect after a connection is marked as 'dead'. The onError will get called after the maximum is reached.
 ### <font color="blue">Functions</font>
 #### **callback(AtmosphereResponse)** [default = null] 
 A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
