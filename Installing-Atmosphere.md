@@ -7,7 +7,7 @@ To install The Atmosphere Framework, you first need to install [Maven](), and ad
                 <version>${atmosphere-version}</version>
             </dependency>
 ```
-where atmosphere version can be 0.9.x or 1.0.0. If you are planning to use the Jersey extension, just add
+where atmosphere version can be 1.x. If you are planning to use the Jersey extension, just add
 ```xml
             <dependency>
                 <groupId>org.atmosphere</groupId>
