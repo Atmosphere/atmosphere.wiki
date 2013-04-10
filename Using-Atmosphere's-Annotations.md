@@ -14,7 +14,7 @@ Next, define the following in your web/application.xml
 ```xml
         <init-param>
             <param-name>org.atmosphere.cpr.packages</param-name>
-            <param-value>you.class.package</param-value>
+            <param-value>your.class.package</param-value>
         </init-param>
 ```
 The available annotations are:
