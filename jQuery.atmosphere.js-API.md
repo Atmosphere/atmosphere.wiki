@@ -137,6 +137,8 @@ Same as push(AtmosphereRequest), but by only passing data using {}
 The AtmosphereResponse which gets passed to AtmosphereRequest's function is defined as
 #### **status** [default = '200']
 The HTTP response's status code
+#### **reason** [default = '']
+The HTTP status reason phrase
 #### **responseBody** [default = '']
 The response's body
 #### **headers** [default = []]
