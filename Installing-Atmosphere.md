@@ -83,7 +83,7 @@ The AtmosphereFilter is defined as:
 </web-app>
 ```
 The available init-param are described in that [document](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml).
-### AtmosphereFramework
+### Embedding AtmosphereFramework
 The AtmosphereFramework class can be used to embed Atmosphere into another framework or application. As simple as
 ```java
    AtmosphereFramework f = new AtmosphereFramework();
@@ -96,6 +96,21 @@ The AtmosphereFramework class can be used to embed Atmosphere into another frame
 If you are using Atmosphere Runtime, you can configure your application using an atmosphere.xml or web.xml's init-param, or use Atmosphere's Annotation. The available annotations are:
 
 #### Using annotation
+First, add in your pom.xml
+```xml
+        <dependency>
+            <groupId>eu.infomas</groupId>
+            <artifactId>annotation-detector</artifactId>
+            <version>3.0.1</version>
+        </dependency>
+```
+Next, define the following in your web/application.xml
+```xml
+        <init-param>
+            <param-name>org.atmosphere.cpr.packages</param-name>
+            <param-value>you.class.package</param-value>
+        </init-param>
+```
 * [AtmosphereHandlerService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereHandlerService.html) : At least on class must be annotated with this annotation if you are using AtmosphereServlet. The class must implements the [AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling) interface. See this tutorial for more information. 
 * [BroadcasterCacheService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/BroadcasterCacheService.html) : If you are planning to support your own [BroadcasterCache](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcasterCache) implementation, use this annotation to tell Atmosphere to use it.
 * [BroadcasterFilterService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/BroadcasterFilterService.html) : If you want to add [BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter) to your application, annotate them using this annotation.
@@ -122,5 +137,4 @@ See this [page](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosp
 
 #### Using web.xml
 You can configure Atmosphere via several Servlet's init-param value. See this [page](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml) for more information about available init-param.
-
 
