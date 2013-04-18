@@ -1,3 +1,6 @@
+
+Use this only with 1.0.12 and lower. With 1.0.12 and higher, it is recommend to not change anything.
+
 Configuring your application to get the best performance of Atmosphere can be a difficult task. Please make sure you understand [what is a Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) before reading this document.
 
 The first decision to make when configuring Atmosphere is to associate a Broadcaster with its own Thread Pool (ExecutorService) or use a single one, shared amongst the set of Broadcaster your application will create. 
