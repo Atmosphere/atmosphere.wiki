@@ -6,5 +6,5 @@ To download Atmosphere SNAPSHOT version, just add in your Maven's setting.xml:
         <url>http://oss.sonatype.org/content/repositories/snapshots</url>
     </repository>
 </repositories>
-``
+```
 Or manually [download them](http://oss.sonatype.org/content/repositories/snapshots)
