@@ -1,3 +1,4 @@
+* [Downloading SNAPSHOT](https://github.com/Atmosphere/atmosphere/wiki/Downloading-Atmosphere's-SNAPSHOT)
 * [Using Atmosphere Runtime's annotations](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-Runtime-Annotations)
 * [How to discover supported transport between browsers and server](https://github.com/Atmosphere/atmosphere/wiki/How-to-discover-supported-transport-between-browsers-and-server)
 * [Multiple messages arrives as single response body or messages are incomplete](https://github.com/Atmosphere/atmosphere/wiki/Multiple-messages-arrive-as-single-response-body-or-message-received-are-incomplete)
