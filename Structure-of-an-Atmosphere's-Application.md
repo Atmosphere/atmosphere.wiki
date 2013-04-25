@@ -21,7 +21,7 @@ An Atmosphere's application structure must always contains the following files i
 * (7) Logging library, always required.
 
 You can remove some of the file if you don't need portability.  
-For example: 
+For example, you can deploy Atmosphere with only the following jars if you target a single server: 
 
 Tomcat 6 only:
 ```bash
