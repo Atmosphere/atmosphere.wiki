@@ -32,3 +32,4 @@
 * [Detecting Browser close's situation when using long polling](https://github.com/Atmosphere/atmosphere/wiki/Detecting-Browser-close's-situation-when-using-long-polling)
 * [Debug message: Invoking BroadcastFilter with dummy AtmosphereResource] (https://github.com/Atmosphere/atmosphere/wiki/Debug-message:-Invoking-BroadcastFilter-with-dummy-AtmosphereResource)
 * [Forcing Servlet 3.0 and WebSocket AsyncSupport](https://github.com/Atmosphere/atmosphere/wiki/Forcing-Servlet-3.0-and-WebSocket-AsyncSupport)
+* [Blocking Browsers that use old WebSocket Specification](https://github.com/Atmosphere/atmosphere/wiki/Blocking-Browsers-that-use-old-WebSocket-Specification)
