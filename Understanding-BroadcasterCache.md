@@ -80,7 +80,8 @@ public class MyInspector implements BroadcasterCacheInspector {
 ### Banning AtmosphereResource from receiving Cached Messages (supported with Atmosphere 1.1 and up)
 An application can ban (or block) a client from receiving cached messages:
 ```java
-   BroadcasterCache cache = atmosphereResource.getBroadcaster().getBroadcasterConfig().getBroadcasterCache();
+   BroadcasterCache cache = atmosphereResource.getBroadcaster()
+       .getBroadcasterConfig().getBroadcasterCache();
    cache.banFromCache(atmosphereResource.getBroadcaster().getID(), atmosphereResource);
 ```
 Now the client represented by the AtmosphereResource.uuid() won't receive any cached messages from Broadcaster.getID(). You can re-add the AtmosphereResource by doing:
