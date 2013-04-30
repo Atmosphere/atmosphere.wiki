@@ -30,6 +30,7 @@ If you are using Atmosphere, please help this project by adding your company to 
 * [Understanding Atmosphere's Events Listeners](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-Listener)
 * [Understanding AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereInterceptor)
 * [Configuring Atmosphere for Performance](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-Performance)
+* [Understanding JavaScript functions](https://github.com/Atmosphere/atmosphere/wiki/Understanding-JavaScript-functions)
 
 ## <font color="green">15 Minutes Tutorial</font>
 * [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
