@@ -27,7 +27,10 @@ When using the jQuery.atmosphere.js Javascript client, you have several function
 
 ## Possible workflow
 onOpen -> onMessage -> onClose // Normal
+
 onTransportFailure -> onOpen -> onMessage -> onClose // transport not supported
+
 onOpen -> onMessage -> [connection closed] -> onReconnect -> onClose -> onError // maxReconnectOnClose
+
 onOpen -> onMessage -> [connection closed] -> onReconnect -> onMessage
 
