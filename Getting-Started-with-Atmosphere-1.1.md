@@ -166,7 +166,7 @@ That’s it for the server side.  Now let’s use the atmosphere.js to write the
  50         try {
  51             var json = jQuery.parseJSON(message);
  52         } catch (e) {
- 53             console.log('This doesn\'t look like a valid JSON: ', message.data);
+ 53             console.log("This doesn't look like a valid JSON: ", message.data);
  54             return;
  55         }   
  56         
