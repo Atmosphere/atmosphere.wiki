@@ -1,3 +1,5 @@
+This apply only to Atmosphere 1.0.x. For 1.1, see [this](https://github.com/Atmosphere/atmosphere/wiki/Installing-AtmosphereServlet-with-or-without-native-support)
+
 An Atmosphere's application structure must always contains the following files in order to maintains portability amongst WebServers
 ```bash
 ./META-INF
