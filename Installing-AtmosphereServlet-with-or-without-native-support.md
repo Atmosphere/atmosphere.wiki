@@ -1,0 +1,68 @@
+## Servlet 3.0 Async API
+Staring with 1.1, the Atmosphere Framework will, by default, only support the Servlet 3.0 Async API with either JSR 356 (WebSocket API) or native WebSocket support. For jsr356 support, *only* jsr356 + Servlet 3.0 will be supported. 
+
+## Native Comet Support
+To use Native Comet Support like Tomcat AIO, Jetty Continuation or Grizzly Comet, add in web.xml/application.xml
+```xml
+        <init-param>
+            <param-name>org.atmosphere.useNative</param-name>
+            <param-value>true</param-value>
+        </init-param>
+```
+### Tomcat 6/7 and JBossWeb 3.x native Comet support
+For those server, you need use the AtmosphereNativeCometSupport or MeteorNativeCometServlet servlet:
+```xml
+    <servlet>
+        <description>AtmosphereServlet</description>
+        <servlet-name>AtmosphereServlet</servlet-name>
+        <servlet-class>org.atmosphere.cpr.AtmosphereNativeCometServlet</servlet-class>
+```
+and also make sure the following dependency are present:
+#### Tomcat 7
+```xml
+        <dependency>
+            <groupId>org.atmosphere</groupId>
+            <artifactId>atmosphere-compat-jbossweb</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.atmosphere</groupId>
+            <artifactId>atmosphere-compat-tomcat</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+```
+#### Tomcat 6
+```xml
+        <dependency>
+            <groupId>org.atmosphere</groupId>
+            <artifactId>atmosphere-compat-jbossweb</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.atmosphere</groupId>
+            <artifactId>atmosphere-compat-tomcat7</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+```
+#### JBossWeb
+```xml
+        <dependency>
+            <groupId>org.atmosphere</groupId>
+            <artifactId>atmosphere-compat-tomcat</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.atmosphere</groupId>
+            <artifactId>atmosphere-compat-tomcat7</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+```
+## Native WebSocket implementation with Native Comet support
+To use native WebSocket support *with* native Comet support, you must add, in web.xml/application.xml
+```xml
+        <init-param>
+            <param-name>org.atmosphere.useWebSocketAndServlet3</param-name>
+            <param-value>false</param-value>
+        </init-param>
+``` 
+and make sure you have read the previous section if you are using Tomcat or JBossWeb.
