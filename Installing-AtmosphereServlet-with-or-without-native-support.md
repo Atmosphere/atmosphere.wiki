@@ -1,5 +1,13 @@
+## Dependencies
+Starting with 1.1, the only dependency an application needs, by default:
+```bash
+./WEB-INF
+./WEB-INF/lib
+./WEB-INF/lib/atmosphere-runtime-1.1.0.jar         
+./WEB-INF/lib/slf4j-api-1.6.1.jar                  
+```
 ## Servlet 3.0 Async API
-Staring with 1.1, the Atmosphere Framework will, by default, only support the Servlet 3.0 Async API with either JSR 356 (WebSocket API) or native WebSocket support. For jsr356 support, *only* jsr356 + Servlet 3.0 will be supported. 
+Starting with 1.1, the Atmosphere Framework will, by default, only support the Servlet 3.0 Async API with either JSR 356 (WebSocket API) or native WebSocket support. For jsr356 support, *only* jsr356 + Servlet 3.0 will be supported. 
 
 ## Native Comet Support
 To use Native Comet Support like Tomcat AIO, Jetty Continuation or Grizzly Comet, add in web.xml/application.xml
