@@ -35,3 +35,4 @@
 * [Forcing Servlet 3.0 and WebSocket AsyncSupport](https://github.com/Atmosphere/atmosphere/wiki/Forcing-Servlet-3.0-and-WebSocket-AsyncSupport)
 * [Blocking Browsers that use old WebSocket Specification](https://github.com/Atmosphere/atmosphere/wiki/Blocking-Browsers-that-use-old-WebSocket-Specification)
 * [Recovering AtmosphereResource State between reconnection](https://github.com/Atmosphere/atmosphere/wiki/Recovering-AtmosphereResource-State-between-reconnection)
+* [Configuring Nginx for WebSocket and Long Polling](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Nginx-for-WebSocket-and-Long-Polling)
