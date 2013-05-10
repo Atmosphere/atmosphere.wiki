@@ -2,7 +2,7 @@ An Atmosphere Application can be deployed on the cloud and/or inside a cluster. 
 
 By default, Atmosphere is using the [DefaultBroadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster), which only broadcast events in memory. Enabling one of the Broadcaster described below allow servers/nodes to communicate events between them, e.g when a broadcast operation occurs in on server, the event will also be distributed to other servers. To enable cluster/cloud broadcast, add the following:
 ```xml
-   <param-name>org.atmosphere.cpr.broadcasterClassName</param-name>
+   <param-name>org.atmosphere.cpr.broadcasterClass</param-name>
    <param-value> --- Broadcaster Name --- </param-value>
 ```
 or add the jar in your classpath and Atmosphere will auto discover it.
