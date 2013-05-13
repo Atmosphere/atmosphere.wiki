@@ -36,3 +36,4 @@
 * [Blocking Browsers that use old WebSocket Specification](https://github.com/Atmosphere/atmosphere/wiki/Blocking-Browsers-that-use-old-WebSocket-Specification)
 * [Recovering AtmosphereResource State between reconnection](https://github.com/Atmosphere/atmosphere/wiki/Recovering-AtmosphereResource-State-between-reconnection)
 * [Configuring Nginx for WebSocket and Long Polling](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Nginx-for-WebSocket-and-Long-Polling)
+* [Configuring the TrackMessageSizeInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Configuring-the-TrackMessageSizeInterceptor)
