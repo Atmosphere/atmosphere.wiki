@@ -18,7 +18,7 @@ In this type of example the chatroom variable will only match user names that be
 **By default**, Every value evaluated from curly braces will have their own instance of the annotated classes. If you need a single class, use the @Singleton annotation.
 ```java
 @Singleton
-@ManagedService(path = "/{chatroom}
+@ManagedService(path = "{chatroom: [a-zA-Z][a-zA-Z_0-9]*}")
 public class ChatRoom {
 
 }
