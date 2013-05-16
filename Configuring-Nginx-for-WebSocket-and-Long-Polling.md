@@ -4,8 +4,6 @@
             ''      close;
         }
 
-   
-
          location /chat {
             proxy_pass https://192.168.67.100:8443/chatapi;
             proxy_http_version 1.1;
