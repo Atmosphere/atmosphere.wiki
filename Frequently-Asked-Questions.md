@@ -37,3 +37,4 @@
 * [Recovering AtmosphereResource State between reconnection](https://github.com/Atmosphere/atmosphere/wiki/Recovering-AtmosphereResource-State-between-reconnection)
 * [Configuring Nginx for WebSocket and Long Polling](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Nginx-for-WebSocket-and-Long-Polling)
 * [Configuring the TrackMessageSizeInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Configuring-the-TrackMessageSizeInterceptor)
+* [Adding SSE support to Internet Explorer and old Browsers](https://github.com/Atmosphere/atmosphere/wiki/Adding-Server-Side-Events-Support-(SSE)-in-Internet-Explorer-and-old-Browsers)
