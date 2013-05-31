@@ -1,0 +1,15 @@
+The [Server Side Events](http://en.wikipedia.org/wiki/Server-sent_events#cite_note-caniuse.com-3)(SSE) specification is not supported by Internet Explorer. Starting with Atmosphere 1.1, You can emulate the sse transport by adding Remy's Sharp [EventSource.js](https://github.com/remy/polyfills) to your Javascript:
+``html
+<!DOCTYPE html>
+
+<script type="text/javascript" src="js/EventSource.js"></script>
+<script type="text/javascript" src="js/atmosphere.js"></script>
+<script type="text/javascript" src="js/application.js"></script>
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Atmosphere Chat</title>
+```
+The Atmosphere's server side component, via the SSEAtmosphereInterceptor, will support this Javascript's polyfills. For example, download or build the [sse-chat](https://github.com/Atmosphere/atmosphere/tree/master/samples/sse-chat) sample to see it in action.
