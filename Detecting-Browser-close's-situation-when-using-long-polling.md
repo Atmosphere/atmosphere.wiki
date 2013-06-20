@@ -9,7 +9,7 @@ On the client side, make sure you enable the Atmosphere's protocol
 ```js
     var request = { url: document.location.toString() + 'chat',
         transport : 'long-polling' ,
-        **enableProtocol : true**};
+        enableProtocol : true};
    
    request.onClose(response) {
         if (response.state == "unsubscribe") {
