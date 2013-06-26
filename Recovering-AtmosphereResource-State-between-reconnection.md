@@ -1,3 +1,5 @@
+**AtmosphereResourceStateRecovery is only available in version 1.1.0 and later**
+
 When a connection get closed by a proxy, the client or the server, an AtmosphereResource state will be destroyed, e.g. the resource will be removed from all Broadcaster the resource was added. If your application needs to recover from a disconnection it's previous state, install the [AtmosphereResourceStateRecovery]() interceptor by adding it to your annotation 
 ```java
 
