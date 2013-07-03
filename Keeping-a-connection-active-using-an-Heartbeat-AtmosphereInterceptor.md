@@ -14,7 +14,7 @@ Proxies and firewalls can sometimes close inactive connections. To prevent them 
       <param-value>org.atmosphere.interceptor.HeartbeatInterceptor</param-value>
    </init-param>
 ```
-To change the reduce or increase the interval (default is 30 seconds), just add
+To reduce or increase the interval (default is 30 seconds), just add
 ```xml
    // application.xml
    <applicationConfig>
