@@ -127,7 +127,7 @@ Atmosphere is able to auto discover the following Broadcaster when available on 
 
 That means you don't have to specify them by default.
 ### Asynchronous I/O and Broadcast
-By default, a Broadcaster always creates three ExecutorServices: one for supporting asynchronous broadcast, one for supporting asynchronous write and one for scheduling tasks. If you don't need asynchronous I/O, it is recommended you use the [SimpleBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/util/SimpleBroadcaster.html) or [SimpleJerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/util/JerseySimpleBroadcaster.html). Both Broadcasters aren't using any ExecutorServices.
+By default, a Broadcaster always creates three ExecutorServices: one for supporting asynchronous broadcast, one for supporting asynchronous write and one for scheduling tasks. If you don't need asynchronous I/O, it is recommended you use the [SimpleBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/util/SimpleBroadcaster.html) or [SimpleJerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/util/JerseySimpleBroadcaster.html), they aren't using any ExecutorServices.
 
 ### Preventing Out Of Memory
 #### Using shareable ExecutorServices
