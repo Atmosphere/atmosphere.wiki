@@ -11,6 +11,7 @@ If you are using Atmosphere, please help this project by adding your company to 
 ## <font color="green">Installing Atmosphere
 * [Terminology](https://github.com/Atmosphere/atmosphere/wiki/Terminology)
 * [Download JARS](https://github.com/Atmosphere/atmosphere/wiki/Downloading-Atmosphere-Jars)
+* [Download atmosphere.js](https://github.com/Atmosphere/atmosphere/wiki/Downloading-atmosphere.js)
 * [Getting Started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
 * [Using Atmosphere's Annotation](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere's-Annotations)
 * [Structure of an Atmosphere Application](https://github.com/Atmosphere/atmosphere/wiki/Structure-of-an-Atmosphere's-Application)
