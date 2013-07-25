@@ -1,4 +1,5 @@
 When the transport is set to long-polling, the AtmosphereResourceEventListener#onDisconnect will be called when:
+
 1. the long-polling connection is resumed.
 2. when the browser's window/tab is closed or when the user move to another page.
 
@@ -28,4 +29,5 @@ On the server side, inside your AtmosphereResourceEventListener#onDisconnect, do
              // Scenario 1: Long-Polling Connection resumed.
         }
     }
-``` 
+```
+You can also install the [SuspendTrackerInterceptor](https://github.com/Atmosphere/atmosphere/blob/master/modules/cpr/src/main/java/org/atmosphere/interceptor/SuspendTrackerInterceptor.java#L32) for unifying transport behavior.
