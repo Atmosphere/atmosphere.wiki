@@ -1,9 +1,9 @@
 ## Dependencies
-Starting with 1.1, the only dependency an application needs, by default:
+Starting with 2.0, the only dependency an application needs, by default:
 ```bash
 ./WEB-INF
 ./WEB-INF/lib
-./WEB-INF/lib/atmosphere-runtime-1.1.0.jar         
+./WEB-INF/lib/atmosphere-runtime-2.0.0.jar         
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
 ```
 ## Servlet 3.0 Async API
@@ -31,12 +31,12 @@ and also make sure the following dependency are present:
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-jbossweb</artifactId>
-            <version>${project.version}</version>
+            <version>1.0.13</version>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat</artifactId>
-            <version>${project.version}</version>
+            <version>1.0.13</version>
         </dependency>
 ```
 #### Tomcat 6
@@ -44,12 +44,12 @@ and also make sure the following dependency are present:
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-jbossweb</artifactId>
-            <version>${project.version}</version>
+            <version>1.0.13</version>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat7</artifactId>
-            <version>${project.version}</version>
+            <version>1.0.13</version>
         </dependency>
 ```
 #### JBossWeb
@@ -57,12 +57,12 @@ and also make sure the following dependency are present:
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat</artifactId>
-            <version>${project.version}</version>
+            <version>1.0.13</version>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat7</artifactId>
-            <version>${project.version}</version>
+            <version>1.0.13</version>
         </dependency>
 ```
 ## Native WebSocket implementation with Native Comet support
