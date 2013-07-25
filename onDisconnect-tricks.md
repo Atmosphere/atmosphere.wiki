@@ -11,7 +11,7 @@ resource.addListener( new AtmosphereResourceEventListenerAdapter () {
         logger.trace("", event);
         if (event.isCancelled()) {
              // Unexpected closing. The client didn't send the close message when request.enableProtocol
-        } else if (event.event.isClosedByClient()) {
+        } else if (event.isClosedByClient()) {
             // atmosphere.js has send the close message. 
             // This API is only with 1.1 and up
         }
