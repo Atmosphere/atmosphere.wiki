@@ -18,12 +18,13 @@ To use Native Comet Support like Tomcat AIO, Jetty Continuation or Grizzly Comet
         </init-param>
 ```
 ### Tomcat 6/7 and JBossWeb 3.x native Comet support
-For those server, you need use the AtmosphereNativeCometSupport or MeteorNativeCometServlet servlet:
+For those server, you need use atmosphere-runtime-native jar file:
 ```xml
-    <servlet>
-        <description>AtmosphereServlet</description>
-        <servlet-name>AtmosphereServlet</servlet-name>
-        <servlet-class>org.atmosphere.cpr.AtmosphereNativeCometServlet</servlet-class>
+        <dependency>
+            <groupId>org.atmosphere</groupId>
+            <artifactId>atmosphere-runtime-native</artifactId>
+            <version>2.0.0.x</version>
+        </dependency>
 ```
 and also make sure the following dependency are present:
 #### Tomcat 7
