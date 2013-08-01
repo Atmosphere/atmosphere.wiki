@@ -8,8 +8,8 @@ The [AtmosphereResource](http://atmosphere.github.com/atmosphere/apidocs/org/atm
 ```
 You can read information about the request and populate the response from an AtmosphereResource. As simple as:
 ```java
-   AtmosphereRequest = atmosphereResource.getRequest();
-   AtmosphereResponse = atmosphereResource.getResponse();
+   AtmosphereRequest request = atmosphereResource.getRequest();
+   AtmosphereResponse response = atmosphereResource.getResponse();
 ```
 If you are familiar with the Servlet technology, [AtmosphereRequest](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereRequest.html)/[AtmosphereResponse](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResponse.html) can be seen as HttpServletRequest/Response. You can read/write using those objects. You can write messages (or events) using the AtmosphereResponse or directly using the AtmosphereResource:
 ```java
