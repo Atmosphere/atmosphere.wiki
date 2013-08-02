@@ -19,7 +19,7 @@ Let's build a really simple chat to demonstrate how simple the Atmosphere Framew
   6 
   7 import java.io.IOException;
   8 import java.util.Date;
-  9 @AtmosphereHandlerService("/chat")
+  9 @AtmosphereHandlerService(path="/chat")
  10 public class ChatAtmosphereHandler implements AtmosphereHandler {
  11 
  12     @Override
