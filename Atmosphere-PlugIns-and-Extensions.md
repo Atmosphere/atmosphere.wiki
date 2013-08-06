@@ -31,7 +31,7 @@ The [Portal](https://github.com/flowersinthesand/portal-java) framework supports
 
 ## Atmosphere PlugIns 
 ### SocketIO
-The [SocketIO Protocol](http://socket.io/) is supported by Atmosphere and the SocketIO Javascript can be used to write async application. Take a look at the [native](https://github.com/Atmosphere/atmosphere/blob/master/samples/native-socketio-chat/src/main/webapp/index.html) and [normal](https://github.com/Atmosphere/atmosphere/blob/master/samples/socketio-chat/src/main/webapp/javascript/application.js#L1) demo for a quick start!
+The [SocketIO Protocol](http://socket.io/) is supported by Atmosphere and the SocketIO Javascript can be used to write async application. Take a look at the [native](https://github.com/Atmosphere/atmosphere-extensions/blob/master/socketio/samples/native-socketio-chat/src/main/webapp/index.html) and [normal](https://github.com/Atmosphere/atmosphere-extensions/blob/master/socketio/samples/socketio-chat/src/main/webapp/javascript/application.js#L1) demo for a quick start!
 
 ### GWT
 The atmosphere-gwt plugin add Atmosphere support to GWT. The easiest way to get started with that module is to look at our samples [gwt-demo](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-demo), [gwt-chat](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-chat), [gwt-jsdemo](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-jsdemo) and [gwt-connection-sharing](https://github.com/Atmosphere/atmosphere/tree/master/samples/gwt-conn-share) or [download](http://search.maven.org/#search|ga|1|g:"org.atmosphere.samples"%20atmosphere%20gwt)
