@@ -27,7 +27,7 @@ For those server, you need use atmosphere-runtime-native jar file:
             <version>2.0.0.x</version>
         </dependency>
 ```
-and also make sure the following dependency are present:
+and also make sure the following dependency are present. By default they are pulled from Maven, but if you build with another tool, make sure you add them:
 #### Tomcat 7
 ```xml
         <dependency>
