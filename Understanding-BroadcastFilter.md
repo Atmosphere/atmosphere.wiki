@@ -12,7 +12,7 @@
      */
     BroadcastAction filter(Object originalMessage, Object message);
 ```
-When invoking [Broadcaster#broadcast](), all BroadcastFilters are applied, giving an application a chance to play with the message before it gets delivered to the browser. The list of BroadcastFilter objects is always invoked first, followed by PerrequestBroadcastFilter objects. A [BroadcastAction]() is used to tell the framework, whether or not to deliver a message to the browser. As an example, the following BroadcastFilter accumulates String objects, until the resulting String is large enough, reducing the number of write operations:
+When invoking [Broadcaster#broadcast](), all BroadcastFilters are applied, giving an application a chance to play with the message before it gets delivered to the browser. The list of BroadcastFilter objects is always invoked first, followed by PerRequestBroadcastFilter objects. A [BroadcastAction]() is used to tell the framework, whether or not to deliver a message to the browser. As an example, the following BroadcastFilter accumulates String objects, until the resulting String is large enough, reducing the number of write operations:
 ```java
 public class StringFilterAggregator implements BroadcastFilter {
 
