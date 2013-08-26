@@ -67,6 +67,7 @@ and also make sure the following dependency are present. By default they are pul
             <version>1.0.15</version>
         </dependency>
 ```
+**Note: If you are using a framework that build on top of atmosphere-runtime, make sure the dependency is EXCLUDED from the dependency tree to avoid issue. atmosphere-runtime IS NOT NEEDED when native is used.**
 ## Native WebSocket implementation with Native Comet support
 To use native WebSocket support *with* native Comet support, you must add, in web.xml/application.xml
 ```xml
