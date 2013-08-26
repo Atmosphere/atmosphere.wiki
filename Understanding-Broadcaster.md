@@ -211,6 +211,7 @@ or in atmosphere.xml
             <param-value>IDLE</param-value>
         </applicationConfig>
 ```
+**NOTE: If you set the policy to xxx_DESTROY, the associated BroadcasterCache will also be destroyed, and your application may start LOOSING messages between the time the Broacascaster with the same name is getting recreated.** 
 #### Recovering a destroyed Broadcaster
 A Broadcaster may have been destroyed but still available from the BroadcasterFactory. To re-use destroyed broadcaster, you can add, in web/application.xml
 ```xml
