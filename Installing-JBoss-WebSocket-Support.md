@@ -11,11 +11,7 @@ To enable Atmosphere websocket support in JBoss, add the following dependencies 
         <version>0.5</version>
     </dependency>
 ```
-Finally,  APR should be enabled as described by Mike Brock:
-
-To Configure APR in JBoss AS 7.1.x:
-
-In domain/configuration/domain.xml: Change Line:
+You MUST make sure Tomcat Native Connector, aka APR, has been properly installed in JBoss. Go to their website for more information. Once installed, all you need to do is to change, in domain/configuration/domain.xml:
 ```xml
     <subsystem xmlns="urn:jboss:domain:web:1.1" 
         default-virtual-server="default-host" native="false">           
@@ -25,6 +21,8 @@ to:
     <subsystem xmlns="urn:jboss:domain:web:1.1"
           default-virtual-server="default-host" native="true">
 ```
+Start JBoss and Atmosphere's application should starts supporting WebSocket!
+
 For more information about websockets in JBoss, check out these pages:
 * [jboss-websockets](https://github.com/Atmosphere/jboss-websockets)
 * [WebsocketSupportInAS7](https://community.jboss.org/wiki/WebsocketSupportInAS7)
