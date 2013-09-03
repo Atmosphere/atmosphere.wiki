@@ -11,14 +11,7 @@ To enable Atmosphere websocket support in JBoss, add the following dependencies 
         <version>0.5</version>
     </dependency>
 ```
-Because jboss-websockets works with AS 7.1.2+ only, you need to build it also like this
-```bash
-    git clone https://github.com/jbossas/jboss-as.git
-    cd jboss-as/
-    git checkout 7.1.2.Final
-    ./build.sh -DskipTest
-```
-And finally, APR should be enabled as described by Mike Brock:
+Finally,  APR should be enabled as described by Mike Brock:
 
 To Configure APR in JBoss AS 7.1.x:
 
