@@ -9,6 +9,7 @@ The annotation's attributes available are
 * `atmosphereConfig`: Configure some [ApplicationConfig](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html) properties. Those properties can be used to configure the Atmosphere's runtime. Default is empty.
 * `broadcasterCache`: Install a [BroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html) to repent loosing messages when a network outage happens.. Default is [UUIDBroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cache/UUIDBroadcasterCache.html)
 * `broadcastFilters`: Install [BroadcastFilter](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) for manipulating messages before they get delivered to the client. Default is empty.
+* `supportSession`: Set to true if HttpSession needs to be supported. Default is false.
 
 ### Class Scope Annotations available
 
