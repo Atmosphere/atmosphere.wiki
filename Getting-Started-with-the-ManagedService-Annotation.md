@@ -1,6 +1,6 @@
 The easiest way to create Atmosphere's application is by using the [ManagedService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html) annotation. This annotation makes it easy to build application with Atmosphere without the need to interact with Atmosphere's more sophisticated API. For example, if you are familiar with [AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereHandler) and how an [AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource) life cycle must be handled, this annotation will transparently handle it. The annotation also install the best [BroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html) and several [AtmosphereInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html), significantly reducing the number of code required to build a powerful real time application. For example, Atmosphere ships with an extremely simple [Chat application](https://github.com/Atmosphere/atmosphere/blob/master/samples/chat-multiroom/src/main/java/org/atmosphere/samples/chat/ChatRoom.java), which support multi room, all transports transparently, message caching, etc. All of this in less than 100 lines!
 
-## @ManagedService
+### @ManagedService
 The annotation's attributes available are
 * path: The path to the resource. The default is "/" so if your have mapped the AtmosphereServlet to '/*', all request will be delivered to your annotated classe. You can also [customize the path](https://github.com/Atmosphere/atmosphere/wiki/Using-URI-path-templates-with-annotated-classes).
 * listeners: Add one or several [AtmosphereResourceEventListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html). Usefull if your application needs to execute some actions based on the AtmosphereResource's life cycle.
@@ -10,5 +10,53 @@ The annotation's attributes available are
 * broadcasterCache: Install a [BroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html) to repent loosing messages when a network outage happens.. Default is [UUIDBroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cache/UUIDBroadcasterCache.html)
 * broadcastFilters: Install [BroadcastFilter](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) for manipulating messages before they get delivered to the client. Default is empty.
 
+### Class Scope Annotations available
 
+#### @Singleton
+The [Singleton](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Singleton.html) annotation can be used to force Atmosphere to create a single, thread safe instance of a ManagedService annotated classes. For example, if your application use the @ManagedService's path attribute with using path templates `{something}`, by default a new instance of the annotated classes will be created. When annotated with Singleton, a single class will be created.
 
+### Method Scope Annotations available
+When using the @ManagedService annotation, it is recommended to use the following annotations. At last, you can use the annotation defined in the next section.
+
+#### @Ready
+The [Ready](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Ready.html) will be invoked when the underlying connection is ready to be used, e.g for write operations. The annotation's attributes available are:
+* value: The returned value of the an annotated method can be dispatched to the [resource itself](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Ready.DELIVER_TO.html#RESOURCE), to [all the broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Ready.DELIVER_TO.html#BROADCASTER) associated with that resource, or to [all created Broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Ready.DELIVER_TO.html#ALL). Default is RESOURCE. 
+* encoders: A list of [Encoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Encoder.html) that will be used to encode the returned value of the method. Default is empty (no encoder). 
+
+Annotated method needs to take the form of
+```java
+@Ready
+public void onReady(AtmosphereResource r) {...}
+```
+The method's return value can be customized by defining an [Encoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Encoder.html) associated with that return value. For example, you can use the Jackson's JSON library to encode returned value:
+```java
+@Ready(encoders = {JacksonEncoder.class})
+public Message onReady(AtmosphereResource r) {
+    return new Message(...);
+}
+```
+### Per Request/Method Scope Annotations available
+#### @Get: 
+The [Get](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Get.html) will tell the framework to dispatch HTTP GET to the annotated method. Annotated method needs to take the form of:
+```java
+@Get
+public void onGet(AtmosphereResource r) {...}
+```
+#### @Post: 
+The [Post](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP GET to the annotated method. Annotated method needs to take the form of:
+```java
+@Post
+public void onPost(AtmosphereResource r) {...}
+```
+#### @Delete: 
+The [Delete](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP Delete to the annotated method. Annotated method needs to take the form of:
+```java
+@Delete
+public void onDelete(AtmosphereResource r) {...}
+```
+#### @Put: 
+The [Put](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP Delete to the annotated method. Annotated method needs to take the form of:
+```java
+@Put
+public void onPut(AtmosphereResource r) {...}
+```
