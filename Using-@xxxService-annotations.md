@@ -1,6 +1,6 @@
 Starting with Atmosphere 2.0, the framework supports the following annotation. 
 
-## Annotations for building Application.
+### Annotations for building Application.
 
 * [ManagedService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html): An annotation to use with plan java object. 
 * [MeteorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/MeteorService.html): An annotation to use with classes that extends the HttpServlet class and use the [Meteor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html) API.
@@ -8,7 +8,7 @@ Starting with Atmosphere 2.0, the framework supports the following annotation.
 * [AtmosphereService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereService.html): An annotation to use with external framework. The annotation can be used to configure Jersey2, PrimeFaces, Wicket, etc.
 * [WebSocketHandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketHandlerService.html): An annotation to use when writing WebSocket only application using [WebSocketHandler](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/WebSocketHandler.html)
 
-## Annotations for configuring application
+### Annotations for configuring application
 
 * [AtmosphereInterceptorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereInterceptorService.html): Install an [AtmosphereInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html)
 * [BroadcasterCacheService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/BroadcasterCacheService.html): Install a [BroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html)
@@ -19,7 +19,7 @@ Starting with Atmosphere 2.0, the framework supports the following annotation.
 * [BroadcastListenerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/BroadcastListenerService.html): Install a [BroadcastListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcastListener.html)
 * [BroadcasterService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/BroadcasterService.html): Install a [Broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html)
 
-## Annotations for extending or replacing Atmosphere's core implementation.
+### Annotations for extending or replacing Atmosphere's core implementation.
 
 * [AtmosphereAnnotation](https://github.com/Atmosphere/atmosphere/blob/master/modules/cpr/src/main/java/org/atmosphere/config/AtmosphereAnnotation.java): Install your own application's annotation. This annotation is useful for customizing an application or Atmosphere via an annotation.
 * [AsyncSupportListenerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AsyncSupportListenerService.html): Install an [AsyncSupportListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AsyncSupportListener.html)
