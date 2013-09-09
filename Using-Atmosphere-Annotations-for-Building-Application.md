@@ -1,4 +1,4 @@
-Starting with Atmosphere 2.0, the framework supports the following annotation. 
+Starting with Atmosphere 2.0, the framework supports the following annotation. For 1.x, please visit [this page](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-Annotations-for-Building-Application).
 
 ### Annotations for building Application.
 
