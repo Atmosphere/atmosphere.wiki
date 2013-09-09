@@ -4,6 +4,7 @@
 * Understanding [Atmosphere](http://async-io.org/tutorial.html)
 
 ## <font color="green">Concepts & Architecture</font>
+* [Using @Service annotation (1.1)](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-Annotations-for-Building-Application)
 * [Understanding AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource)
 * [Understanding AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereHandler)
 * [Understanding WebSocketHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-WebSocketHandler)
@@ -15,7 +16,6 @@
 * [Understanding AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereInterceptor)
 * [Configuring Atmosphere for Performance](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-Performance)
 * [Understanding JavaScript functions](https://github.com/Atmosphere/atmosphere/wiki/Understanding-JavaScript-functions)
-* [Using @Service annotation (1.1)](https://github.com/Atmosphere/atmosphere/wiki/Using-@xxxService-annotations-%5Bin-Progress%5D)
 
 ## <font color="green">15 Minutes Tutorial</font>
 * [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
