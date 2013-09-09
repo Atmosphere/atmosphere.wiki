@@ -35,7 +35,18 @@ public Message onReady(AtmosphereResource r) {
     return new Message(...);
 }
 ```
-### Per Request/Method Scope Annotations available
+When the `onReady` annotation gets invoked, the returned value will be processed by Jackson and the result will be dispatched to the appropriate resource, which will in turn write back that value to the client.
+
+#### @Disconnect
+The [Disconnect]() will be invoked when the client disconnect, e.g close the connection, when a network outage happens or when a proxy close the connection. Annotated method needs to take the form of:
+```java
+@OnDisconnect
+public void onGet(AtmosphereResourceEvent r) {...}
+```
+
+
+
+### Other Methods Scope Annotations available
 #### @Get: 
 The [Get](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Get.html) will tell the framework to dispatch HTTP GET to the annotated method. Annotated method needs to take the form of:
 ```java
