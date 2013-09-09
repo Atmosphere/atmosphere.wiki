@@ -8,7 +8,7 @@ Starting with Atmosphere 2.0, the framework supports the following annotation. F
 * [AtmosphereService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereService.html): An annotation to use with external framework. The annotation can be used to configure Jersey2, PrimeFaces, Wicket, etc.
 * [WebSocketHandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketHandlerService.html): An annotation to use when writing WebSocket only application using [WebSocketHandler](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/websocket/WebSocketHandler.html)
 
-### Annotations for configuring application
+### Annotations for configuring Application.
 
 * [AtmosphereInterceptorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereInterceptorService.html): Install an [AtmosphereInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html)
 * [BroadcasterCacheService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/BroadcasterCacheService.html): Install a [BroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html)
