@@ -2,7 +2,7 @@ The easiest way to create Atmosphere's application is by using the [ManagedServi
 
 ### @ManagedService
 The annotation's attributes available are
-* `path`: The path to the resource. The default is "/" so if your have mapped the AtmosphereServlet to '/*', all request will be delivered to your annotated classe. You can also [customize the path](https://github.com/Atmosphere/atmosphere/wiki/Using-URI-path-templates-with-annotated-classes).
+* `path`: The path to the resource. The default is "/" so if your have mapped the AtmosphereServlet to '/*', all request will be delivered to your annotated classe. You can also [customize the path](https://github.com/Atmosphere/atmosphere/wiki/Using-URI-path-templates-with-annotated-classes). **The path value will be used to associate the Atmosphereresource with a Broadcaster, and the Broadcater's [getID()](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html#getID()) will be the path value**. 
 * `listeners`: Add one or several [AtmosphereResourceEventListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html). Usefull if your application needs to execute some actions based on the AtmosphereResource's life cycle.
 * `broadcaster`: The [Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) to use for every request. The default is the [DefaultBroadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcaster.html)
 * `interceptors`: The list of [AtmosphereInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html). By default, [AtmosphereResourceLifecycleInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/AtmosphereResourceLifecycleInterceptor.html), [TrackMessageSizeInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/client/TrackMessageSizeInterceptor.html), [HeartbeatInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/HeartbeatInterceptor.html), [SuspendTrackerInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/SuspendTrackerInterceptor.html) and [AnnotationServiceInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/AnnotationServiceInterceptor.html) are installed.
@@ -35,14 +35,41 @@ public Message onReady(AtmosphereResource r) {
     return new Message(...);
 }
 ```
-When the `onReady` annotation gets invoked, the returned value will be processed by Jackson and the result will be dispatched to the appropriate resource, which will in turn write back that value to the client.
+When the `onReady` annotation gets invoked, the returned value will be processed by Jackson and the result will be dispatched to the appropriate resource, which will in turn write back that value to the client. You can only annotate a single method with this annotation.
+
+#### Message
+The [Message](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Message.html) will be invoked when a message is ready to be delived, e.g as a result of a [Broadcaster#broadcast](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) operation. The annotation's attributes available are:
+* `encoders': A list of [Encoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Encoder.html) that will be used to encode the annotated method return's value. The returned value of an annotated Message's method will be broadcasted to all resource associated with the Broadcaster associated with this annotated classes.For example, you can use the Jackson's JSON library to encode the returned value into a String or Bytes or any Object:
+```java
+@Message(encoders = {AuthorMessageToBytesEncoder.class}, decoders = {JacksonEncoder.class})
+public AuthorMessage authorMessage(Author message) {
+    ...
+    return new AuthorMessage(...);
+}
+``` 
+Encoder can be chained, e.g the returned value of an Encoder can be used as an input for the next defined Encoder.
+* `decoders': A list of [Decoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Decoder.html) used to decode a broadcasted messages into an object matching the method's signature. 
+For example, you can use the Jackson's JSON library to decode the broadcasted message:
+```java
+@Message(decoders = {JacksonEncoder.class})
+public void authorMessage(Author message) {
+    ...
+}
+
+@Message(decoders = {JacksonEncoder.class})
+public void userMessage(UserMessage message) {
+    ...
+}
+``` 
+Decoder can be chained, e.g the returned value of an Decoder can be used as an input for the next defined Decoder. You can annotate several methods with the Message annotation.
 
 #### @Disconnect
-The [Disconnect](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Disconnect.html) will be invoked when the client disconnect, e.g close the connection, when a network outage happens or when a proxy close the connection. Annotated method needs to take the form of:
+The [Disconnect](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html) will be invoked when the client disconnect, e.g close the connection, when a network outage happens or when a proxy close the connection. Annotated method needs to take the form of:
 ```java
 @Disconnect
 public void disconnectedhttp://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html(AtmosphereResourceEvent r) {...}
 ```
+You can only annotate a single method with this annotation.
 
 #### @Resume
 The [Resume]() will be invoked when the connection is resumed. This principally happens with the long-polling connection. Annotated method needs to take the form of:
@@ -50,8 +77,7 @@ The [Resume]() will be invoked when the connection is resumed. This principally 
 @Resume
 public void onResume(AtmosphereResourceEvent r) {...}
 ```
-
-
+You can only annotate a single method with this annotation.
 
 ### Other Methods Scope Annotations available
 #### @Get: 
@@ -60,21 +86,25 @@ The [Get](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/s
 @Get
 public void onGet(AtmosphereResource r) {...}
 ```
+You can only annotate a single method with this annotation.
 #### @Post: 
 The [Post](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP GET to the annotated method. Annotated method needs to take the form of:
 ```java
 @Post
 public void onPost(AtmosphereResource r) {...}
 ```
+You can only annotate a single method with this annotation.
 #### @Delete: 
 The [Delete](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP Delete to the annotated method. Annotated method needs to take the form of:
 ```java
 @Delete
 public void onDelete(AtmosphereResource r) {...}
 ```
+You can only annotate a single method with this annotation.
 #### @Put: 
 The [Put](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP Delete to the annotated method. Annotated method needs to take the form of:
 ```java
 @Put
 public void onPut(AtmosphereResource r) {...}
 ```
+You can only annotate a single method with this annotation.
