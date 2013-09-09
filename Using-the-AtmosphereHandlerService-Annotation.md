@@ -1,6 +1,6 @@
 The [AtmosphereHandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereHandlerService.html) can be used to configure an implementation of [AtmosphereHandler](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html). As simple as [this](https://github.com/Atmosphere/atmosphere/blob/master/samples/atmospherehandler-pubsub/src/main/java/org/atmosphere/samples/pubsub/AtmosphereHandlerPubSub.java#L40-L47)
 
-### @MeteorService
+### @AtmosphereHandlerService
 The annotation's attributes available are
 * `path`: The path to the resource. The default is "/" so if your have mapped the MeteorServlet to '/*', all request will be delivered to your annotated class. You can also [customize the path](https://github.com/Atmosphere/atmosphere/wiki/Using-URI-path-templates-with-annotated-classes). _The path value will be used to associate the AtmosphereResource with a Broadcaster, and the Broadcater's [getID()](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html#getID()) will be the path value_. 
 * `listeners`: Add one or several [AtmosphereResourceEventListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html). Usefull if your application needs to execute some actions based on the AtmosphereResource's life cycle.
