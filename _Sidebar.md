@@ -4,7 +4,7 @@
 * Understanding [Atmosphere](http://async-io.org/tutorial.html)
 
 ## <font color="green">Concepts & Architecture</font>
-* [Using @Service annotation (1.1)](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-Annotations-for-Building-Application)
+* [Using Atmosphere's Annotation](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-Annotations-for-Building-Application)
 * [Understanding AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource)
 * [Understanding AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereHandler)
 * [Understanding WebSocketHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-WebSocketHandler)
