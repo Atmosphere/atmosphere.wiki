@@ -2,7 +2,7 @@ Starting with Atmosphere 2.0, the framework supports the following annotation. F
 
 ### Annotations for building Application.
 
-* [ManagedService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html): An annotation to use with plan java object. [Getting Started]([Fixed](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation)
+* [ManagedService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html): An annotation to use with plan java object. [Getting Started]([https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation)
 * [MeteorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/MeteorService.html): An annotation to use with classes that extends the HttpServlet class and use the [Meteor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html) API.
 * [AtmosphereHandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereHandlerService.html): An annotation to use with classes implementing with the [AtmosphereHandler](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html)
 * [AtmosphereService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereService.html): An annotation to use with external framework. The annotation can be used to configure Jersey2, PrimeFaces, Wicket, etc.
