@@ -38,3 +38,4 @@
 * [Configuring Nginx for WebSocket and Long Polling](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Nginx-for-WebSocket-and-Long-Polling)
 * [Configuring the TrackMessageSizeInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Configuring-the-TrackMessageSizeInterceptor)
 * [Adding SSE support to Internet Explorer and old Browsers](https://github.com/Atmosphere/atmosphere/wiki/Adding-Server-Side-Events-Support-in-Internet-Explorer-and-old-Browsers)
+* [Using URI path templates with annotated classes](https://github.com/Atmosphere/atmosphere/wiki/Using-URI-path-templates-with-annotated-classes)
