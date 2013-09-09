@@ -48,8 +48,9 @@ public AuthorMessage authorMessage(Author message) {
     ...
     return new AuthorMessage(...);
 }
-``` 
+```
 Encoder can be chained, e.g the returned value of an Encoder can be used as an input for the next defined Encoder.
+
 * `decoders': A list of [Decoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Decoder.html) used to decode a broadcasted messages into an object matching the method's signature. 
 For example, you can use the Jackson's JSON library to decode the broadcasted message:
 ```java
@@ -62,7 +63,7 @@ public void authorMessage(Author message) {
 public void userMessage(UserMessage message) {
     ...
 }
-``` 
+```
 Decoder can be chained, e.g the returned value of an Decoder can be used as an input for the next defined Decoder. You can annotate several methods with the Message annotation.
 
 #### @Disconnect
