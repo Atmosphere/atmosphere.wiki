@@ -38,10 +38,17 @@ public Message onReady(AtmosphereResource r) {
 When the `onReady` annotation gets invoked, the returned value will be processed by Jackson and the result will be dispatched to the appropriate resource, which will in turn write back that value to the client.
 
 #### @Disconnect
-The [Disconnect]() will be invoked when the client disconnect, e.g close the connection, when a network outage happens or when a proxy close the connection. Annotated method needs to take the form of:
+The [Disconnect](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Disconnect.html will be invoked when the client disconnect, e.g close the connection, when a network outage happens or when a proxy close the connection. Annotated method needs to take the form of:
 ```java
-@OnDisconnect
-public void onGet(AtmosphereResourceEvent r) {...}
+@Disconnect
+public void disconnectedhttp://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html(AtmosphereResourceEvent r) {...}
+```
+
+#### @Resume
+The [Resume]() will be invoked when the connection is resumed. This principally happens with the long-polling connection. Annotated method needs to take the form of:
+```java
+@Resume
+public void onResume(AtmosphereResourceEvent r) {...}
 ```
 
 
