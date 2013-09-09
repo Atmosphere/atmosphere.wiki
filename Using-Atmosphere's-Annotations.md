@@ -1,3 +1,5 @@
+### This page is for Atmosphere 1.0.x ONLY. For 2.0, [see](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-Annotations-for-Building-Application)
+
 ### Configuring your application
 If you are using Atmosphere Runtime, you can configure your application using an atmosphere.xml or web.xml's init-param, or use Atmosphere's Annotation. The available annotations are:
 
