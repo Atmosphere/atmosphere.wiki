@@ -6,7 +6,7 @@ Starting with Atmosphere 2.0, the framework supports the following annotation.
 * [MeteorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/MeteorService.html): An annotation to use with classes that extends the HttpServlet class and use the [Meteor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html) API.
 * [AtmosphereHandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereHandlerService.html): An annotation to use with classes implementing with the [AtmosphereHandler](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html)
 * [AtmosphereService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereService.html): An annotation to use with external framework. The annotation can be used to configure Jersey2, PrimeFaces, Wicket, etc.
-* [WebSocketHandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketHandlerService.html): An annotation to use when writing WebSocket only application using [WebSocketHandler](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/WebSocketHandler.html)
+* [WebSocketHandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketHandlerService.html): An annotation to use when writing WebSocket only application using [WebSocketHandler](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/websocket/WebSocketHandler.html)
 
 ### Annotations for configuring application
 
@@ -25,8 +25,8 @@ Starting with Atmosphere 2.0, the framework supports the following annotation.
 * [AsyncSupportListenerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AsyncSupportListenerService.html): Install an [AsyncSupportListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AsyncSupportListener.html)
 * [AsyncSupportService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AsyncSupportService.html): Configure the [AsyncSupport](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AsyncSupport.html) classes associated with this annotation.
 * [EndpointServiceMapperService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/EndpointServiceMapperService.html): Install a [EndpointServiceMapper](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/EndpointServiceMapper.html)
-* [WebSocketProcessorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketProcessorService.html): Install a [WebSocketProcessor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/WebSocketProcessor.html)
-* [WebSocketProtocolService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketProtocolService.html): Install a [WebSocketProtocol](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/WebSocketProtocol.html)
+* [WebSocketProcessorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketProcessorService.html): Install a [WebSocketProcessor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html)
+* [WebSocketProtocolService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketProtocolService.html): Install a [WebSocketProtocol](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProtocol.html)
 
 
 ### See also
