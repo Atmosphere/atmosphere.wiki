@@ -67,7 +67,7 @@ You can also schedule periodic tasks using the
          public String call() {
              return "Hello world";   
          }
-   }, 10, TimeUnits.SECONDS);
+   }, 10, TimeUnit.SECONDS);
 ```
 is equivalent of doing:
 ```java
@@ -76,13 +76,13 @@ is equivalent of doing:
          public String call() {
              return "Hello world";   
          }
-   }, 10, TimeUnits.SECONDS)
+   }, 10, TimeUnit.SECONDS)
   // Retrieve the Broadcaster named "/a/a2"
   BroadcasterFactory.getDefault().lookup("/a/a2", true).scheduleFixedBroadcast(new Callable<String>() {
          public String call() {
              return "Hello world";   
          }
-   }, 10, TimeUnits.SECONDS)
+   }, 10, TimeUnit.SECONDS)
 ```
 
 Finally, MetaBroadcaster also supports BroadcastListener
