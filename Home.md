@@ -1,5 +1,3 @@
-## Looking for Atmosphere Support? Visit [Async-IO.org](http://async-io.org)
-
 ## Introduction
 The Atmosphere Framework is designed to make it easier to build Asynchronous Web applications that include a mix of WebSocket, Comet and RESTful behavior. The Atmosphere Framework is portable and can be deployed on _any Web Server that supports the Servlet Specification 2.3_ or directly on top of framework like Vert.x, Netty and Play!. 
 
@@ -13,7 +11,7 @@ If you are using Atmosphere, please help this project by adding your company to 
 * [Download JARS](https://github.com/Atmosphere/atmosphere/wiki/Downloading-Atmosphere-Jars)
 * [Download atmosphere.js](https://github.com/Atmosphere/atmosphere/wiki/Downloading-atmosphere.js)
 * [Getting Started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
-* [Using Atmosphere's Annotation](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere's-Annotations)
+* [Using Atmosphere's Annotation](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-Annotations-for-Building-Application)
 * [Structure of an Atmosphere Application](https://github.com/Atmosphere/atmosphere/wiki/Structure-of-an-Atmosphere's-Application)
 
 ## Step by Step Tutorials
@@ -69,3 +67,5 @@ If you are using Atmosphere, please help this project by adding your company to 
 ## <font color="green">External Documentations</font> 
 * [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
 * [Spring, WebSocket and Atmosphere](https://github.com/ghillert/atmosphere-spring-web-mvc)
+
+## Looking for Atmosphere Support? Visit [Async-IO.org](http://async-io.org)
