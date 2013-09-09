@@ -15,7 +15,7 @@ The annotation's attributes available are
 ### Class Scope Annotations available
 
 #### @Singleton
-The [Singleton](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Singleton.html) annotation can be used to force Atmosphere to create a single, thread safe instance of a ManagedService annotated classes. For example, if your application use the @ManagedService's path attribute with using path templates `{something}`, by default a new instance of the annotated classes will be created. When annotated with Singleton, a single class will be created.
+The [Singleton](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Singleton.html) annotation can be used to force Atmosphere to create a single, thread safe instance of a ManagedService annotated classes. For example, if your application set the @ManagedService's path attribute with using path templates `{something}`, by default a new instance of the annotated classes will be created. When annotated with Singleton, a single class will be created.
 
 ### Method Scope Annotations available
 When using the @ManagedService annotation, it is recommended to use the following annotations. At last, you can use the annotation defined in the next section.
