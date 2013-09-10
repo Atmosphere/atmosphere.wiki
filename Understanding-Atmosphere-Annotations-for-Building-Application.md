@@ -21,7 +21,7 @@ Starting with Atmosphere 2.0, the framework supports the following annotation. F
 
 ### Annotations for extending or replacing Atmosphere's core implementation.
 
-* [AtmosphereAnnotation](https://github.com/Atmosphere/atmosphere/blob/master/modules/cpr/src/main/java/org/atmosphere/config/AtmosphereAnnotation.java): Install your own application's annotation. This annotation is useful for customizing an application or Atmosphere via an annotation.
+* [AtmosphereAnnotation](https://github.com/Atmosphere/atmosphere/blob/master/modules/cpr/src/main/java/org/atmosphere/config/AtmosphereAnnotation.java): Install your own application's annotation. This annotation is useful for customizing an application or Atmosphere via an annotation. [Getting Started](https://github.com/Atmosphere/atmosphere/wiki/Creating-your-own-Atmosphere-Annotation)
 * [AsyncSupportListenerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AsyncSupportListenerService.html): Install an [AsyncSupportListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AsyncSupportListener.html)
 * [AsyncSupportService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AsyncSupportService.html): Configure the [AsyncSupport](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AsyncSupport.html) classes associated with this annotation.
 * [EndpointServiceMapperService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/EndpointServiceMapperService.html): Install a [EndpointServiceMapper](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/EndpointServiceMapper.html)
