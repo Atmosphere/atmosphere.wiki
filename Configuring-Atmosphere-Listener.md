@@ -90,7 +90,7 @@ to your AtmosphereResource by simply doing:
 ```java
    atmosphereResource.addEventListener( new AtmosphereResourceEventListenerAdapter() {} );
 ```
-If your application supports WebSocket, you can add a specialized [WebSocketEventListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketEventListener.html):
+If your application supports WebSocket, you can add a specialized [WebSocketEventListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketEventListener.html) that will be invoked with more events:
 ```java
 public interface WebSocketEventListener extends AtmosphereResourceEventListener{
 
