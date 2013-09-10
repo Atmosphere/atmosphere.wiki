@@ -35,13 +35,7 @@ or per AtmosphereHandler in atmosphere.xml
 >
 ```
 
-AtmosphereInterceptor allows an application to customize the request/response before they get delivered to the AtmosphereHandler. Atmosphere ships with several implementation:
-* [SSEAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/SSEAtmosphereInterceptor.html): Add supports for HTML5 Server Side Events. Installed by default.
-* [CometdAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cometd/CometdAtmosphereInterceptor.html): The support for the [Cometd](http://cometd.org) framework.
-* [JSONPAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/JSONPAtmosphereInterceptor.html): Add supports for JSONP/Callback transport. Installed by default.
-* [AtmosphereResourceLifecycleInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/AtmosphereResourceLifecycleInterceptor.html): Manage the life cycle of an AtmosphereResource. By default, the interceptor always suspends GET requests, and automatically resumes/flushes/handles the response's state.
-* [MessageLengthInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/client/MessageLengthInterceptor.html): An interceptor that adds a special String "|" at the end of a broadcasted message, allowing the atmosphere.js javascript client to detect if one or several messages where aggregated in one write operations and delivered as a single message. 
-* [BroadcastOnPostAtmosphereInterceptor](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/interceptor/BroadcastOnPostAtmosphereInterceptor.html): An interceptor that broadcasts the request's body after it has been delivered to an AtmosphereHandler.
+AtmosphereInterceptor allows an application to customize the request/response before they get delivered to the AtmosphereHandler. Atmosphere ships with [several implementation](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/package-frame.html) and some of them are installed by default, when you deploy your application.
 
 ### Reducing the lines of code in your application
 Without interceptor, an AtmosphereHandler would look like
@@ -131,4 +125,36 @@ public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
             .....
         }
     }
+```
+### AtmosphereInterceptor order invocation
+By default, an AtmosphereInterceptor is added at the end of the interceptor's list, and will be executed after the [default interceptors](https://github.com/Atmosphere/atmosphere/blob/master/modules/cpr/src/main/java/org/atmosphere/cpr/AtmosphereFramework.java#L203-L217) has been executed. If your interceptor must be execute before default, or the first after the default, all you need to do is to implements the [InvokerOrder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/InvokationOrder.html) with your AtmosphereInterceptor. InvokerOrder is defined as:
+```java
+public interface InvokationOrder {
+
+    enum PRIORITY {
+        /**
+         * The AtmosphereInterceptor must be executed before the default set of AtmosphereInterceptor
+         */
+        AFTER_DEFAULT,
+        /**
+         * The AtmosphereInterceptor must be executed after the default set of AtmosphereInterceptor
+         */
+        BEFORE_DEFAULT,
+        /**
+         * The AtmosphereInterceptor must be executed at first, before any AtmosphereInterceptor.
+         */
+        FIRST_BEFORE_DEFAULT
+    }
+
+    static PRIORITY AFTER_DEFAULT = PRIORITY.AFTER_DEFAULT;
+    static PRIORITY BEFORE_DEFAULT = PRIORITY.BEFORE_DEFAULT;
+    static PRIORITY FIRST_BEFORE_DEFAULT = PRIORITY.FIRST_BEFORE_DEFAULT;
+
+    /**
+     * Return the priority an AtmosphereInterceptor must be executed.
+     * @return PRIORITY
+     */
+    PRIORITY priority();
+
+}
 ```
