@@ -5,3 +5,6 @@ This property is no longer supported. By default, original broadcasted messages 
 
 ### Sending whitespace to the client
 Both atmosphere.js and jquery.atmosphere.js won't deliver whitespace/blanck messages coming from the server. If you want need to send heartbeat or ping messages between the client and server, it is recommended you use another character.
+
+### Native Support
+With 2.0, Server's Native support are no longer supported by default. If you want to use them, [read this](https://github.com/Atmosphere/atmosphere/wiki/Installing-AtmosphereServlet-with-or-without-native-support)
