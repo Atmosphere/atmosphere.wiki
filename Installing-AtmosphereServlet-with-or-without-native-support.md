@@ -7,10 +7,10 @@ Starting with 2.0, the only dependency an application needs, by default:
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
 ```
 ## Servlet 3.0 Async API
-Starting with 1.1, the Atmosphere Framework will, by default, only support the Servlet 3.0 Async API with either JSR 356 (WebSocket API) or native WebSocket support. For jsr356 support, *only* jsr356 + Servlet 3.0 will be supported. 
+Starting with 2.0, the Atmosphere Framework will, by default, only support the Servlet 3.0 Async API with either JSR 356 (WebSocket API) or native WebSocket support. For jsr356 support, *only* jsr356 + Servlet 3.0 will be supported. 
 
 ## Native Comet Support using Atmosphere 1.0.x
-To use Native Comet Support like Tomcat AIO, Jetty Continuation or Grizzly Comet, add in web.xml/application.xml 
+To use Native Comet/WebSocket Support like Tomcat AIO/WebSocket, Jetty Continuation/WebSocket or Grizzly Comet WebSocket, add in web.xml/application.xml 
 ```xml
         <init-param>
             <param-name>org.atmosphere.useNative</param-name>
@@ -18,7 +18,7 @@ To use Native Comet Support like Tomcat AIO, Jetty Continuation or Grizzly Comet
         </init-param>
 ```
 ## Native Comet Support using Atmosphere 2.0.x
-### Tomcat 6/7 and JBossWeb 3.x native Comet support
+### Jetty 9/Tomcat8/GlassFish4 native WebSocket API or Tomcat 6/7 and JBossWeb 3.x native Comet support
 For those server, you need use atmosphere-runtime-native jar file:
 ```xml
         <dependency>
