@@ -18,7 +18,12 @@ or by annotating your implementation with the [@AtmosphereInterceptorService](ht
 The AtmosphereInterceptor API looks like
 ```java
 public interface AtmosphereInterceptor {
+
+    void configure(AtmosphereConfig config);
+
     Action inspect(AtmosphereResource r);
+
+    void postInspect(AtmosphereResource r);
 }
 ```
 An AtmosphereInterceptor can suspend, resume, timeout, cancel or just continue the AtmosphereResource processing by returning the appropriate [Action](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Action.html) . As an example, the following AtmosphereInterceptor will cancel the processing based on some security token
