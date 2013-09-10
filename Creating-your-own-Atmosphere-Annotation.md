@@ -28,7 +28,7 @@ public class MyProcessor implements Processor {
 ```
 Final step is to annotate your Processor with the [AtmosphereAnnotation](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/AtmosphereAnnotation.html) in order to associate your Processor with the annotation it handle:
 ```java
-@AtmosphereAnnotation(MyAnnotation)
+@AtmosphereAnnotation(MyAnnotation.class)
 public class MyProcessor implements Processor {
     @Override
     public void handle(AtmosphereFramework framework, Class<?> annotatedClass) {
