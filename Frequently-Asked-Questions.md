@@ -42,3 +42,4 @@
 * [Adding SSE support to Internet Explorer and old Browsers](https://github.com/Atmosphere/atmosphere/wiki/Adding-Server-Side-Events-Support-in-Internet-Explorer-and-old-Browsers)
 * [Using URI path templates with annotated classes](https://github.com/Atmosphere/atmosphere/wiki/Using-URI-path-templates-with-annotated-classes)
 * [How to specify Spring Servlet with Atmosphere](http://stackoverflow.com/questions/15691442/how-to-specify-spring-servlet-with-atmosphere-in-main)
+* [Auto-detection of atmosphere handlers fails in specific deployments](https://github.com/Atmosphere/atmosphere/issues/1157)
