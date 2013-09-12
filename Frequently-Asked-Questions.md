@@ -1,5 +1,4 @@
 * [Migrating from 1.0.x to 2.0.x](https://github.com/Atmosphere/atmosphere/wiki/Migration-from-Atmosphere-1.0.x-to-2.0.x)
-
 * [AtmosphereServlet30 for Servlet 3.0 Container ONLY](https://github.com/Atmosphere/atmosphere/wiki/AtmosphereServlet30-for-Servlet-3.0-Container-ONLY)
 * [Downloading SNAPSHOT](https://github.com/Atmosphere/atmosphere/wiki/Downloading-Atmosphere's-SNAPSHOT)
 * [Using Atmosphere Runtime's annotations](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-Runtime-Annotations)
@@ -43,3 +42,4 @@
 * [Using URI path templates with annotated classes](https://github.com/Atmosphere/atmosphere/wiki/Using-URI-path-templates-with-annotated-classes)
 * [How to specify Spring Servlet with Atmosphere](http://stackoverflow.com/questions/15691442/how-to-specify-spring-servlet-with-atmosphere-in-main)
 * [Auto-detection of atmosphere handlers fails in specific deployments](https://github.com/Atmosphere/atmosphere/issues/1157)
+* [JMS, XMPP, ... (via AbstractBroadcasterProxy) : Broadcast to a specific resource](https://github.com/Atmosphere/atmosphere/issues/799)
