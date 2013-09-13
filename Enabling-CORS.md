@@ -1,4 +1,4 @@
-In order to allow [Cross-Origin Resource Sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) (CORS), you can either use the filter that ships with your WebServer, or write your own like below.
+In order to allow [Cross-Origin Resource Sharing](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) (CORS), you can either use the filter that ships with your WebServer, install the [Atmosphere interceptor](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereInterceptor) called [CorsInterceptor](https://github.com/Atmosphere/atmosphere/blob/master/modules/cpr/src/main/java/org/atmosphere/interceptor/CorsInterceptor.java)  or write your own like below.
 
 To learn more about filters in general, this [Oracle tutorial about the essentials of filters](http://www.oracle.com/technetwork/java/filters-137243.html) is worth reading.
 
