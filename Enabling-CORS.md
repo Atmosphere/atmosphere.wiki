@@ -58,7 +58,7 @@ On atmosphere.js side, make sure you configure the enableXDR to true:
 ```js
   AtmosphereRequest request = new $.atmosphere.AtmosphereRequest();
   request.enableXDR = true;
-  request.readResponsesHeaders = false;
+  request.readResponsesHeaders = false; // Atmosphere 1.0.x only
 ```
 
 Search the [mailing list](https://groups.google.com/group/atmosphere-framework?pli=1) as well for proxies information.
