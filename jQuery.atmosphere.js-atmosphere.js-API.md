@@ -5,19 +5,19 @@ The `jQuery.atmosphere.js` client supports many features. This document describe
 3. Received Events
 4. Publish Messages
 
-As simple as
+As simple as (use $.atmosphere with if you are using jQuery)
 ```js
-var socket = $.atmosphere;
-var request = new $.atmosphere.AtmosphereRequest();
+var socket = atmosphere;
+var request = new atmosphere.AtmosphereRequest();
 var subSocket = socket.subscribe(request);
 subSocket.push(data);
 ```
-## <font color="green">Atmosphere.js Main Method</font>
+## <font color="green">atmosphere.js Main Method</font>
 The first step when writing a client side application with Atmosphere is to get a reference to the main Atmosphere's client object.
 
 The available methods when doing
 ```js
-var socket = $.atmosphere() 
+var socket = atmosphere;
 ```
 are
 ### **subscribe**(AtmosphereRequest)
