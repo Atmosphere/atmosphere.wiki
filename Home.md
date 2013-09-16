@@ -50,7 +50,7 @@ If you are using Atmosphere, please help this project by adding your company to 
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
 * Server Side: [atmosphere.xml and web.xml configuration](http://async-io.org/config_table.html)
-* Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-API)
+* Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-atmosphere.js-API)
 
 ## <font color="red">Known WebServer Issues</font>
 * [Make sure you read this before starting](https://github.com/Atmosphere/atmosphere/wiki/WebServer-Issues)
