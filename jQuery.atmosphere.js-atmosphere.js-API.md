@@ -28,10 +28,10 @@ Publish or push data to the remote server. Depending on the transport used, a ne
 Unsubscribe or close the connection.
 
 
-## <font color="green">jQuery.atmopshere.AtmosphereRequest</font>
+## <font color="green">atmopshere.AtmosphereRequest</font>
 
 ```javascript
-var request = new $.atmosphere.AtmosphereRequest();
+var request = new atmosphere.AtmosphereRequest();
 request.**{options}**
 ```
 or 
@@ -43,7 +43,7 @@ var request = **{options}**
 The URL to connect. URL must always starts with _http://_ or _https://_
 #### **connectTimeout** [default = -1]
 The connect timeout. If the client fail to connect, the _fallbackTransport_ will be used.
-#### **reconnectInterval** [default = 0]
+#### **reconnectInterval** [default = 5000]
 The interval before an attempt to reconnect will be made. 
 #### **timeout** [default = 300000]
 The maximum time a connection stay opened when no message (or event) are sent or received.
@@ -65,7 +65,7 @@ When the streaming transport is used, the maximum size of the body received. Onc
 The log level. Value allowed are 'info', 'debug' and 'error'
 #### **transport** [default = 'long-polling'] 
 The transport Atmosphere will use between the client and server. Allowed value are <font color="green">**polling**, **long-polling**, **streaming**, **jsonp**, **sse** and **websocket**</font>
-#### **fallbackTransport** [default = 'streaming'] 
+#### **fallbackTransport** [default = 'long-polling'] 
 If either the client or server isn't able to support the selected 'transport', the fallback value will be used. Allowed value are **polling**, **long-polling**, **streaming**, **jsonp**, **sse** and **websocket**
 #### **fallbackMethod** [default = 'GET']
 Used when the fallbackTransport gets used.
@@ -84,7 +84,7 @@ Enable CORS [Cross Origin Resource Sharing](http://en.wikipedia.org/wiki/Cross-o
 When _enableXDR_ is set to true, the _rewriteURL_ will be used to decide if the JSESSION_ID cookie be send to the remote server. 
 #### **attachHeadersAsQueryString** [default = 'true']
 Pass all headers as query string. Some browser only support the GET method with some transport and prevent setting headers. As an example, the WebSocket API doesn't allow setting headers, and instead the headers will be passed as a query string. See this [class](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/HeaderConfig.html) for the list of supported headers.
-#### **dropAtmosphereHeaders** [default = 'false']
+#### **dropAtmosphereHeaders** [default = 'true']
 By default Atmosphere adds headers like X-Atmosphere-Transport, X-Cache-Date etc. used by the server to track the browser state. The same information is passed as a query string by default (attachHeadersAsQueryString) so if you aren't planning to add any extra headers, set that value to true and instead let the attachHeadersAsQueryString pass the same information. Setting that value to true also facilitate CORS requests handling because no extra headers are added.
 #### **executeCallbackBeforeReconnect** [default = 'false']
 Execute the request's callback before or after reconnecting again to the server.
@@ -100,9 +100,9 @@ This attribute is useful when your server side component send large chunked mess
 The token that delimit the message when the _trackMessageLength_ attribute is used.
 #### **shared** [default = 'false']
 When set to true, Atmospere will share a connection between different browser tabs and windows. Otherwise, a new connection will be established for each tab/window. [Also see this example.](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
-#### **enableProtocol** [default = false]
+#### **enableProtocol** [default = true]
 When set to true, the atmosphere.js will send extra requests to handshake some data with the server. For example, the X-Atmosphere-Tracking-uuid will be handshaked before the first application request. A close message will also be sent when the browser tabs/windows are getting close to the server.
-#### **readResponseHeaders** [default = 'true]
+#### **readResponseHeaders** [default = 'false']
 When enableXDR is used or when a request is made via CORS, the browser may refuse to read custom headers like the one Atmosphere is using. Set that value to false to stop reading that value. If enableProtocol is set to true, always set that value to false.
 #### **maxReconnectOnClose** [default = '5']
 The maximum reconnect after a connection is marked as 'dead'. The onError will get called after the maximum is reached.
