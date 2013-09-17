@@ -84,6 +84,13 @@ public interface AtmosphereResourceEventListener {
      * @param event a org.atmosphere.cpr.AtmosphereResourceEvent
      */
     void onThrowable(AtmosphereResourceEvent event);
+
+    /**
+     * Invoked when AtmosphereResource#close is invoked.
+     *
+     * @param event a org.atmosphere.cpr.AtmosphereResourceEvent
+     */
+    void onClose(AtmosphereResourceEvent event);
 }
 ```
 to your AtmosphereResource by simply doing:
