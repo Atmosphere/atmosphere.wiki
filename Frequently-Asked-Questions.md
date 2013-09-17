@@ -45,3 +45,4 @@
 * [JMS, XMPP, ... (via AbstractBroadcasterProxy) : Broadcast to a specific resource](https://github.com/Atmosphere/atmosphere/issues/799)
 * [Using the latest Javascript Client with Atmosphere 1.0.15 and up](https://github.com/Atmosphere/atmosphere/wiki/Using-the-latest-Javascript-Client-with-Atmosphere-1.0.15-and-up)
 * [@Singleton -> ClassCastException on broadcaster.addAtmosphereResource() w/ Jersey resource](https://github.com/Atmosphere/atmosphere/issues/444)
+* [Using Akka](http://ntcoding.blogspot.co.uk/2013/09/atmosphere-scala-sbt-akka-step-by-step.html)
