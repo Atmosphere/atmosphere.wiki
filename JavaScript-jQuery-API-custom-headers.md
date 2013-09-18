@@ -1,4 +1,4 @@
-Custom headers can be set when creating a connection like this:
+To send custom headers when creating a connection do like this:
 ```javascript
 var request = new atmosphere.AtmosphereRequest();
 request.headers = {"custom-name": "custom-value"}
