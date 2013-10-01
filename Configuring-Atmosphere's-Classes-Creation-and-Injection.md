@@ -29,3 +29,4 @@ public class GuiceObjectFactory implements AtmosphereObjectFactory {
     }
 }
 ```
+The [Atmosphere's extension](https://github.com/Atmosphere/atmosphere-extensions/) project contains both Guice and Spring integration as explanined above and can be adding the atmosphere-spring/guice dependency.
