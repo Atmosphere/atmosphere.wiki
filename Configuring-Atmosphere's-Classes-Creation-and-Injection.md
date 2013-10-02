@@ -5,7 +5,38 @@ Starting with Atmosphere 2.1, it is possible to configure a [AtmosphereObjectFac
   <param-value> << an implementation of AtmosphereObjectFactory >> </param-value>
 </init-param>
 ```
-For example, to use Spring, you can define:
+Foe example, using CDI
+```java
+public class CDIObjectFactory implements AtmosphereObjectFactory {
+    @Override
+    @SuppressWarnings("unchecked")
+    public <T> T newClassInstance(AtmosphereFramework framework, Class<T> classToInstantiate) throws InstantiationException, IllegalAccessException {
+        CreationalContext cc = null;
+
+        final BeanManager bm;
+        try {
+            bm = (BeanManager) new InitialContext().lookup("java:comp/BeanManager");
+            final Iterator<Bean<?>> i = bm.getBeans(classToInstantiate).iterator();
+            if (!i.hasNext()) {
+                return classToInstantiate.newInstance();
+            }
+            Bean<T> bean = (Bean<T>) i.next();
+            CreationalContext<T> ctx = bm.createCreationalContext(bean);
+            T dao = (T) bm.getReference(bean, classToInstantiate, ctx);
+            return dao;
+        } catch (Exception e) {
+            // Log ME. Fallback to normal.
+            return classToInstantiate.newInstance();
+        } finally {
+            if (cc != null) cc.release();
+
+        }
+    }
+
+}
+```
+
+For Spring, you can define:
 ```java
 
 public class SpringObjectFactory implements AtmosphereObjectFactory {
