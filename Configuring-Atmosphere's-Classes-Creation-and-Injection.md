@@ -50,7 +50,14 @@ By default, Atmosphere will use the following code for injecting/creating object
 public class SpringObjectFactory implements AtmosphereObjectFactory {
     @Override
     public <T> T newClassInstance(AtmosphereFramework framework, Class<T> tClass) throws InstantiationException, IllegalAccessException {
-        return WebApplicationContextUtils.getWebApplicationContext(framework.getServletContext()).getBean(tClass);
+        ApplicationContext context =
+            new AnnotationConfigApplicationContext(classToInstantiate);
+        T t = context.getBean(classToInstantiate);
+        if (t == null) {
+            logger.info("Unable to find {}. Creating the object directly.", classToInstantiate.getName());
+            return classToInstantiate.newInstance();
+        }
+        return t;
     }
 }
 ```
