@@ -7,8 +7,10 @@ Starting with Atmosphere 2.1, it is possible to configure an [AtmosphereObjectFa
 </init-param>
 ```
 ## Built In Framework Support
+By default, Atmosphere doesn't support Injection, but you can enable one of the following supported framework by just dropping the artifact in your application.
+
 ### Using Contexts and Dependency Injection (CDI)
-By default, Atmosphere will use the following code for injecting/creating object:
+For CDI, Atmosphere will use the following code for injecting/creating object:
 ```java
 public class CDIObjectFactory implements AtmosphereObjectFactory {
     @Override
@@ -47,7 +49,7 @@ You can install it by adding in your pom.xml:
 Atmosphere will auto-detect it and use it automatically.
 
 ### Using Spring
-By default, Atmosphere will use the following code for injecting/creating object:
+For Spring, Atmosphere will use the following code for injecting/creating object:
 ```java
 public class SpringObjectFactory implements AtmosphereObjectFactory {
     @Override
@@ -73,7 +75,7 @@ You can install it by adding in your pom.xml:
 ```
 
 ### Using Guice
-By default, Atmosphere will use the following code for injecting/creating object:
+For Guice, Atmosphere will use the following code for injecting/creating object:
 ```java
 public class GuiceObjectFactory implements AtmosphereObjectFactory {
     private static final Logger logger = LoggerFactory.getLogger(GuiceObjectFactory.class);
