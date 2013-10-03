@@ -114,3 +114,63 @@ You can install it by adding in your pom.xml:
     <version>2.1.0</version>
 </dependency>
 ```
+## As simple as
+The example below demonstrate how you can inject custom object with your @ManagedService class. The Chat class is taken from the famous [Atmosphere's Chat](https://github.com/Atmosphere/atmosphere-samples/tree/master/samples/chat)
+```java
+@ManagedService(path = "/chat")
+public class Chat {
+    private final Logger logger = LoggerFactory.getLogger(Chat.class);
+
+    // Simple example
+    @Inject
+    public Service service;
+
+    /**
+     * Invoked when the connection as been fully established and suspended, e.g ready for receiving messages.
+     *
+     * @param r
+     */
+    @Ready
+    public void onReady(final AtmosphereResource r) {
+        logger.info("Browser {} connected.", r.uuid());
+        logger.info("{}", service.doSomething());
+    }
+
+    /**
+     * Invoked when the client disconnect or when an unexpected closing of the underlying connection happens.
+     *
+     * @param event
+     */
+    @Disconnect
+    public void onDisconnect(AtmosphereResourceEvent event) {
+        if (event.isCancelled()) {
+            logger.info("Browser {} unexpectedly disconnected", event.getResource().uuid());
+        } else if (event.isClosedByClient()) {
+            logger.info("Browser {} closed the connection", event.getResource().uuid());
+        }
+    }
+
+    /**
+     * Simple annotated class that demonstrate how {@link org.atmosphere.config.managed.Encoder} and {@link org.atmosphere.config.managed.Decoder
+     * can be used.
+     *
+     * @param message an instance of {@link Message}
+     * @return
+     * @throws IOException
+     */
+    @org.atmosphere.config.service.Message(encoders = {JacksonEncoder.class}, decoders = {JacksonDecoder.class})
+    public Message onMessage(Message message) throws IOException {
+        logger.info("{} just send {}", message.getAuthor(), message.getMessage());
+        return message;
+    }
+
+
+    public final static class Service {
+
+        public String doSomething() {
+            return "Injected and Happy";
+        }
+
+    }
+}
+```
