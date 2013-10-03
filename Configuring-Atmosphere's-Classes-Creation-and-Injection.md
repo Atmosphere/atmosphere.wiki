@@ -1,11 +1,12 @@
-Starting with Atmosphere 2.1, it is possible to configure a [AtmosphereObjectFactory]() and configure Atmosphere to use it. All you need to do is to define an init-param:
+Starting with Atmosphere 2.1, it is possible to configure a [AtmosphereObjectFactory]() and configure Atmosphere to use it. You can define your own and pass it to the framework by defining an init-param:
 ```xml
 <init-param>
   <param-name>org.atmosphere.cpr.objectFactory</param-name>
   <param-value> << an implementation of AtmosphereObjectFactory >> </param-value>
 </init-param>
 ```
-Foe example, using CDI
+### Using Contexts and Dependency Injection (CDI)
+By default, Atmosphere will use the following code for injecting/creating object:
 ```java
 public class CDIObjectFactory implements AtmosphereObjectFactory {
     @Override
@@ -33,19 +34,37 @@ public class CDIObjectFactory implements AtmosphereObjectFactory {
     }
 }
 ```
+You can install it by adding in your pom.xml:
+```xml
+ <dependency>
+    <groupId>org.atmosphere</groupId>
+    <artifactId>atmosphere-cdi</artifactId>
+    <version>2.1.0</version>
+</dependency>
+```
+Atmosphere will auto-detect it and use it automatically.
 
-For Spring, you can define:
+### Using Spring
+By default, Atmosphere will use the following code for injecting/creating object:
 ```java
-
 public class SpringObjectFactory implements AtmosphereObjectFactory {
-
     @Override
     public <T> T newClassInstance(AtmosphereFramework framework, Class<T> tClass) throws InstantiationException, IllegalAccessException {
         return WebApplicationContextUtils.getWebApplicationContext(framework.getServletContext()).getBean(tClass);
     }
 }
 ```
-For Guice, you can do:
+You can install it by adding in your pom.xml:
+```xml
+ <dependency>
+    <groupId>org.atmosphere</groupId>
+    <artifactId>atmosphere-spring</artifactId>
+    <version>2.1.0</version>
+</dependency>
+```
+
+### Using Guice
+By default, Atmosphere will use the following code for injecting/creating object:
 ```java
 public class GuiceObjectFactory implements AtmosphereObjectFactory {
     @Override
@@ -58,4 +77,11 @@ public class GuiceObjectFactory implements AtmosphereObjectFactory {
     }
 }
 ```
-The [Atmosphere's extension](https://github.com/Atmosphere/atmosphere-extensions/) project contains both Guice and Spring integration as explained above and can be adding the atmosphere-spring/guice dependency.
+You can install it by adding in your pom.xml:
+```xml
+ <dependency>
+    <groupId>org.atmosphere</groupId>
+    <artifactId>atmosphere-guice</artifactId>
+    <version>2.1.0</version>
+</dependency>
+```
