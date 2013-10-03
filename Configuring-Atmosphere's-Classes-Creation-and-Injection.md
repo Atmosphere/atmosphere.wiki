@@ -1,10 +1,12 @@
-Starting with Atmosphere 2.1, it is possible to configure a [AtmosphereObjectFactory]() and configure Atmosphere to use it. You can define your own and pass it to the framework by defining an init-param:
+## Custom Object creation and Injection
+Starting with Atmosphere 2.1, it is possible to configure an [AtmosphereObjectFactory]() for dependencies injection and class creation. You can define your own and pass it to the framework by defining an init-param:
 ```xml
 <init-param>
   <param-name>org.atmosphere.cpr.objectFactory</param-name>
   <param-value> << an implementation of AtmosphereObjectFactory >> </param-value>
 </init-param>
 ```
+## Built In Framework Support
 ### Using Contexts and Dependency Injection (CDI)
 By default, Atmosphere will use the following code for injecting/creating object:
 ```java
