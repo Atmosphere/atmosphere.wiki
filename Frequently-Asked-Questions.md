@@ -46,3 +46,4 @@
 * [Using the latest Javascript Client with Atmosphere 1.0.15 and up](https://github.com/Atmosphere/atmosphere/wiki/Using-the-latest-Javascript-Client-with-Atmosphere-1.0.15-and-up)
 * [@Singleton -> ClassCastException on broadcaster.addAtmosphereResource() w/ Jersey resource](https://github.com/Atmosphere/atmosphere/issues/444)
 * [Using Akka](http://ntcoding.blogspot.co.uk/2013/09/atmosphere-scala-sbt-akka-step-by-step.html)
+* Using Guice, Spring, CDI or any Injection Framework](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere's-Classes-Creation-and-Injection)
