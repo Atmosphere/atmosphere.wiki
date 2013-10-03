@@ -29,10 +29,8 @@ public class CDIObjectFactory implements AtmosphereObjectFactory {
             return classToInstantiate.newInstance();
         } finally {
             if (cc != null) cc.release();
-
         }
     }
-
 }
 ```
 
