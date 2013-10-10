@@ -84,8 +84,8 @@ Enable CORS [Cross Origin Resource Sharing](http://en.wikipedia.org/wiki/Cross-o
 When _enableXDR_ is set to true, the _rewriteURL_ will be used to decide if the JSESSION_ID cookie be send to the remote server. 
 #### **attachHeadersAsQueryString** [default = 'true']
 Pass all headers as query string. Some browser only support the GET method with some transport and prevent setting headers. As an example, the WebSocket API doesn't allow setting headers, and instead the headers will be passed as a query string. See this [class](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/HeaderConfig.html) for the list of supported headers.
-#### **dropAtmosphereHeaders** [default = 'true']
-By default Atmosphere adds headers like X-Atmosphere-Transport, X-Cache-Date etc. used by the server to track the browser state. The same information is passed as a query string by default (attachHeadersAsQueryString) so if you aren't planning to add any extra headers, set that value to true and instead let the attachHeadersAsQueryString pass the same information. Setting that value to true also facilitate CORS requests handling because no extra headers are added.
+#### **dropHeaders** [default = 'true']
+By default Atmosphere does not add any extra headers to the request. The information like X-Atmosphere-Transport, X-Cache-Date etc. used by the server to track the browser state and the custom headers that you have put in the 'headers' parameter of the AtmosphereRequest are passed as a query string by default (attachHeadersAsQueryString). So if you don't really need that information passed as extra headers, let that value to true and instead let the attachHeadersAsQueryString pass the same information. Letting that value to true also facilitate CORS requests handling because no extra headers are added.
 #### **executeCallbackBeforeReconnect** [default = 'false']
 Execute the request's callback before or after reconnecting again to the server.
 #### **withCredentials** [default = 'false']
