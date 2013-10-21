@@ -17,6 +17,7 @@ If you are using Atmosphere, please help this project by adding your company to 
 
 ## Step by Step Tutorials
 * Understanding [Atmosphere](http://async-io.org/tutorial.html) : Writing a Cloud Enabled Application.
+* [Atmosphere's @ManagedService and Angular JS to write powerful real time application](http://angularjstutorial.blogspot.ca/2013/10/atmosphere-and-angularjs.html#.UmU8fJR7Iap)
 
 ## <font color="green">Concepts & Architecture</font>
 * [Picking the right Atmosphere API](http://jfarcand.wordpress.com/2011/11/07/hitchiker-guide-to-the-atmosphere-framework-using-websocket-long-polling-and-http-streaming/)
