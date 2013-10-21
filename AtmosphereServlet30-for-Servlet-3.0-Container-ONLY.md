@@ -1,4 +1,4 @@
-This apply only to Atmosphere 1.0.x. For 1.1, see [this](https://github.com/Atmosphere/atmosphere/wiki/Installing-AtmosphereServlet-with-or-without-native-support)
+This apply only to Atmosphere 1.0.x. For 2.0.x, see [this](https://github.com/Atmosphere/atmosphere/wiki/Installing-AtmosphereServlet-with-or-without-native-support)
 
 If your planning to deploy Atmosphere in Servlet 3.0 only Container, you can use the AtmosphereServlet30 instead of AtmosphereServlet:
 ```xml
