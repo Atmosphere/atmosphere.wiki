@@ -1,5 +1,5 @@
 * [Migrating from 1.0.x to 2.0.x](https://github.com/Atmosphere/atmosphere/wiki/Migration-from-Atmosphere-1.0.x-to-2.0.x)
-* [AtmosphereServlet30 for Servlet 3.0 Container ONLY](https://github.com/Atmosphere/atmosphere/wiki/AtmosphereServlet30-for-Servlet-3.0-Container-ONLY)
+* [Forcing Atmosphere AsyncSupport]()
 * [Downloading SNAPSHOT](https://github.com/Atmosphere/atmosphere/wiki/Downloading-Atmosphere's-SNAPSHOT)
 * [Using Atmosphere Runtime's annotations](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-Runtime-Annotations)
 * [How to discover supported transport between browsers and server](https://github.com/Atmosphere/atmosphere/wiki/How-to-discover-supported-transport-between-browsers-and-server)
