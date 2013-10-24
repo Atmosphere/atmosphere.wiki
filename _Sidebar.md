@@ -26,6 +26,7 @@
 * [Writing HTML5 Server-Sent Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Sent-Events-%28SSE%29)
 
 ## <font color="green">Advanced Topics</font>
+* [Streaming WebSocket messages](https://github.com/Atmosphere/atmosphere/wiki/Streaming-websockets's-message-with-WebSocketStreamingProtocol)
 * [Configuring Atmosphere's Classes Creation and Injection](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere's-Classes-Creation-and-Injection)
 * [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
 * [Writing WebSocket sub protocol](https://github.com/Atmosphere/atmosphere/wiki/Writing-WebSocket-Sub-Protocol)
