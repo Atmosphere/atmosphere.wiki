@@ -47,3 +47,4 @@
 * [Using Akka](http://ntcoding.blogspot.co.uk/2013/09/atmosphere-scala-sbt-akka-step-by-step.html)
 * [Using Guice, Spring, CDI or any Injection Framework](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere's-Classes-Creation-and-Injection)
 * [WebLogic 12.1.2 WebSocket Support](https://github.com/Atmosphere/atmosphere/wiki/WebLogic-12.1.2-WebSocket-Support)
+* [java.io.IOException: Message Buffer too small](https://github.com/Atmosphere/atmosphere/wiki/Streaming-websockets's-message-with-WebSocketStreamingProtocol)
