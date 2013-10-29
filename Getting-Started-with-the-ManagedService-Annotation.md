@@ -70,12 +70,12 @@ Decoder can be chained, e.g the returned value of an Decoder can be used as an i
 The [Disconnect](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html) will be invoked when the client disconnect, e.g close the connection, when a network outage happens or when a proxy close the connection. Annotated method needs to take the form of:
 ```java
 @Disconnect
-public void disconnectedhttp://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html(AtmosphereResourceEvent r) {...}
+public void disconnected(AtmosphereResourceEvent r) {...}
 ```
 You can only annotate a single method with this annotation.
 
 #### @Resume
-The [Resume]() will be invoked when the connection is resumed. This principally happens with the long-polling connection. Annotated method needs to take the form of:
+The [Resume](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html) will be invoked when the connection is resumed. This principally happens with the long-polling connection. Annotated method needs to take the form of:
 ```java
 @Resume
 public void onResume(AtmosphereResourceEvent r) {...}
