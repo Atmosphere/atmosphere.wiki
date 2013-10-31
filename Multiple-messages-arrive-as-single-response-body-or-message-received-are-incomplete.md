@@ -15,7 +15,7 @@ Be careful when using the TrackMessageSizeInterceptor because all write operatio
 ```
 Be careful as well when using the TrackMessageSizeInterceptor and Jersey. If you write a chunk larger than the default Jersey's internal buffer, the interceptor will not be able to properly work and will wrongly mark the message as smaller. The solution in that case is to [increase the Jersey's internal buffer](http://jersey.java.net/nonav/apidocs/1.11/jersey/constant-values.html#com.sun.jersey.core.util.ReaderWriter.DEFAULT_BUFFER_SIZE).
 
-If you need to **broadcast object instead of String,** the TrackMessageSizeFilter won't work because it only support String. In that case you can write your own BroadcasterFilter or use a Serializer, as described [here}(https://github.com/Atmosphere/atmosphere/issues/1358):
+If you need to **broadcast object instead of String,** the TrackMessageSizeFilter won't work because it only support String. In that case you can write your own BroadcasterFilter or use a Serializer, as described [here](https://github.com/Atmosphere/atmosphere/issues/1358):
 ```java
 import org.atmosphere.cpr.AtmosphereRequest;
 import org.atmosphere.cpr.AtmosphereResource;
