@@ -28,7 +28,7 @@ Publish or push data to the remote server. Depending on the transport used, a ne
 Unsubscribe or close the connection.
 
 
-## <font color="green">atmopshere.AtmosphereRequest</font>
+## <font color="green">atmosphere.AtmosphereRequest</font>
 
 ```javascript
 var request = new atmosphere.AtmosphereRequest();
