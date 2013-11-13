@@ -50,3 +50,4 @@
 * [WebLogic 12.1.2 WebSocket Support](https://github.com/Atmosphere/atmosphere/wiki/WebLogic-12.1.2-WebSocket-Support)
 * [java.io.IOException: Message Buffer too small](https://github.com/Atmosphere/atmosphere/wiki/Streaming-websockets's-message-with-WebSocketStreamingProtocol)
 * [Surviving Proxy that strip WebSocket's Request Header](https://github.com/Atmosphere/atmosphere/wiki/Surviving-Proxy-that-strip-WebSocket's-Request-Header)
+* [Atmosphere's Shutdown Hook: Executing Tasks during undeploy](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere's-Shutdown-Hook:-Executing-Tasks-during-undeploy)
