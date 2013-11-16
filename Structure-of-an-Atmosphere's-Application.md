@@ -33,7 +33,7 @@ Tomcat 6 only:
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
 ```
-Tomcat 7 only:
+JBoss only:
 ```bash
 ./META-INF
 ./WEB-INF/lib/atmosphere-compat-jbossweb-1.0.0.jar 
@@ -41,7 +41,7 @@ Tomcat 7 only:
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
 ```
-JBoss only:
+Tomcat 7 only:
 ```bash
 ./WEB-INF
 ./WEB-INF/lib/atmosphere-compat-tomcat-1.0.0.jar  
