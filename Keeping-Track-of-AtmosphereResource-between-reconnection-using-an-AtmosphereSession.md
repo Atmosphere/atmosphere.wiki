@@ -7,10 +7,12 @@ Later, retrieve the same of newest AtmosphereResource representing the remote cl
 ```java
 AtmosphereResource r = session.tryAcquire();
 ```
-By default, the calling Thread will wait 30 seconds and then returns `null` in case the client hasn't connected. You can configure that timeout:
+By default, the calling Thread will wait 30 seconds and then returns `null` in case the client hasn't connected. You can configure the timeout:
 ```java
 AtmosphereResource r = session.tryAcquire(5); // Wait 5 seconds, and return null in case no reconnect.
 ``` 
+
+
 
 
 
