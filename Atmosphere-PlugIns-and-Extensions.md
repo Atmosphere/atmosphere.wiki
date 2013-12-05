@@ -30,6 +30,9 @@ The [Apache Tuscany](http://tuscany.apache.org/) framework ships [with a binding
 The [Portal](https://github.com/flowersinthesand/portal-java) framework supports Atmosphere via the [portal-atmosphere](https://github.com/flowersinthesand/portal-java/tree/master/atmosphere) module.
 
 ## Atmosphere PlugIns 
+### SockJS
+The [SockJS Protocol](https://github.com/sockjs/sockjs-client) is supported by Atmosphere and the SockJS Javascript can be used to write async applications.
+
 ### SocketIO
 The [SocketIO Protocol](http://socket.io/) is supported by Atmosphere and the SocketIO Javascript can be used to write async application. Take a look at the [native](https://github.com/Atmosphere/atmosphere-extensions/blob/master/socketio/samples/native-socketio-chat/src/main/webapp/index.html) and [normal](https://github.com/Atmosphere/atmosphere-extensions/blob/master/socketio/samples/socketio-chat/src/main/webapp/javascript/application.js#L1) demo for a quick start!
 
