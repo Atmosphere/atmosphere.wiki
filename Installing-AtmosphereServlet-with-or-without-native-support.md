@@ -33,12 +33,12 @@ and also make sure the following dependency are present. By default they are pul
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-jbossweb</artifactId>
-            <version>2.0.1</version>
+            <version>2.0.4</version>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat</artifactId>
-            <version>2.0.1</version>
+            <version>2.0.4</version>
         </dependency>
 ```
 #### Tomcat 6
@@ -46,12 +46,12 @@ and also make sure the following dependency are present. By default they are pul
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-jbossweb</artifactId>
-            <version>2.0.1</version>
+            <version>2.0.4</version>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat7</artifactId>
-            <version>2.0.1</version>
+            <version>2.0.4</version>
         </dependency>
 ```
 #### JBossWeb
@@ -59,12 +59,12 @@ and also make sure the following dependency are present. By default they are pul
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat</artifactId>
-            <version>2.0.1</version>
+            <version>2.0.4</version>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat7</artifactId>
-            <version>2.0.1</version>
+            <version>2.0.4</version>
         </dependency>
 ```
 **Note: If you are using a framework that build on top of atmosphere-runtime, make sure the dependency is EXCLUDED from the dependency tree to avoid issue. atmosphere-runtime IS NOT NEEDED when native is used.**
