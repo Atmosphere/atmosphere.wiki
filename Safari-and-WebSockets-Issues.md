@@ -112,8 +112,30 @@ Now if you can't any of the stable WebServer, you can still use WebSockets. All 
 ```
 All you need to define, in web.xml, the version you don't want to support
 ```xml
-  <init-param>
-    <param-name>org.atmosphere.websocket.bannedVersion</param-name>
-    <param-value>-1</param-value>
-  </init-param>
+    <description>Atmosphere Chat</description>
+    <display-name>Atmosphere Chat</display-name>
+    <servlet>
+        <description>AtmosphereServlet</description>
+        <servlet-name>AtmosphereServlet</servlet-name>
+        <servlet-class>org.atmosphere.cpr.AtmosphereServlet</servlet-class>
+        <init-param>
+          <param-name>org.atmosphere.websocket.bannedVersion</param-name>
+          <param-value>-1</param-value>
+        </init-param>
+        <!-- Use it with mvn jetty:run -->
+        <load-on-startup>0</load-on-startup>
+        <async-supported>true</async-supported>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AtmosphereServlet</servlet-name>
+	<url-pattern>/*</url-pattern>
+    </servlet-mapping>
+    <filter>
+        <filter-name>WebSocket</filter-name>
+        <filter-class>org.atmosphere.websocket.WebSocketHandshakeFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>WebSocket</filter-name>
+        <servlet-name>AtmosphereServlet</servlet-name>
+    </filter-mapping>
 ```
