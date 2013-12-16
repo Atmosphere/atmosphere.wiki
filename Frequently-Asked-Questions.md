@@ -18,7 +18,7 @@
 * [Enabling WebLogic 11 and lower native asynchronous support](https://github.com/Atmosphere/atmosphere/wiki/Enabling-Native-Support-for-WebLogic-11x-and-lower)
 * [Keeping a connection active using an Heartbeat AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Keeping-a-connection-active-using-an-Heartbeat-AtmosphereInterceptor)
 * [Enabling CORS](https://github.com/Atmosphere/atmosphere/wiki/Enabling-CORS)
-* [Using RESTEasy, Wink, Restlet or CXF with Atmosphere](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-with-RestEasy,-Restlet,-CXF-or-Wink)
+* [Using Atmosphere with other Framework like RestEasy, Wink or Struts](https://github.com/Atmosphere/atmosphere/wiki/Using-Atmosphere-with-other-Framework-like-RestEasy,-Wink-or-Struts)
 * [Streaming WebSocket's text or binary](https://github.com/Atmosphere/atmosphere/wiki/Understanding-WebSocketHandler)
 * [AtmosphereHandler not being found, when using NetBeans IDE](https://github.com/Atmosphere/atmosphere/wiki/AtmosphereHandler-not-being-found,-when-using-NetBeans-IDE)
 * [Creating private channel of communication between Browsers](https://github.com/Atmosphere/atmosphere/wiki/Creating-private-channel-of-communication-between-Browsers)
