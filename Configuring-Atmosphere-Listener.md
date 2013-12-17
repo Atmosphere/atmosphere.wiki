@@ -146,7 +146,7 @@ by doing
 ### Using the @Suspend annotation or SuspendResponse
 If you are using Atmosphere's Jersey module, you can add listeners by adding them using the [@Suspend](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/annotation/Suspend.html) annotation:
 ```java
-   @Suspend(listeners="comma-separated list of classes that implement AtmosphereResourceEventListener"
+   @Suspend(listeners="comma-separated list of classes that extend WebSocketEventListenerAdapter"
 ```
 Or programmatically using the [SuspendResponse](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/SuspendResponse.html) API:
 ```java
