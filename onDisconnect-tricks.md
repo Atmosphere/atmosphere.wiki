@@ -1,4 +1,4 @@
-When the browser is closing the connection, it is possible, on the server side, to get notified and take appropriate steps. An application just have to register an [AtmosphereResourceEventListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html) or [WebSocketEventListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/websocket/WebSocketEventListenerAdapter.html ) and implement the logic inside the onDisconnect method:
+When the browser is closing the connection, it is possible, on the server side, to get notified and take appropriate steps. An application just has to register an [AtmosphereResourceEventListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html) or [WebSocketEventListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/websocket/WebSocketEventListenerAdapter.html ) and implement the logic inside the onDisconnect method:
 
 ```java
 // resource is an instance of AtmosphereResource
@@ -20,10 +20,10 @@ resource.addListener( new AtmosphereResourceEventListenerAdapter () {
 ```
 There are some restrictions for event.isCancelled():
 * If your application is using the BlockingIOCometSupport (Tomcat's 7 and less default connector), onDisconnect will not be called. You must use an NIO based connector.
-* If you are using Jetty (all version), onDisconnect will not be called when an unexpected network outage or when the browser hasn'nt send the close message.
+* If you are using Jetty (all versions), onDisconnect will not be called when there is an unexpected network outage or when the browser hasn't sent the close message.
 
 #### WIFI, Network Outage and WebSocket
-If you are using a browser running on a mobile/embedded device, e.g Chrome on iOS, if you turn off your WIFI connection (manually of it you loose it), the server won't be able to detect the disconnection. In that case, you can set the `org.atmosphere.websocket.maxIdleTime` init-param, which will close the underlying connection after the idle time expires:
+If you are using a browser running on a mobile/embedded device, e.g Chrome on iOS, if you turn off your WIFI connection (manually or if you lose it), the server won't be able to detect the disconnection. In that case, you can set the `org.atmosphere.websocket.maxIdleTime` init-param, which will close the underlying connection after the idle time expires:
 
 ```xml
         <init-param>
@@ -31,7 +31,7 @@ If you are using a browser running on a mobile/embedded device, e.g Chrome on iO
             <param-value>30000</param-value>
         </init-param>
 ```
-If you need to support other transport as well, it is recommended to the property defined below.
+If you need to support other transports as well, it is recommended to use the property defined below.
 
 #### With Atmosphere 2.1.x
 Install the [IdleResourceInterceptor]() and set the idle time using:
@@ -51,6 +51,6 @@ The workaround, for those restrictions, is to fake detection by adding, in web/a
         </init-param>
 ```
 
-That will check if an connection has been idle more than 30 seconds and close it, like the disconnect detection would have done.
+That will check if a connection has been idle more than 30 seconds and close it, like the disconnect detection would have done.
 
-If you are using Atmosphere 1.0.12 and up, see also [this page](https://github.com/Atmosphere/atmosphere/wiki/Detecting-Browser-close's-situation-when-using-long-polling)
+If you are using Atmosphere 1.0.12 and up, see [Detecting Browser close's situation when using long polling](https://github.com/Atmosphere/atmosphere/wiki/Detecting-Browser-close's-situation-when-using-long-polling)
