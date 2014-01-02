@@ -146,4 +146,4 @@ Line by line explanation:
 Note that you **don't** have to care if WebSocket is supported or not. Both client and server will negotiate the best transport (e.g fallback to long-polling) and transparently used it.
 
 ## That's all
-You can look at the entire application [here](https://github.com/Atmosphere/atmosphere/tree/master/samples/rest-chat) or download it from [here](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-rest-chat%22)
+You can look at the entire application [here](https://github.com/Atmosphere/atmosphere-samples/tree/master/samples/rest-chat) or download it from [here](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere.samples%22%20AND%20a%3A%22atmosphere-rest-chat%22)
