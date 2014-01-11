@@ -80,11 +80,11 @@ and make sure you have read the previous section if you are using Tomcat or JBos
 
 ## Quick dependency reference
 
-| | runtime | runtime native | compat jbossweb | compat tomcat | compat tomcat7 | native websocket? | native comet? |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| jetty9 | Y |N | N | N | N | Y | N |
-| tomcat8 | Y | N | N | N | N | Y | N |
-| glassfish4 | Y | N | N | N | N | Y | N |
-| tomcat7 | N | Y | Y | Y | N | N  | Y |
-| tomcat6 | N | Y | Y | N | Y | N  | Y |
-| jboss3 | N | Y | N | Y | Y | N  | Y |
+| | runtime | runtime native | compat jbossweb | compat tomcat | compat tomcat7 |
+| --- | --- | --- | --- | --- | --- |
+| jetty9 | Y |N | N | N | N |
+| tomcat8 | Y | N | N | N | N |
+| glassfish4 | Y | N | N | N | N |
+| tomcat7 | N | Y | Y | Y | N |
+| tomcat6 | N | Y | Y | N | Y |
+| jboss3 | N | Y | N | Y | Y | 
