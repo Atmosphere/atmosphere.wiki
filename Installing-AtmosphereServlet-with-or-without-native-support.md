@@ -77,3 +77,14 @@ To use native WebSocket support *with* native Comet support, you must add, in we
         </init-param>
 ``` 
 and make sure you have read the previous section if you are using Tomcat or JBossWeb.
+
+## Quick dependency reference
+
+|  | atmosphere runtime | atmosphere runtime native | atmosphere compat jbossweb | atmosphere compat tomcat | atmosphere compat tomcat7 | native websocket? | native comet? |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| jetty9 | Y |N | N | N | N | Y | N |
+| tomcat8 | Y | N | N | N | N | Y | N |
+| glassfish4 | Y | N | N | N | N | Y | N |
+| tomcat7 | N | Y | Y | Y | N | N  | Y |
+| tomcat6 | N | Y | Y | N | Y | N  | Y |
+| jboss3 | N | Y | N | Y | Y | N  | Y |
