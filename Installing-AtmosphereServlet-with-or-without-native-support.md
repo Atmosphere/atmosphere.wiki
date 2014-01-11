@@ -80,7 +80,7 @@ and make sure you have read the previous section if you are using Tomcat or JBos
 
 ## Quick dependency reference
 
-|  | atmosphere runtime | atmosphere runtime native | atmosphere compat jbossweb | atmosphere compat tomcat | atmosphere compat tomcat7 | native websocket? | native comet? |
+| | runtime | runtime native | compat jbossweb | compat tomcat | compat tomcat7 | native websocket? | native comet? |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | jetty9 | Y |N | N | N | N | Y | N |
 | tomcat8 | Y | N | N | N | N | Y | N |
