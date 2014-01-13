@@ -43,7 +43,7 @@ var request = **{options}**
 The URL to connect. URL must always starts with _http://_ or _https://_
 #### **connectTimeout** [default = -1]
 The connect timeout. If the client fail to connect, the _fallbackTransport_ will be used.
-#### **reconnectInterval** [default = 5000]
+#### **reconnectInterval** [default = 0]
 The interval before an attempt to reconnect will be made. 
 #### **timeout** [default = 300000]
 The maximum time a connection stay opened when no message (or event) are sent or received.
