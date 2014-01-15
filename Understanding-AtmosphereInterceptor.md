@@ -127,7 +127,7 @@ public class SocketIOChatAtmosphereHandler implements AtmosphereHandler {
     }
 ```
 ### AtmosphereInterceptor order invocation
-By default, an AtmosphereInterceptor is added at the end of the interceptor's list, and will be executed after the [default interceptors](https://github.com/Atmosphere/atmosphere/blob/master/modules/cpr/src/main/java/org/atmosphere/cpr/AtmosphereFramework.java#L203-L217) has been executed. If your interceptor must be execute before default, or the first after the default, all you need to do is to implements the [InvokerOrder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/InvokationOrder.html) with your AtmosphereInterceptor. InvokerOrder is defined as:
+By default, an AtmosphereInterceptor is added at the end of the interceptor's list, and will be executed after the [default interceptors](https://github.com/Atmosphere/atmosphere/blob/master/modules/cpr/src/main/java/org/atmosphere/cpr/AtmosphereFramework.java#L217-L238) has been executed. If your interceptor must be execute before default, or the first after the default, all you need to do is to implements the [InvokerOrder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/InvokationOrder.html) with your AtmosphereInterceptor. InvokerOrder is defined as:
 ```java
 public interface InvokationOrder {
 
