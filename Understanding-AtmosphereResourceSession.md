@@ -3,15 +3,15 @@ You can use an `AtmosphereResourceSession` to store serverside attributes agains
 eg:
 
 ```java
-public void setSessionValue(AtmosphereResource resource, String attributeName, Object attributeValue) {
+public void setSessionValue(AtmosphereResource resource, String name, Object value) {
    AtmosphereResourceSessionFactory factory = AtmosphereResourceSessionFactory.getDefault();
    AtmosphereResourceSession session = factory.getSession(resource);
-   session.setAttribute(attributeName, attributeValue);
+   session.setAttribute(name, value);
 }
 
-public Object getSessionValue(AtmosphereResource resource, String attributeName) {
+public Object getSessionValue(AtmosphereResource resource, String name) {
    AtmosphereResourceSessionFactory factory = AtmosphereResourceSessionFactory.getDefault();
    AtmosphereResourceSession session = factory.getSession(resource, false);
-   return session == null ? null : session.getAttribute(attributeName);
+   return session == null ? null : session.getAttribute(name);
 }
 ```
