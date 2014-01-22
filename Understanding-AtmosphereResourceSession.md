@@ -9,9 +9,13 @@ public void setSessionValue(AtmosphereResource resource, String name, Object val
    session.setAttribute(name, value);
 }
 
-public Object getSessionValue(AtmosphereResource resource, String name) {
+public <T> T getSessionValue(AtmosphereResource resource, String name, Class<T> type) {
    AtmosphereResourceSessionFactory factory = AtmosphereResourceSessionFactory.getDefault();
    AtmosphereResourceSession session = factory.getSession(resource, false);
-   return session == null ? null : session.getAttribute(name);
+   T value = null;
+   if (session != null) {
+      value = session.getAttribute(name, type);
+   }
+   return value;
 }
 ```
