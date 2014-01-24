@@ -58,7 +58,6 @@ For example, you can use the Jackson's JSON library to decode the broadcasted me
 public void authorMessage(Author message) {
     ...
 }
-
 @Message(decoders = {JacksonEncoder.class})
 public void userMessage(UserMessage message) {
     ...
