@@ -54,3 +54,4 @@
 * [Atmosphere's Shutdown Hook: Executing Tasks during undeploy](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere's-Shutdown-Hook:-Executing-Tasks-during-undeploy)
 * [WebSockets issues with Opera 12.00 and old protocol Implementation and Jetty](https://github.com/Atmosphere/atmosphere/wiki/WebSockets-issues-with-Opera-12.00-and-old-protocol-Implementation-and-Jetty)
 * [Atmosphere's Startup Hook: Executing Task after deploy](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere's-Startup-Hook:-Executing-Task-after-deploy)
+* [Atmosphere and Apache/Tomcat AJP Protocol](https://github.com/Atmosphere/atmosphere/issues/1459)
