@@ -30,3 +30,5 @@ Then it's possible to configurate client side like this:
         enableProtocol : true,
     };
 ```
+
+See [#1403](https://github.com/Atmosphere/atmosphere/issues/1403) for more information about the problem.
