@@ -16,7 +16,7 @@ and client side set:
 to make it work without the Atmosphere's protocol enabled.
 
 
-If you need the Atmosphere protocol enabled, or if you need CORS support you must also set following init-param in web.xml:
+If you need the Atmosphere protocol enabled, or if you need CORS support you must also set the following init-param in web.xml:
 ```xml
  <init-param>
   <param-name>org.atmosphere.cpr.disallowModifyQueryString</param-name>
