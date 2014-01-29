@@ -1,4 +1,4 @@
-Opera 12.00 and old WebSocket Protocol implementation has some issues with WebSockets and by default will fallback. If you need to support those with Jetty, you need to add in web.xml:
+Opera 12.00 and old WebSocket Protocol implementation has some issues with WebSockets and by default will fallback. If you need to support those with Jetty 8, you need to add in web.xml:
 ```xml
  <init-param>
   <param-name>org.atmosphere.websocket.jetty.minVersion</param-name>
@@ -14,3 +14,19 @@ and client side set:
     };
 ```
 to make it work without the Atmosphere's protocol enabled.
+
+
+If you need the Atmosphere protocol enabled, or if you need CORS support you must also set following init-param in web.xml:
+```xml
+ <init-param>
+  <param-name>org.atmosphere.cpr.disallowModifyQueryString</param-name>
+  <param-value>true</param-value>
+ </init-param>
+```
+Then it's possible to configurate client side like this:
+```js
+    var request = { url: document.location.toString() + 'chat',
+        trackMessageLength : true,
+        enableProtocol : true,
+    };
+```
