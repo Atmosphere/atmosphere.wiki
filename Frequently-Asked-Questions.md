@@ -52,6 +52,6 @@
 * [java.io.IOException: Message Buffer too small](https://github.com/Atmosphere/atmosphere/wiki/Streaming-websockets's-message-with-WebSocketStreamingProtocol)
 * [Surviving Proxy that strip WebSocket's Request Header](https://github.com/Atmosphere/atmosphere/wiki/Surviving-Proxy-that-strip-WebSocket's-Request-Header)
 * [Atmosphere's Shutdown Hook: Executing Tasks during undeploy](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere's-Shutdown-Hook:-Executing-Tasks-during-undeploy)
-* [WebSockets issues with Opera 12.00 and old protocol Implementation and Jetty](https://github.com/Atmosphere/atmosphere/wiki/WebSockets-issues-with-Opera-12.00-and-old-protocol-Implementation-and-Jetty)
+* [How to use the older WebSocket draft-00/hybi-00/hixie-76 protocol](https://github.com/Atmosphere/atmosphere/wiki/How-to-use-the-older-WebSocket-draft-00-hybi-00-hixie-76-protocol)
 * [Atmosphere's Startup Hook: Executing Task after deploy](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere's-Startup-Hook:-Executing-Task-after-deploy)
 * [Atmosphere and Apache/Tomcat AJP Protocol](https://github.com/Atmosphere/atmosphere/issues/1459)
