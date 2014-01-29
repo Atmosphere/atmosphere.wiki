@@ -9,11 +9,11 @@ If you are using Atmosphere, please help this project by adding your company to 
 
 ## <font color="green">Installing Atmosphere
 * [Terminology](https://github.com/Atmosphere/atmosphere/wiki/Terminology)
-* [Download JARS](https://github.com/Atmosphere/atmosphere/wiki/Downloading-Atmosphere-Jars)
+* [Download JARs](https://github.com/Atmosphere/atmosphere/wiki/Downloading-Atmosphere-Jars)
 * [Download atmosphere.js](https://github.com/Atmosphere/atmosphere/wiki/Downloading-atmosphere.js)
-* [Getting Started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
-* [Using Atmosphere's Annotation](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Atmosphere-Annotations-for-Building-Application)
-* [Structure of an Atmosphere Application](https://github.com/Atmosphere/atmosphere/wiki/Structure-of-an-Atmosphere's-Application)
+* [Getting started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
+* [Using Atmosphere's annotations](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Atmosphere-Annotations-for-Building-Application)
+* [Structure of an Atmosphere application](https://github.com/Atmosphere/atmosphere/wiki/Structure-of-an-Atmosphere's-Application)
 
 ## Step by Step Tutorials
 * Understanding [Atmosphere](http://async-io.org/tutorial.html) : Writing a Cloud Enabled Application.
