@@ -10,3 +10,6 @@ Some browsers implements very old WebSocket. You can force those browsers to fal
     </filter>
 ```
 Value can be -1 for very old, or specification version like 13, 10. etc.
+
+
+See also: [How to use the older WebSocket draft-00/hybi-00/hixie-76 protocol](https://github.com/Atmosphere/atmosphere/wiki/How-to-use-the-older-WebSocket-draft-00-hybi-00-hixie-76-protocol)
