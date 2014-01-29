@@ -1,34 +1,25 @@
-Opera 12.00 and old WebSocket Protocol implementation has some issues with WebSockets and by default will fallback. If you need to support those with Jetty 7/8 (Jetty 9 does NOT support older WebSocket protocol drafts), you need to add in web.xml:
+An older WebSocket Protocol implementation called draft-00, hybi-00 or hixie-76 is used by the following browsers:
+* Opera 11.00 to 12.02
+* Firefox 4 and 5
+* Safari 5.0.1 and 5.1 (including iOS 4.2 and 5)
+* Chrome 6 to 13
+
+There are some issues with it and it's in some cases disabled by default in the browser. In that case Atmosphere will automatically fall back to other transports.
+
+If you need to support draft-00/hybi-00/hixie-76 you need to use Atmosphere 2.0.5 or newer with Jetty 7 or 8 (Jetty 9 does NOT support older WebSocket protocol drafts) and add the following init-param in web.xml:
 ```xml
  <init-param>
   <param-name>org.atmosphere.websocket.jetty.minVersion</param-name>
-  <param-value>-1</param-value>
+  <param-value>0</param-value>
  </init-param>
 ```
-and client side set:
-```js
-    var request = { url: document.location.toString() + 'chat',
-        trackMessageLength : true,
-        attachHeadersAsQueryString : false,
-        enableProtocol : false,
-    };
-```
-to make it work without the Atmosphere's protocol enabled.
 
-
-If you need the Atmosphere protocol enabled, or if you need CORS support you must also set the following init-param in web.xml:
+If you need the Atmosphere protocol enabled, or if you need CORS support you must also set the following init-param in web.xml (no issues have been found, but it might cause compatibility issues):
 ```xml
  <init-param>
   <param-name>org.atmosphere.cpr.disallowModifyQueryString</param-name>
   <param-value>true</param-value>
  </init-param>
-```
-Then it's possible to configurate client side like this:
-```js
-    var request = { url: document.location.toString() + 'chat',
-        trackMessageLength : true,
-        enableProtocol : true,
-    };
 ```
 
 See [#1403](https://github.com/Atmosphere/atmosphere/issues/1403) for more information about the problem.
