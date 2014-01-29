@@ -1,4 +1,4 @@
-Opera 12.00 and old WebSocket Protocol implementation has some issues with WebSockets and by default will fallback. If you need to support those with Jetty 8, you need to add in web.xml:
+Opera 12.00 and old WebSocket Protocol implementation has some issues with WebSockets and by default will fallback. If you need to support those with Jetty 7/8 (Jetty 9 does NOT support older WebSocket protocol drafts), you need to add in web.xml:
 ```xml
  <init-param>
   <param-name>org.atmosphere.websocket.jetty.minVersion</param-name>
