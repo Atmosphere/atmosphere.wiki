@@ -1,4 +1,5 @@
 * [Enabling Native Support](https://github.com/Atmosphere/atmosphere/wiki/Installing-AtmosphereServlet-with-or-without-native-support)
+* [Forcing jsr356 WebSocket Support](https://github.com/Atmosphere/atmosphere/wiki/Forcing-jsr356-WebSocket-Support)
 * [Keeping Track of AtmosphereResource between reconnection using an AtmosphereSession](https://github.com/Atmosphere/atmosphere/wiki/Keeping-Track-of-AtmosphereResource-between-reconnection-using-an-AtmosphereSession)
 * [Migrating from 1.0.x to 2.0.x](https://github.com/Atmosphere/atmosphere/wiki/Migration-from-Atmosphere-1.0.x-to-2.0.x)
 * [Downloading SNAPSHOT](https://github.com/Atmosphere/atmosphere/wiki/Downloading-Atmosphere's-SNAPSHOT)
