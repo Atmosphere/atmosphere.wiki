@@ -2,6 +2,10 @@ By default, The Atmosphere Framework will send text message back to the client/b
 ```
 X-Atmosphere-Binary: true
 ```
+Add disable the Atmosphere Protocol if you use a Browser as client
+```
+X-atmo-protocol: false
+```
 You can also programmatically enable it by using
 ```java
 AtmosphereResource.forceBinaryWrite(true);
