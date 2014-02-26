@@ -6,6 +6,9 @@ Starting with 2.0, the only dependency an application needs, by default:
 ./WEB-INF/lib/atmosphere-runtime-2.0.0.jar         
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
 ```
+
+**Note: If you are using a framework that build on top of atmosphere-runtime, make sure the dependency is EXCLUDED from the dependency tree to avoid issue.**
+
 ## Servlet 3.0 Async API
 Starting with 2.0, the Atmosphere Framework will, by default, only support the Servlet 3.0 Async API with either JSR 356 (WebSocket API) or native WebSocket support. For jsr356 support, *only* jsr356 + Servlet 3.0 will be supported. 
 
@@ -18,6 +21,9 @@ To use Native Comet/WebSocket Support like Tomcat AIO/WebSocket, Jetty Continuat
         </init-param>
 ```
 ## Native Comet Support using Atmosphere 2.0.x
+
+**Note: atmosphere-runtime IS NOT NEEDED when atmosphere-runtime-native is used.**
+
 ### Jetty 9/Tomcat8/GlassFish4 native WebSocket API or Tomcat 6/7 and JBossWeb 3.x native Comet support
 For those server, you need use atmosphere-runtime-native jar file:
 ```xml
@@ -33,12 +39,12 @@ and also make sure the following dependency are present. By default they are pul
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-jbossweb</artifactId>
-            <version>2.0.4</version>
+            <version>2.0.1</version>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat</artifactId>
-            <version>2.0.4</version>
+            <version>2.0.1</version>
         </dependency>
 ```
 #### Tomcat 6
@@ -46,12 +52,12 @@ and also make sure the following dependency are present. By default they are pul
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-jbossweb</artifactId>
-            <version>2.0.4</version>
+            <version>2.0.1</version>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat7</artifactId>
-            <version>2.0.4</version>
+            <version>2.0.1</version>
         </dependency>
 ```
 #### JBossWeb
@@ -59,15 +65,15 @@ and also make sure the following dependency are present. By default they are pul
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat</artifactId>
-            <version>2.0.4</version>
+            <version>2.0.1</version>
         </dependency>
         <dependency>
             <groupId>org.atmosphere</groupId>
             <artifactId>atmosphere-compat-tomcat7</artifactId>
-            <version>2.0.4</version>
+            <version>2.0.1</version>
         </dependency>
 ```
-**Note: If you are using a framework that build on top of atmosphere-runtime, make sure the dependency is EXCLUDED from the dependency tree to avoid issue. atmosphere-runtime IS NOT NEEDED when native is used.**
+
 ## Native WebSocket implementation with Native Comet support
 To use native WebSocket support *with* native Comet support, you must add, in web.xml/application.xml
 ```xml
