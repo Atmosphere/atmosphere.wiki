@@ -31,7 +31,7 @@
 * [Configuring Atmosphere's Classes Creation and Injection](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere's-Classes-Creation-and-Injection)
 * [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
 * [Writing WebSocket sub protocol](https://github.com/Atmosphere/atmosphere/wiki/Writing-WebSocket-Sub-Protocol)
-* [Configuring Atmopshere for the Cloud](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-the-Cloud)
+* [Configuring Atmosphere for the Cloud](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-the-Cloud)
 * [Injecting Atmosphere's Components in Jersey](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere's-Components-in-Jersey)
 * [Sharing connection between Browser's windows and tabs](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
 * [Understanding AtmosphereResourceSession](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResourceSession)
