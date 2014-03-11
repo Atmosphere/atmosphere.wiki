@@ -1,4 +1,4 @@
-An older WebSocket Protocol implementation called draft-00, hybi-00 or hixie-76 is used by the following browsers:
+An older WebSocket Protocol implementation called draft-00, hybi-00 or hixie-76 is used by (at least) the following browsers:
 * Opera 11.00 to 12.02
 * Firefox 4 and 5
 * Safari 5.0.1 and 5.1 (including iOS 4.2 and 5)
