@@ -46,7 +46,7 @@ Line by line explanation:
 
 **Line 19** : The [@Broadcast](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/annotation/Broadcast.html) is used to tell the framework to [broadcast]() events to the set of suspended connections. The _writeEntity = false_ attribute is used here to tell the framework to not write anything back to the client, and instead let the broadcast operation to do it. The broadcast operation will be handled by a [Broadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html). 
 
-**Line 21** : The [Message](https://github.com/Atmosphere/atmosphere/blob/master/samples/rest-chat/src/main/java/org/atmosphere/samples/chat/jersey/Message.java#L18) and [Response](https://github.com/Atmosphere/atmosphere/blob/master/samples/rest-chat/src/main/java/org/atmosphere/samples/chat/jersey/Response.java#L16) are JSON representation of the bytes received and sent. Jersey will marshal and unmarshall the bytes transparently.
+**Line 21** : The [Message](https://github.com/Atmosphere/atmosphere-samples/blob/master/samples/rest-chat/src/main/java/org/atmosphere/samples/chat/jersey/Message.java) and [Response](https://github.com/Atmosphere/atmosphere-samples/blob/master/samples/rest-chat/src/main/java/org/atmosphere/samples/chat/jersey/Response.java) are JSON representation of the bytes received and sent. Jersey will marshal and unmarshall the bytes transparently.
 
 The sequence of events for the Chat application looks like
   1. The client send a GET request to the server. The request will be delivered to line 12 (@Suspend) and the connection suspended.
