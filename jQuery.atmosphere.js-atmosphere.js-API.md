@@ -106,6 +106,8 @@ When set to true, the atmosphere.js will send extra requests to handshake some d
 When enableXDR is used or when a request is made via CORS, the browser may refuse to read custom headers like the one Atmosphere is using. Set that value to false to stop reading that value. If enableProtocol is set to true, always set that value to false.
 #### **maxReconnectOnClose** [default = '5']
 The maximum reconnect after a connection is marked as 'dead'. The onError will get called after the maximum is reached.
+#### **pollingInterval** [default = '0']
+The reconnect interval when long-polling transport is used and a response received. 
 ### <font color="blue">Functions</font>
 #### **callback(AtmosphereResponse)** [default = null] 
 A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
