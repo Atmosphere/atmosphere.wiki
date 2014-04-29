@@ -25,6 +25,7 @@
 * [Using Socket.IO](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Socket.IO)
 * [Using GWT](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-GWT)
 * [Writing HTML5 Server-Sent Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Sent-Events-%28SSE%29)
+* [Using STOMP protocol](https://github.com/Atmosphere/atmosphere/wiki/Using-STOMP-protocol)
 
 ## <font color="green">Advanced Topics</font>
 * [Streaming WebSocket messages](https://github.com/Atmosphere/atmosphere/wiki/Streaming-websockets's-message-with-WebSocketStreamingProtocol)
