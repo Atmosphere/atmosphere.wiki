@@ -2,7 +2,7 @@
 
 This document shows how you can write your application with Atmosphere and its support for STOMP protocol. With this support, Atmosphere exposes an API that helps developers to implement their features efficiently with minimal line of codes.
 
-This tutorial focuses on how we can create virtual handlers mapped to differnt destinations over a single connection which is indeed mapped to only one real destination. By managing virtual destinations, Atmosphere's STOMP support provides the ability to map any method you want to expose as a service. __Only what you have to do is declaring the mapping with a simple method annotation exactly like you did it with JAX-RS.__
+This tutorial focuses on how we can create virtual handlers mapped to differnt destinations over a single connection which is indeed mapped to only one real destination. By managing virtual destinations, Atmosphere's STOMP support provides the ability to map any method you want to expose as a service. __Only thing you have to do is declare the mapping with a simple method annotation exactly like you do with JAX-RS.__
 
 ## Prerequities
 
@@ -69,7 +69,7 @@ public void baz(final AtmosphereResource r, final Broadcaster broadcaster) {
 Most of the time, you want to send complex objects to your services. This example takes advantage from the encoders and decoders provided by atmosphere:
 
 ```java
-@StompService(destination = "/using-dto)
+@StompService(destination = "/using-dto")
 @Message(encoders = { BusinessDtoEncoder.class }, decoders = {BusinessDtoDecoder.class })
 public BusinessDto dto(final BusinessDto dto) {
     return dto;
