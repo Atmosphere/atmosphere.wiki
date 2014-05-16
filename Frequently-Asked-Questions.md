@@ -56,3 +56,4 @@
 * [How to use the older WebSocket draft-00/hybi-00/hixie-76 protocol](https://github.com/Atmosphere/atmosphere/wiki/How-to-use-the-older-WebSocket-draft-00-hybi-00-hixie-76-protocol)
 * [Atmosphere's Startup Hook: Executing Task after deploy](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere's-Startup-Hook:-Executing-Task-after-deploy)
 * [Atmosphere and Apache/Tomcat AJP Protocol](https://github.com/Atmosphere/atmosphere/issues/1459)
+* [Enabling WebSocket Support in JBoss EAP 6.2 and up](https://github.com/Atmosphere/atmosphere/wiki/Enabling-WebSocket-Support-in-JBoss-EAP-6.2-and-up)
