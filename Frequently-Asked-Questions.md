@@ -57,3 +57,4 @@
 * [Atmosphere's Startup Hook: Executing Task after deploy](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere's-Startup-Hook:-Executing-Task-after-deploy)
 * [Atmosphere and Apache/Tomcat AJP Protocol](https://github.com/Atmosphere/atmosphere/issues/1459)
 * [Enabling WebSocket Support in JBoss EAP 6.2 and up](https://github.com/Atmosphere/atmosphere/wiki/Enabling-WebSocket-Support-in-JBoss-EAP-6.2-and-up)
+* [Using Spring Request Scoped Beans in Atmosphere Requests](https://github.com/Atmosphere/atmosphere/wiki/Using-Spring-Request-Scoped-Beans-in-Atmosphere-Requests)
