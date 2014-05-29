@@ -78,6 +78,17 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
     </tr>
     <tr>
+        <td>Jetty</td>
+        <td>9.x</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
         <td>GlassFish</td>
         <td>2.x</td>
         <td>X</td>
@@ -102,6 +113,17 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
     <tr>
         <td>GlassFish</td>
         <td>3.1.2</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>GlassFish</td>
+        <td>4.x</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -155,6 +177,17 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
     </tr>
     <tr>
+        <td>Tomcat</td>
+        <td>8.x</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
         <td>JBoss</td>
         <td>5.x</td>
         <td> </td>
@@ -188,6 +221,39 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
     </tr>
     <tr>
+        <td>JBoss</td>
+        <td>7.2+</td>
+        <td>X</td>
+        <td>X</td>
+        <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>JBoss EAP</td>
+        <td>6.2+</td>
+        <td>X</td>
+        <td>X</td>
+        <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Wildfly</td>
+        <td>8.x</td>
+        <td>X</td>
+        <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
         <td>WebLogic</td>
         <td>10.x</td>
         <td>X</td>
@@ -204,6 +270,17 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
         <td>X</td>
         <td> </td>
         <td> </td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>WebLogic</td>
+        <td>12.x</td>
+        <td>X</td>
+        <td> </td>
+        <td>X</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
