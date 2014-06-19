@@ -10,7 +10,7 @@ If you need to support draft-00/hybi-00/hixie-76 you need to use Atmosphere 2.0.
 ```xml
  <init-param>
   <param-name>org.atmosphere.websocket.jetty.minVersion</param-name>
-  <param-value>0</param-value>
+  <param-value>-1</param-value>
  </init-param>
 ```
 
