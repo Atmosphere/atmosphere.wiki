@@ -10,3 +10,25 @@ Key parameters should be kept in mind when configuring atmosphere with [xml](htt
 - [Install broadcast cache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html#BROADCASTER_CACHE): you can install manually any broadcaster cache by specifying the class name.
 - [Install broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html#BROADCASTER_CLASS): you can install manually any broadcaster by specifying the class name.
 - [Install broadcaster factory](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html#BROADCASTER_FACTORY): you can install manually any broadcaster factory by specifying the class name.
+
+### Managed service
+
+In addition to XML configuration, most of key settings are direclty availale through [@ManagedService annotation](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html) when you use it.
+
+### Meta services (since 2.2)
+
+Since 2.2 you can add a file named <b>META-INF/services/org.atmosphere.cpr.AtmosphereFramework</b> available inside the classpath.
+
+You can specificy two blocks:
+- an install block which enumerates any service to install
+- an exclude block which enumerates any default service to not install
+
+Sample:
+```
+INSTALL
+com.myapp.MyInterceptor
+org.atmosphere.interceptor.AtmosphereResourceLifecycleInterceptor
+EXCLUDE
+org.atmosphere.interceptor.HeartbeatInterceptor
+```
+<b>Caution:</b> be sure to not add to your classpath a jar that already includes a meta service file. Currently, only STOMP extension uses this feature. If you don't use STOMP, then you can use this alternative to configure atmosphere.
