@@ -57,6 +57,9 @@ The atmosphere-jgroups plugin allows the use of [JGroups](http://www.jgroups.org
 ### JMS
 The atmosphere-jms plugin allows the use of [JMS](http://en.wikipedia.org/wiki/Java_Message_Service) protocol to distribute Atmosphere's Broadcast into the cloud. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/pom.xml) or [download](http://search.maven.org/#search|gav|1|g%3A%22org.atmosphere%22%20AND%20a%3A%22atmosphere-jms%22) [Modify jQuery PubSub](http://search.maven.org/#search|ga|1|atmosphere%20pubsub)
 
+### RMI
+The atmosphere-rmi plugin allows the use of the good old RMI protocol to distribute Atmosphere's Broadcast between JVM instances over the network. The easiest way to get started with that module is to look at our [sample](https://github.com/Atmosphere/atmosphere-samples/tree/master/extensions-samples/rmi).
+
 ### XMPP
 The atmosphere-xmpp plugin allows the use of the [XMPP](http://en.wikipedia.org/wiki/Java_Message_Service) protocol to distribute Atmosphere's Broadcast into the cloud. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/pom.xml) or [download](http://search.maven.org/#search|ga|1|atmosphere%20xmpp) [Modify jQuery PubSub](http://search.maven.org/#search|ga|1|atmosphere%20pubsub)
 
