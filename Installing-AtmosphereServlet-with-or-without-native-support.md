@@ -91,6 +91,22 @@ To use native WebSocket support *with* native Comet support, you must add, in we
 ``` 
 and make sure you have read the previous section if you are using Tomcat or JBossWeb.
 
+## META-INF/context.xml
+Make sure this file is present, and if not, please make sure you exclude the server's jar from being pulled. For example, with Tomcat 7
+```xml
+         <dependency>
+            <groupId>org.atmosphere</groupId>
+            <artifactId>atmosphere-runtime-native</artifactId>
+            <version>2.0.0.x</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.atmosphere</groupId>
+                    <artifactId>atmosphere-compat-tomcat7</artifactId>
+                </exclusion>
+            </exclusions>
+         </dependency>  
+```
+
 ## Quick dependency reference
 
 | | [runtime][] | [runtime native][] | [compat jbossweb][] | [compat tomcat][] | [compat tomcat7][] |
