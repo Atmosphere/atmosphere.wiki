@@ -9,6 +9,13 @@ Starting with 2.0, the only dependency an application needs, by default:
 
 **Note: If you are using a framework that build on top of atmosphere-runtime, make sure the dependency is EXCLUDED from the dependency tree to avoid issue.**
 
+if you see this message, you may want to install the native package
+```java
+Caused by: java.lang.IllegalStateException: JBoss[Tomcat] failed to detect this is a Comet application because the APR Connector is not enabled. 
+Make sure atmosphere-compat-jboss|tomcat.jar is not under your WEB-INF/lib and You must use the atmosphere-native-runtime dependency in order to use native Comet Support
+there is no context.xml under WEB-INF
+```
+
 ## Servlet 3.0 Async API
 Starting with 2.0, the Atmosphere Framework will, by default, only support the Servlet 3.0 Async API with either JSR 356 (WebSocket API) or native WebSocket support. For jsr356 support, *only* jsr356 + Servlet 3.0 will be supported. 
 
