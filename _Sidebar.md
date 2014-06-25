@@ -36,6 +36,7 @@
 * [Injecting Atmosphere's Components in Jersey](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere's-Components-in-Jersey)
 * [Sharing connection between Browser's windows and tabs](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
 * [Understanding AtmosphereResourceSession](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResourceSession)
+* [Manage installed services](https://github.com/Atmosphere/atmosphere/wiki/Manage-Installed-Services)
 
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
