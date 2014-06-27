@@ -13,7 +13,16 @@ Just edit `conf/tomee.xml` and add
                 ResourceAdapter = MyJmsResourceAdapter
         </Resource>
 ```
-### Add to your web.xml or atmosphere.xml an init-param
+### Application Configuration
+First, add in `pom.xml`
+```xml
+        <dependency>
+            <groupId>org.atmosphere</groupId>
+            <artifactId>atmosphere-jms</artifactId>
+            <version>2.X</version>
+        </dependency>
+```
+Next in `web.xml` or `atmosphere.xml`
 ```xml
         <init-param>
             <param-name>org.atmosphere.plugin.jms.JMSBroadcaster.JNDINamespace</param-name>
