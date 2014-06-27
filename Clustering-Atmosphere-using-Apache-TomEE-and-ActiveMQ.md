@@ -29,7 +29,7 @@ Next in `web.xml` or `atmosphere.xml`
             <param-value>java:comp/env/jms/</param-value>
         </init-param>  
 ```
-And finally, add in web.xml
+And finally, add in `web.xml`
 ```xml
     <resource-ref>
         <res-ref-name>jms/atmosphereFactory</res-ref-name>
