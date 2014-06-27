@@ -1,4 +1,4 @@
-Clustering Atmosphere using Apache TomEE and ActiveMQ. First, just install [Apache TomEE](http://tomee.apache.org/apache-tomee.html), which, fortunalty for us, comes with ActiveMQ!. 
+Clustering Atmosphere using Apache TomEE and ActiveMQ is ssssimple. First, just install [Apache TomEE](http://tomee.apache.org/apache-tomee.html), which, fortunalty for us, comes with ActiveMQ!. 
 
 ### Configure TomEE
 Just edit `conf/tomee.xml` and add
@@ -13,7 +13,7 @@ Just edit `conf/tomee.xml` and add
                 ResourceAdapter = MyJmsResourceAdapter
         </Resource>
 ```
-### Application Configuration
+### Atmosphere's Application Configuration
 First, add in `pom.xml`
 ```xml
         <dependency>
@@ -29,7 +29,7 @@ Next in `web.xml` or `atmosphere.xml`
             <param-value>java:comp/env/jms/</param-value>
         </init-param>  
 ```
-And finally, add 
+And finally, add in web.xml
 ```xml
     <resource-ref>
         <res-ref-name>jms/atmosphereFactory</res-ref-name>
