@@ -43,7 +43,7 @@ The atmosphere-gwt plugin add Atmosphere support to GWT. The easiest way to get 
 The atmosphere-spring plugin adds Atmosphere Support to [Spring](http://www.springsource.org/). The easiest way to get started with that module is to look at out samples [browse](https://github.com/Atmosphere/atmosphere-samples/tree/master/extensions-samples/spring) or [download](http://search.maven.org/#search|ga|1|atmosphere%20spring). There are also many other ways (just Google Atmosphere + Spring)
 
 ### Guice
-The atmosphere-guice plugin allows the use of Google [Guice](http://code.google.com/p/google-guice/) with Atmosphere. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/tree/master/samples/chat-guice/src/main/java/org/atmosphere/samples/guice) or [download](http://search.maven.org/#search|ga|1|atmosphere%20guice)
+The atmosphere-guice plugin allows the use of Google [Guice](http://code.google.com/p/google-guice/) with Atmosphere. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere-samples/tree/master/extensions-samples/guice/chat-guice) or [download](http://search.maven.org/#search|ga|1|atmosphere%20guice)
 
 ### Redis
 The atmosphere-redis plugin allows the use of [Redis](http://redis.io/) to distribute [Atmosphere's Broadcast events](http://jfarcand.wordpress.com/tag/atmosphere-comet-websocket-redis-jqeury-pubsub/) into the cloud. The easiest way to get started with that module is to look at our samples [browse](https://github.com/Atmosphere/atmosphere/blob/master/samples/jquery-pubsub/pom.xml) or [download](http://search.maven.org/#search|ga|1|atmosphere%20redis)
