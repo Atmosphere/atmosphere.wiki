@@ -29,7 +29,7 @@ To use Native Comet/WebSocket Support like Tomcat AIO/WebSocket, Jetty Continuat
 ```
 ## Native Comet Support using Atmosphere 2.0.x
 
-**Note: atmosphere-runtime IS NOT NEEDED when atmosphere-runtime-native is used.**
+**Note: atmosphere-runtime IS NOT NEEDED AND MUST BE EXCLUDED when atmosphere-runtime-native is used.**
 
 ### Jetty 9/Tomcat8/GlassFish4 native WebSocket API or Tomcat 6/7 and JBossWeb 3.x native Comet support
 For those server, you need use atmosphere-runtime-native jar file:
@@ -91,7 +91,7 @@ To use native WebSocket support *with* native Comet support, you must add, in we
 ``` 
 and make sure you have read the previous section if you are using Tomcat or JBossWeb.
 
-## WEB-INF/context.xml and META-INF/context.xml
+## WEB-INF/context.xml (Tomcat) and META-INF/context.xml (JBoss)
 Make sure the `context.xml` is present
 ```xml
 <Context>
