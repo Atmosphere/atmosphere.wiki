@@ -91,8 +91,14 @@ To use native WebSocket support *with* native Comet support, you must add, in we
 ``` 
 and make sure you have read the previous section if you are using Tomcat or JBossWeb.
 
-## META-INF/context.xml
-Make sure this file is present, and if not, please make sure you exclude the server's jar from being pulled. For example, with Tomcat 7
+## WEB-INF/context.xml and META-INF/context.xml
+Make sure the `context.xml` is present
+```xml
+<Context>
+    <Loader delegate="true"/>
+</Context>
+```
+and if not, please make sure you exclude the server's jar from being pulled. For example, with Tomcat 7
 ```xml
          <dependency>
             <groupId>org.atmosphere</groupId>
