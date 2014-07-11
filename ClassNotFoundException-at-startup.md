@@ -29,7 +29,7 @@ java.lang.ClassNotFoundException: org.eclipse.jetty.websocket.WebSocketFactory$A
 it means the Atmosphere Framework detected the wrong WebServer on which it is running. This usually happens because you have wrong dependencies bundled with your application. As an example, if your application contains, under WEB-INF/lib, jetty-server.jar and you deploy your war in Tomcat, the above exception might be thrown. The solution is to remove the Jetty related jars and redeploy. If you really need those classes, you can force Atmosphere to a specific WebServer by adding the following in your web/application.xml:
 ```xml
         <init-param>
-            <param-name>org.atmosphere.cpr.CometSupport</param-name>
+            <param-name>org.atmosphere.cpr.asyncSupport</param-name>
             <param-value>..VALUE...</param-value>
         </init-param>
 ```
