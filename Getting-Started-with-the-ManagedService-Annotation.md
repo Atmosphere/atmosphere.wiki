@@ -22,7 +22,6 @@ When using the @ManagedService annotation, it is recommended to use the followin
 
 #### @Ready
 The [Ready](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Ready.html) will be invoked when the underlying connection is ready to be used, e.g for write operations. The annotation's attributes available are:
-* `value`: The returned value of the an annotated method can be dispatched to the [resource itself](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Ready.DELIVER_TO.html#RESOURCE), to [all the broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Ready.DELIVER_TO.html#BROADCASTER) associated with that resource, or to [all created Broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Ready.DELIVER_TO.html#ALL). Default is RESOURCE. 
 * `encoders`: A list of [Encoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Encoder.html) that will be used to encode the returned value of the method. Default is empty (no encoder). 
 
 Annotated method needs to take the form of
@@ -64,6 +63,26 @@ public void userMessage(UserMessage message) {
 }
 ```
 Decoder can be chained, e.g the returned value of an Decoder can be used as an input for the next defined Decoder. You can annotate several methods with the Message annotation.
+
+#### @DeliverTo
+
+Any @Ready or @Message method can indicate to Atmosphere how the returned value should be dispatched with @DeliverTo annotation:
+
+```java
+@Ready
+@DeliverTo(DeliverTo.DELIVER_TO.BROADCASTER) // default is resource
+public String ready() {
+    ...
+}
+
+@Message
+@DeliverTo(DeliverTo.DELIVER_TO.RESOURCE) // default is broadcaster
+public String message() {
+    ...
+}
+```
+
+The returned value of the an annotated method can be dispatched to the [resource itself](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/DeliverTo.DELIVER_TO.html#RESOURCE) (default for @Ready), to [all the broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/DeliverTo.DELIVER_TO.html#BROADCASTER) associated with that resource (default for @Message), or to [all created Broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/DeliverTo.DELIVER_TO.html#ALL). 
 
 #### @Disconnect
 The [Disconnect](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html) will be invoked when the client disconnect, e.g close the connection, when a network outage happens or when a proxy close the connection. Annotated method needs to take the form of:
