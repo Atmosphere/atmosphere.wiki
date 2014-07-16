@@ -1,0 +1,1 @@
+All configuration parameters are defined [here](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html). Just define them in your web/application.xml init-param.
