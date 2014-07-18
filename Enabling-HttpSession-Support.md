@@ -1,4 +1,5 @@
-By default, the Atmosphere Framework doesn't create sessions and isn't using them. If your application uses HttpSession, you need to tell Atmosphere to track the session as well by enabling it, in web/application.xml:
+By default, the Atmosphere Framework doesn't create sessions and isn't using them. If your application uses `HttpSession`, you need to tell Atmosphere to track the session as well by enabling it, in `web.xml` / `application.xml`:
+
 ```xml
 <listener>
     <listener-class>org.atmosphere.cpr.SessionSupport</listener-class>
