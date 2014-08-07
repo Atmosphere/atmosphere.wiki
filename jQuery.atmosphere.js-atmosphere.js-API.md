@@ -5,7 +5,7 @@ The `jQuery/atmosphere.js` client supports many features. This document describe
 3. Received Events
 4. Publish Messages
 
-As simple as (use $.atmosphere with if you are using jQuery)
+As simple as (use $.atmosphere if you are using jQuery)
 ```js
 var socket = atmosphere;
 var request = new atmosphere.AtmosphereRequest();
