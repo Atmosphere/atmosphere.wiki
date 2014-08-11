@@ -60,4 +60,4 @@
 * [Enabling WebSocket Support in JBoss EAP 6.2 and up](https://github.com/Atmosphere/atmosphere/wiki/Enabling-WebSocket-Support-in-JBoss-EAP-6.2-and-up)
 * [Using Spring Request Scoped Beans in Atmosphere Requests](https://github.com/Atmosphere/atmosphere/wiki/Using-Spring-Request-Scoped-Beans-in-Atmosphere-Requests)
 * [java.lang.IllegalStateException: JBoss[Tomcat] failed to detect...](https://github.com/Atmosphere/atmosphere/wiki/Caused-by:-java.lang.IllegalStateException:-JBoss%5BTomcat%5D-failed-to-detect)
-* [https://github.com/Atmosphere/atmosphere/wiki/Clustering-Atmosphere-using-Apache-TomEE-and-ActiveMQ](https://github.com/Atmosphere/atmosphere/wiki/Clustering-Atmosphere-using-Apache-TomEE-and-ActiveMQ)
+* [Clustering Atmosphere using Apache TomEE and ActiveMQ](https://github.com/Atmosphere/atmosphere/wiki/Clustering-Atmosphere-using-Apache-TomEE-and-ActiveMQ)
