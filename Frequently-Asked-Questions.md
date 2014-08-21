@@ -61,3 +61,4 @@
 * [Using Spring Request Scoped Beans in Atmosphere Requests](https://github.com/Atmosphere/atmosphere/wiki/Using-Spring-Request-Scoped-Beans-in-Atmosphere-Requests)
 * [java.lang.IllegalStateException: JBoss[Tomcat] failed to detect...](https://github.com/Atmosphere/atmosphere/wiki/Caused-by:-java.lang.IllegalStateException:-JBoss%5BTomcat%5D-failed-to-detect)
 * [Clustering Atmosphere using Apache TomEE and ActiveMQ](https://github.com/Atmosphere/atmosphere/wiki/Clustering-Atmosphere-using-Apache-TomEE-and-ActiveMQ)
+* [Getting BroadcasterFactory and AtmosphereResourceFactory with 2.2 and newer](Getting-BroadcasterFactory-and-AtmosphereResourceFactory-with-2.2-and-newer)
