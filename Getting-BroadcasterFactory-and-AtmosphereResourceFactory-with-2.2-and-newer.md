@@ -2,6 +2,20 @@ With the release of Atmosphere 2.2.0, the static getters `BroadcasterFactory.get
 
 `AtmosphereFramework` itself is available from eg. `AtmosphereServlet`.
 
+## atmosphere-jersey
+If you're using the atmosphere-jersey extension, you can have jersey inject `BroadcasterFactory` with a context parameter:
+```java
+@Path("/endpoint")
+public class AtmosphereEndpoint {
+
+    @Suspend
+    @GET
+    public String suspend(@Context BroadcasterFactory broadcasterFactory) {
+        return "SUSPEND";
+    }
+}
+```
+
 ## atmosphere-guice 
 
 If you're using the atmosphere-guice extension, you can add the following `Provider` to a Guice Module:
