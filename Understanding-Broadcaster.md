@@ -24,10 +24,10 @@ You can associate an AtmosphereResource to several Broadcasters by doing
 ```java
  broadcaster.addAtmosphereResource(atmosphereResource);
 ```
-As an example, implementing a Twitter like application using the Atmosphere Framework would consist of creating one Broadcaster per Twitter account:
+As an example, implementing a Twitter like application using the Atmosphere Framework would consist of creating one Broadcaster per Twitter account (check [this page](Getting-BroadcasterFactory-and-AtmosphereResourceFactory-with-2.2-and-newer) for information on how to retrieve a BroadcasterFactory instance):
 ```java
- Broadcaster b = BroadcasterFactory.getDefault().get("jfarcand");
- Broadcaster b2 = BroadcasterFactory.getDefault().get("atmo_framework");
+ Broadcaster b = broadcasterFactory.get("jfarcand");
+ Broadcaster b2 = broadcasterFactory.get("atmo_framework");
 ```
 If user 'jfarcand" wants to be notified when 'atmo_framework' publish a tweet, you just associate the AtmosphereResource representing 'jfarcand' to the 'atmo_framework' Broadcaster:
 ```java
