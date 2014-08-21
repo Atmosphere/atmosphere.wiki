@@ -1,15 +1,15 @@
-The easiest way to create Atmosphere's application is by using the [ManagedService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html) annotation. This annotation makes it easy to build application with Atmosphere without the need to interact with Atmosphere's more sophisticated API. For example, if you are familiar with [AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereHandler) and how an [AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource) life cycle must be handled, this annotation will transparently handle it. The annotation also install the best [BroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html) and several [AtmosphereInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html), significantly reducing the number of code required to build a powerful real time application. 
+The easiest way to create an Atmosphere application is by using the [ManagedService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html) annotation. This annotation makes it easy to build applications with Atmosphere without the need to interact with Atmosphere's more sophisticated APIs. For example, if you are familiar with [AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereHandler) and how an [AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource) life cycle must be handled, this annotation will transparently handle it. The annotation also installs the best [BroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html) and several [AtmosphereInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html)s, significantly reducing the amount of code required to build a powerful real time application. 
 
-For example, Atmosphere ships with an extremely simple [Chat application](https://github.com/Atmosphere/atmosphere-samples/blob/master/samples/chat-multiroom/src/main/java/org/atmosphere/samples/chat/ChatRoom.java), which support multi room, all transports transparently, message caching, etc. All of this in less than 100 lines! It is strongly recommended to look at the [Chat](https://github.com/Atmosphere/atmosphere-samples/tree/master/samples/chat) and [MultiChat](https://github.com/Atmosphere/atmosphere-samples/tree/master/samples/chat-multiroom) sample after reading this introduction to see how simple it is to build an application with Atmosphere.
+For example, Atmosphere ships with an extremely simple [Chat application](https://github.com/Atmosphere/atmosphere-samples/blob/master/samples/chat-multiroom/src/main/java/org/atmosphere/samples/chat/ChatRoom.java), which supports multi room, all transports transparently, message caching, etc. All of this in less than 100 lines! It is strongly recommended to take a look at the [Chat](https://github.com/Atmosphere/atmosphere-samples/tree/master/samples/chat) and [MultiChat](https://github.com/Atmosphere/atmosphere-samples/tree/master/samples/chat-multiroom) sample after reading this introduction to see how simple it is to build an application with Atmosphere.
 
 ### @ManagedService
 The annotation's attributes available are
-* `path`: The path to the resource. The default is "/" so if your have mapped the AtmosphereServlet to '/*', all request will be delivered to your annotated class. You can also [customize the path](https://github.com/Atmosphere/atmosphere/wiki/Using-URI-path-templates-with-annotated-classes). _The path value will be used to associate the AtmosphereResource with a Broadcaster, and the Broadcater's [getID()](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html#getID()) will be the path value_. 
-* `listeners`: Add one or several [AtmosphereResourceEventListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html). Usefull if your application needs to execute some actions based on the AtmosphereResource's life cycle.
+* `path`: The path to the resource. The default is "/", so if your have mapped the AtmosphereServlet to '/*', all request will be delivered to your annotated class. You can also [customize the path](https://github.com/Atmosphere/atmosphere/wiki/Using-URI-path-templates-with-annotated-classes). _The path value will be used to associate the AtmosphereResource with a Broadcaster, and the Broadcater's [getID()](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/Broadcaster.html#getID()) will be the path value_. 
+* `listeners`: Add one or several [AtmosphereResourceEventListener](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html)s. Useful if your application needs to execute some actions based on the AtmosphereResource's life cycle.
 * `broadcaster`: The [Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) to use for every request. The default is the [DefaultBroadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/DefaultBroadcaster.html)
-* `interceptors`: The list of [AtmosphereInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html). By default, [AtmosphereResourceLifecycleInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/AtmosphereResourceLifecycleInterceptor.html), [TrackMessageSizeInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/client/TrackMessageSizeInterceptor.html), [HeartbeatInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/HeartbeatInterceptor.html), [SuspendTrackerInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/SuspendTrackerInterceptor.html) and [AnnotationServiceInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/AnnotationServiceInterceptor.html) are installed.
-* `atmosphereConfig`: Configure some [ApplicationConfig](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html) properties. Those properties can be used to configure the Atmosphere's runtime. Default is empty.
-* `broadcasterCache`: Install a [BroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html) to repent loosing messages when a network outage happens.. Default is [UUIDBroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cache/UUIDBroadcasterCache.html)
+* `interceptors`: The list of [AtmosphereInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereInterceptor.html)s. By default, [AtmosphereResourceLifecycleInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/AtmosphereResourceLifecycleInterceptor.html), [TrackMessageSizeInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/client/TrackMessageSizeInterceptor.html), [HeartbeatInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/HeartbeatInterceptor.html), [SuspendTrackerInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/interceptor/SuspendTrackerInterceptor.html) and [AnnotationServiceInterceptor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/AnnotationServiceInterceptor.html) are installed.
+* `atmosphereConfig`: Configure [ApplicationConfig](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html) properties. Those properties can be used to configure the Atmosphere's runtime. Default is empty.
+* `broadcasterCache`: Install a [BroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterCache.html) to avoid losing messages when a network outage happens. Default is [UUIDBroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cache/UUIDBroadcasterCache.html)
 * `broadcastFilters`: Install [BroadcastFilter](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) for manipulating messages before they get delivered to the client. Default is empty.
 
 ### Class Scope Annotations available
@@ -40,7 +40,7 @@ When the `onReady` annotation gets invoked, the returned value will be processed
 
 #### Message
 The [Message](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Message.html) will be invoked when a message is ready to be delived, e.g as a result of a [Broadcaster#broadcast](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) operation. The annotation's attributes available are:
-* `encoders': A list of [Encoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Encoder.html) that will be used to encode the annotated method return's value. The returned value of an annotated Message's method will be broadcasted to all resource associated with the Broadcaster associated with this annotated classes.For example, you can use the Jackson's JSON library to encode the returned value into a String or Bytes or any Object:
+* `encoders': A list of [Encoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Encoder.html) that will be used to encode the annotated method return's value. The returned value of an annotated Message's method will be broadcasted to all resources associated with the Broadcaster associated with this annotated classes. For example, you can use the Jackson JSON library to encode the returned value into a String or Bytes or any Object:
 ```java
 @Message(encoders = {AuthorMessageToBytesEncoder.class}, decoders = {JacksonEncoder.class})
 public AuthorMessage authorMessage(Author message) {
@@ -48,10 +48,10 @@ public AuthorMessage authorMessage(Author message) {
     return new AuthorMessage(...);
 }
 ```
-Encoder can be chained, e.g the returned value of an Encoder can be used as an input for the next defined Encoder.
+Encoders can be chained, e.g the returned value of an Encoder can be used as an input for the next defined Encoder.
 
 * `decoders': A list of [Decoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Decoder.html) used to decode a broadcasted messages into an object matching the method's signature. 
-For example, you can use the Jackson's JSON library to decode the broadcasted message:
+For example, you can use the Jackson JSON library to decode the broadcasted message:
 ```java
 @Message(decoders = {JacksonEncoder.class})
 public void authorMessage(Author message) {
@@ -62,7 +62,7 @@ public void userMessage(UserMessage message) {
     ...
 }
 ```
-Decoder can be chained, e.g the returned value of an Decoder can be used as an input for the next defined Decoder. You can annotate several methods with the Message annotation.
+Decoders can be chained, e.g the returned value of an Decoder can be used as an input for the next defined Decoder. You can annotate several methods with the Message annotation.
 
 #### @DeliverTo
 
@@ -82,10 +82,10 @@ public String message() {
 }
 ```
 
-The returned value of the an annotated method can be dispatched to the [resource itself](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/DeliverTo.DELIVER_TO.html#RESOURCE) (default for @Ready), to [all the broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/DeliverTo.DELIVER_TO.html#BROADCASTER) associated with that resource (default for @Message), or to [all created Broadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/DeliverTo.DELIVER_TO.html#ALL). 
+The returned value of the an annotated method can be dispatched to the [resource itself](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/DeliverTo.DELIVER_TO.html#RESOURCE) (default for @Ready), to [all the broadcasters](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/DeliverTo.DELIVER_TO.html#BROADCASTER) associated with that resource (default for @Message), or to [all created Broadcasters](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/DeliverTo.DELIVER_TO.html#ALL). 
 
 #### @Disconnect
-The [Disconnect](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html) will be invoked when the client disconnect, e.g close the connection, when a network outage happens or when a proxy close the connection. Annotated method needs to take the form of:
+The [Disconnect](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html) will be invoked when the client disconnects, e.g close the connection, when a network outage happens or when a proxy closes the connection. Annotated method needs to take the form of:
 ```java
 @Disconnect
 public void disconnected(AtmosphereResourceEvent r) {...}
@@ -93,7 +93,7 @@ public void disconnected(AtmosphereResourceEvent r) {...}
 You can only annotate a single method with this annotation.
 
 #### @Resume
-The [Resume](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html) will be invoked when the connection is resumed. This principally happens with the long-polling connection. Annotated method needs to take the form of:
+The [Resume](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Resume.html) will be invoked when the connection is resumed. This principally happens with the long-polling transport. Annotated method needs to take the form of:
 ```java
 @Resume
 public void onResume(AtmosphereResourceEvent r) {...}
