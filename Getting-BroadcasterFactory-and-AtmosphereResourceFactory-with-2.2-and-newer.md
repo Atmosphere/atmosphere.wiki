@@ -7,13 +7,11 @@ With the release of Atmosphere 2.2.0, the static getters `BroadcasterFactory.get
 If you're using the atmosphere-guice extension, you can add the following `Provider` to a Guice Module:
 ```java
 @Provides
-@Singleton
 BroadcasterFactory provideBroadcasterFactory(AtmosphereGuiceServlet atmosphereGuiceServlet) {
     return atmosphereGuiceServlet.framework().getBroadcasterFactory();
 }
 
 @Provides
-@Singleton
 AtmosphereResourceFactory provideAtmosphereResourceFactory(AtmosphereGuiceServlet atmosphereGuiceServlet) {
     return atmosphereGuiceServlet.framework().atmosphereFactory();
 }
