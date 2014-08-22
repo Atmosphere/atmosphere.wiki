@@ -1,8 +1,38 @@
 With the release of Atmosphere 2.2.0, the static getters `BroadcasterFactory.getDefault()` and `AtmosphereResourceFactory.getDefault()` have been deprecated. From now on you should get `BroadcasterFactory` and `AtmosphereResourceFactory` instances from an `AtmosphereFramework` instance instead.
 
-`AtmosphereFramework` itself is available from eg. `AtmosphereServlet`.
+How to retrieve `AtmosphereFramework` depends on the underlying server or framework.
 
-## atmosphere-jersey
+## Servlet
+If you've installed AtmosphereServlet by dynamic registration supported in Servlet 3, you can get `AtmosphereFramework` easily from `AtmosphereServlet`.
+
+```java
+AtmosphereServlet servlet = servletContext.createServlet(AtmosphereServlet.class);
+AtmosphereFramework framework = servlet.framework();
+
+ServletRegistration.Dynamic reg = servletContext.addServlet("AtmosphereServlet", servlet);
+reg.setAsyncSupported(true);
+
+BroadcasterFactory broadcasterFactory = framework().getBroadcasterFactory();
+AtmosphereResourceFactory atmosphereResourceFactory = framework().atmosphereFactory();
+```
+
+`AtmosphereFramework` is also stored as an application scoped attribute under the name of AtmosphereServlet's servlet name. This way is useful when using web.xml.
+
+```xml
+<servlet>
+    <servlet-name>AtmosphereServlet</servlet-name>
+    <servlet-class>org.atmosphere.cpr.AtmosphereServlet</servlet-class>
+    <async-supported>true</async-supported>
+</servlet>
+```
+
+```java
+AtmosphereFramework framework = (AtmosphereFramework) servletContext.getAttribute("AtmosphereServlet");
+BroadcasterFactory broadcasterFactory = framework().getBroadcasterFactory();
+AtmosphereResourceFactory atmosphereResourceFactory = framework().atmosphereFactory();
+```
+
+## Jersey
 If you're using the atmosphere-jersey extension, you can have jersey inject `BroadcasterFactory` with a context parameter:
 ```java
 @Path("/endpoint")
@@ -16,9 +46,9 @@ public class AtmosphereEndpoint {
 }
 ```
 
-## atmosphere-guice 
-
+## Guice
 If you're using the atmosphere-guice extension, you can add the following `Provider` to a Guice Module:
+
 ```java
 @Provides
 BroadcasterFactory provideBroadcasterFactory(AtmosphereGuiceServlet atmosphereGuiceServlet) {
@@ -32,6 +62,7 @@ AtmosphereResourceFactory provideAtmosphereResourceFactory(AtmosphereGuiceServle
 ```
 
 After that it's possible to inject `BroadcasterFactory` and `AtmosphereResourceFactory` in any class created by Guice:
+
 ```java
 public class Sample {
     @Inject
@@ -47,4 +78,32 @@ public class Sample {
         return atmosphereResourceFactory.find(id);
     }
 }
+```
+
+## Vert.x
+
+In atmosphere-vertx, `VertxAtmosphere`'s `framework` method returns `AtmosphereFramework`.
+
+```java
+public class VertxChatServer extends Verticle {
+    @Override
+    public void start() throws Exception {
+        VertxAtmosphere.Builder b = new VertxAtmosphere.Builder();
+        // Some configurations for builder
+        VertxAtmosphere vertxAtmosphere = b.build();
+        AtmosphereFramework framework = vertxAtmosphere.framework();
+        BroadcasterFactory broadcasterFactory = framework().getBroadcasterFactory();
+        AtmosphereResourceFactory atmosphereResourceFactory = framework().atmosphereFactory();
+    }
+}
+```
+
+## Play
+
+In atmosphere-play, `AtmosphereCoordinator`'s `framework` method returns `AtmosphereFramework`.
+
+```java
+AtmosphereFramework framework = AtmosphereCoordinator.instance.framework();
+BroadcasterFactory broadcasterFactory = framework().getBroadcasterFactory();
+AtmosphereResourceFactory atmosphereResourceFactory = framework().atmosphereFactory();
 ```
