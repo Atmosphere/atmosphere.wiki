@@ -1,7 +1,8 @@
 With the release of Atmosphere 2.2.0, the static getters `BroadcasterFactory.getDefault()` and `AtmosphereResourceFactory.getDefault()` have been deprecated. From now on you should get `BroadcasterFactory` and `AtmosphereResourceFactory` instances from an `AtmosphereFramework` instance instead, or from an `AtmosphereResource` and `AtmosphereConfig` [directly](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#getAtmosphereConfig()):
 
 ```java
-  BroadcasterFactory f = atmosphereResource.getAtmosphereConfig().getBroadcasterFactory();
+  BroadcasterFactory f = atmosphereResource.getAtmosphereConfig()
+                           .getBroadcasterFactory();
 ```
 
 How to retrieve `AtmosphereFramework` depends on the underlying server or framework.
