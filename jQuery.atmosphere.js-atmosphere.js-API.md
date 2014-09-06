@@ -41,6 +41,9 @@ var request = **{options}**
 ### <font color="blue">Attributes</font>
 #### **url** [default = '']
 The URL to connect. URL must always starts with _http://_ or _https://_
+#### **webSocketUrl** [default = null]
+Useful if you want atmosphere to use a particular url for websocket transport.
+When **webSocketUrl** is not defined, **url** is used instead.
 #### **connectTimeout** [default = -1]
 The connect timeout. If the client fail to connect, the _fallbackTransport_ will be used.
 #### **reconnectInterval** [default = 0]
@@ -71,9 +74,6 @@ If either the client or server isn't able to support the selected 'transport', t
 Used when the fallbackTransport gets used.
 #### **webSocketImpl** [default = null]
 The WebSocket API to use. As an example, you can use [Flash WebSocket](https://github.com/gimite/web-socket-js)
-#### **webSocketUrl** [default = null]
-Useful if you want atmosphere to use a different url for websocket transport.
-When **webSocketUrl** is not defined, **url** is used instead.
 #### **webSocketPathDelimiter** [default = '@@]
 The token delimiter used to wrap request.data when websockets messages are sent. This value is used with the webSocketUrl attribute.
 #### **enableXDR** [default = 'false']
