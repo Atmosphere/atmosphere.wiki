@@ -1,7 +1,7 @@
 To use Apache Shiro with Atmosphere, you need to install the [Shiro]() interceptor in web/application.xml
 ```xml
   <init-param>
-    <param-name>org.atmosphere.cpr.AtmosphereInterceptors</param-name>
+    <param-name>org.atmosphere.cpr.AtmosphereInterceptor</param-name>
     <param-value>org.atmosphere.interceptor.ShiroInterceptor</param-value>
   </init-param>
 ```
