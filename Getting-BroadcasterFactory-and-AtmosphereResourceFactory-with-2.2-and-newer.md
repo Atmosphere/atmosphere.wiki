@@ -7,6 +7,13 @@ With the release of Atmosphere 2.2.0, the static getters `BroadcasterFactory.get
 
 How to retrieve `AtmosphereFramework` depends on the underlying server or framework.
 
+## Using AtmosphereHandler
+If you are using `AtmosphereHandler`, you can also implement a the 'AtmosphereServletProcesor` interface and retrieve the `BroadcasterFactory` from the 
+```java
+void init(AtmosphereConfig config) throws ServletException;
+```
+method, which will be invoked when the handler is getting created.
+
 ## Servlet
 If you've installed AtmosphereServlet by dynamic registration supported in Servlet 3, you can get `AtmosphereFramework` easily from `AtmosphereServlet`.
 
@@ -22,12 +29,6 @@ AtmosphereResourceFactory atmosphereResourceFactory = framework().atmosphereFact
 ```
 
 `AtmosphereFramework` is also stored as an application scoped attribute under the name of AtmosphereServlet's servlet name. This way is useful when using web.xml.
-
-If you are using `AtmosphereHandler`, you can also implement a the 'AtmosphereServletProcesor` interface and retrieve the `BroadcasterFactory` from the 
-```java
-void init(AtmosphereConfig config) throws ServletException;
-```
-method, which will be invoked when the handler is getting created.
 
 ```xml
 <servlet>
