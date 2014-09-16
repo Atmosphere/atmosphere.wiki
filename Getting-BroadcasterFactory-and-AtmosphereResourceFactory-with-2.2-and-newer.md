@@ -8,7 +8,7 @@ With the release of Atmosphere 2.2.0, the static getters `BroadcasterFactory.get
 How to retrieve `AtmosphereFramework` depends on the underlying server or framework.
 
 ## Using AtmosphereHandler
-If you are using `AtmosphereHandler`, you can also implement the 'AtmosphereServletProcesor' interface and retrieve the 'BroadcasterFactory' from the 
+If you are using `AtmosphereHandler`, you can also implement the [AtmosphereServletProcesor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereServletProcessor.html#init(org.atmosphere.cpr.AtmosphereConfig)) interface and retrieve the 'BroadcasterFactory' from the 
 ```java
 void init(AtmosphereConfig config) throws ServletException;
 ```
