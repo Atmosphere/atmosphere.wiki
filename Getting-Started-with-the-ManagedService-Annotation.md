@@ -38,7 +38,7 @@ public Message onReady(AtmosphereResource r) {
 ```
 When the `onReady` annotation gets invoked, the returned value will be processed by Jackson and the result will be dispatched to the appropriate resource, which will in turn write back that value to the client. You can only annotate a single method with this annotation.
 
-#### Message
+#### @Message
 The [Message](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Message.html) will be invoked when a message is ready to be delived, e.g as a result of a [Broadcaster#broadcast](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster) operation. The annotation's attributes available are:
 * `encoders': A list of [Encoder](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/managed/Encoder.html) that will be used to encode the annotated method return's value. The returned value of an annotated Message's method will be broadcasted to all resources associated with the Broadcaster associated with this annotated classes. For example, you can use the Jackson JSON library to encode the returned value into a String or Bytes or any Object:
 ```java
