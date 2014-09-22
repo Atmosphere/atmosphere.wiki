@@ -106,6 +106,8 @@ When enableXDR is used or when a request is made via CORS, the browser may refus
 The maximum reconnect after a connection is marked as 'dead'. The onError will get called after the maximum is reached.
 #### **pollingInterval** [default = '0']
 The reconnect interval when long-polling transport is used and a response received. 
+#### **reconnectOnServerError** [default ='true']
+By default, if the server respond with a status code higher than 300, a reconnect will be executed and the `onReconnect` invoked. Setting it to false and the `onError` function will be called instead.
 ### <font color="blue">Functions</font>
 #### **callback(AtmosphereResponse)** [default = null] 
 A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
