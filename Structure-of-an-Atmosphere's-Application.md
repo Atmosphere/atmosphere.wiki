@@ -22,7 +22,7 @@ An Atmosphere's application structure must always contains the following files i
 * (6) Atmosphere's core classes, always required.
 * (7) Logging library, always required.
 
-You can remove some of the file if you don't need portability.  
+You can remove some of the files if you don't need portability.  
 For example, you can deploy Atmosphere with only the following jars if you target a single server: 
 
 Tomcat 6 only:
@@ -33,7 +33,7 @@ Tomcat 6 only:
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
 ```
-JBoss only:
+Tomcat 7 only:
 ```bash
 ./META-INF
 ./WEB-INF/lib/atmosphere-compat-jbossweb-1.0.0.jar 
@@ -41,7 +41,7 @@ JBoss only:
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
 ```
-Tomcat 7 only:
+JBoss only:
 ```bash
 ./WEB-INF
 ./WEB-INF/lib/atmosphere-compat-tomcat-1.0.0.jar  
@@ -49,4 +49,6 @@ Tomcat 7 only:
 ./WEB-INF/lib/atmosphere-runtime-1.0.0.jar         
 ./WEB-INF/lib/slf4j-api-1.6.1.jar                  
 ```
+
+The idea is that you don't need the jar file of the container you are deploying to.
 Finally, if you are only deploying on WebServers that supports Servlet 3.0 by default, you can completely remove the context.xml file.
