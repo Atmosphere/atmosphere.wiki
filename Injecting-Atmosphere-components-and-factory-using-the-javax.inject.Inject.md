@@ -1,0 +1,21 @@
+Starting with Atmosphere 2.3+, the [Inject]() and [PostConstruct]() annotation are now supported. You can inject [AtmosphereConfig](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereConfig.html), [AtmosphereFramework](), [AtmosphereFramework](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereFramework.html), [BroadcasterFactory](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterFactory.html), [AtmosphereResourceFactory](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceFactory.html), [MetaBroadcaster](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/MetaBroadcaster.html) and [AtmosphereResourceSessionFactory](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceSessionFactory.html)
+```java
+        @Inject
+        private AtmosphereConfig config;
+
+        @Inject
+        private AtmosphereFramework f;
+
+        @Inject
+        private AtmosphereResourceFactory resourceFactory;
+
+        @Inject
+        private BroadcasterFactory bFactory;
+
+        @Inject
+        private MetaBroadcaster m;
+
+        @Inject
+        private AtmosphereResourceSessionFactory sessionFactory;
+
+```
