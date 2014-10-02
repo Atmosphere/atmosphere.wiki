@@ -18,6 +18,7 @@
 * [Understanding JavaScript functions](https://github.com/Atmosphere/atmosphere/wiki/Understanding-JavaScript-functions)
 * [Understanding AtmosphereResourceSession](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResourceSession)
 * [Understanding @ManagedService](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation)
+* [Using javax.inject.Inject and javax.inject.PostConstruct annotation](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere-components-and-factory-using-the-javax.inject.Inject)
 
 ## <font color="green">15 Minutes Tutorial</font>
 * [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
