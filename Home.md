@@ -74,4 +74,5 @@ If you are using Atmosphere, please help this project by adding your company to 
 * [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
 * [Spring, WebSocket and Atmosphere](https://github.com/ghillert/atmosphere-spring-web-mvc)
 * [Atmosphere, Scala, SBT & Akka - Step-by-step](http://ntcoding.blogspot.co.uk/2013/09/atmosphere-scala-sbt-akka-step-by-step.html)
+
 ## Looking for Atmosphere Support? Visit [Async-IO.org](http://async-io.org)
