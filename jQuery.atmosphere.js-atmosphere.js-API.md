@@ -108,6 +108,8 @@ The maximum reconnect after a connection is marked as 'dead'. The onError will g
 The reconnect interval when long-polling transport is used and a response received. 
 #### **reconnectOnServerError** [default ='true']
 By default, if the server respond with a status code higher than 300, a reconnect will be executed and the `onReconnect` invoked. Setting it to false and the `onError` function will be called instead.
+#### ** heartbeat.server** [default='null']
+The specific interval in seconds of heartbeat sent from the server to this client. The value will be accepted by the server if and only if it's greater than the [setting](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html#HEARTBEAT_INTERVAL_IN_SECONDS) configured on server side. Note that the client does not define himself the interval of heartbeat sent from client to the server. This interval is specifies by the server with this [setting](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html#CLIENT_HEARTBEAT_INTERVAL_IN_SECONDS).
 ### <font color="blue">Functions</font>
 #### **callback(AtmosphereResponse)** [default = null] 
 A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
