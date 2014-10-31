@@ -1,6 +1,10 @@
 Apache and Tomcat default ports for non-SSL environment web sockets are getting closed out, this behavior is observed in both apache fronting in load balancing or tomcat running as standalone.
 
-will notice an error at client side ?X-Atmosphere-tracking-id=0&X-Atmosphere-Framework=2.1.2-jquery&X-Atmosphere-Transport=websocket&X-Atmosphere-TrackMessageSize=true&X-Cache-Date=0&X-atmo-protocol=true&selector=' failed: Failed to inflate a frame jquery.atmosphere.js?bust=V5:928
+will notice an error at client side 
+
+```js
+?X-Atmosphere-tracking-id=0&X-Atmosphere-Framework=2.1.2-jquery&X-Atmosphere-Transport=websocket&X-Atmosphere-TrackMessageSize=true&X-Cache-Date=0&X-atmo-protocol=true&selector=' failed: Failed to inflate a frame jquery.atmosphere.js?bust=V5:928
+```
 
 Cause was end user machine of the web socket application having Trend Micro agent running.
 
