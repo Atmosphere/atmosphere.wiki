@@ -63,3 +63,4 @@
 * [Clustering Atmosphere using Apache TomEE and ActiveMQ](https://github.com/Atmosphere/atmosphere/wiki/Clustering-Atmosphere-using-Apache-TomEE-and-ActiveMQ)
 * [Getting BroadcasterFactory and AtmosphereResourceFactory with 2.2 and newer](Getting-BroadcasterFactory-and-AtmosphereResourceFactory-with-2.2-and-newer)
 * [Using Apache Shiro](https://github.com/Atmosphere/atmosphere/wiki/Using-Apache-Shiro)
+*[ Apache and Tomcat default ports with web socket transport] (https://github.com/Atmosphere/atmosphere/wiki/Apache-and-Tomcat-default-ports-with-websocket-transport)
