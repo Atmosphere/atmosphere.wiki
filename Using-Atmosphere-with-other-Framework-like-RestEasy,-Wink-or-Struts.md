@@ -49,14 +49,16 @@ public class Foo {
    public Response suspend() {
           AtmosphereResource r = (AtmosphereResource)
                 req.getAttribute("org.atmosphere.cpr.AtmosphereResource");
-          r.setBroadcaster(BroadcasterFactory.getDefault().lookup("/myChannel"))
+          r.setBroadcaster(r.getAtmosphereConfig().getBroadcasterFactory().lookup("/myChannel"))
            .suspend();
    }
 
    @POST
    @Path("/broadcast")
    public String broadcast(String message) {
-       BroadcasterFactory.getDefault().get("/myChannel").broadcast(messages);
+       AtmosphereResource r = (AtmosphereResource)
+                req.getAttribute("org.atmosphere.cpr.AtmosphereResource");
+       r.getAtmosphereConfig().getBroadcasterFactory().get("/myChannel").broadcast(messages);
        return "OK";
    }
 }
@@ -76,8 +78,10 @@ public class Jersey2Resource {
      * @param message
      */
     @POST
-    public void broadcast(String message) {
-        BroadcasterFactory.getDefault().lookup("/chat").broadcast(message);
+    public void broadcast(String message, @Context HttpServletRequest req) {
+       AtmosphereResource r = (AtmosphereResource)
+                req.getAttribute("org.atmosphere.cpr.AtmosphereResource");
+       r.getAtmosphereConfig().getBroadcasterFactory().lookup("/chat").broadcast(message);
     }
 
 }
