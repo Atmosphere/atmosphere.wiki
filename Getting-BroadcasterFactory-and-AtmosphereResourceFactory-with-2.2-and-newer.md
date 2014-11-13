@@ -6,7 +6,7 @@ Starting with 2.3.0, you can now inject the factory using the `javax.inject.Inje
 @Inject
 private BroadcasterFactory factory;
 ```
-The list of injectable object can be found [here](http://goo.gl/iJS4J7)
+The list of injectable objects can be found [here](http://goo.gl/iJS4J7)
 
 You can also use the techinque described below, and if you are crazy and knows what you are doing, use the [Universe](http://goo.gl/HPmpqZ)
 
