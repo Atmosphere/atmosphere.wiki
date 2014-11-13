@@ -1,14 +1,14 @@
 With the release of Atmosphere 2.2.0, the static getters `BroadcasterFactory.getDefault()` and `AtmosphereResourceFactory.getDefault()` have been deprecated, and completely removed with 2.3+.
 
 ## Using 2.3+
-Starting with 2.3.0, you can now inject the factory using the `javax.inject.Inject` annotation:
+Starting with 2.3.0 you can inject the factories using the `javax.inject.Inject` annotation:
 ```java
 @Inject
 private BroadcasterFactory factory;
 ```
-The list of injectable objects can be found [here](http://goo.gl/iJS4J7)
+The list of injectable objects can be found [here](http://goo.gl/iJS4J7).
 
-You can also use the techinque described below, and if you are crazy and knows what you are doing, use the [Universe](http://goo.gl/HPmpqZ)
+You can also use any of the techinques described below, and if you are crazy and know what you are doing, you can use the static getters in [Universe](http://goo.gl/HPmpqZ).
 
 ## Using 2.2+
 From now on you should get `BroadcasterFactory` and `AtmosphereResourceFactory` instances from an `AtmosphereFramework` instance instead, or from an `AtmosphereResource` and `AtmosphereConfig` [directly](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResource.html#getAtmosphereConfig()):
