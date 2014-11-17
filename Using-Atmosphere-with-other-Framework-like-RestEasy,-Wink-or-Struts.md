@@ -46,7 +46,7 @@ And then in your resource you can retrieve the Atmosphere's object by doing:
 public class Foo {
    @Context HttpServletRequest req;
    @Path("/suspend")
-   public Response suspend() {
+   public void suspend() {
           AtmosphereResource r = (AtmosphereResource)
                 req.getAttribute("org.atmosphere.cpr.AtmosphereResource");
           r.setBroadcaster(r.getAtmosphereConfig().getBroadcasterFactory().lookup("/myChannel"))
