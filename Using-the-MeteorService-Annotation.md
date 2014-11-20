@@ -1,4 +1,4 @@
-The [MeteorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/MeteorService.html) can be used to configure existing Servlet based Application. Any Servlet can be simply annotated and can start using the Atmosphere's [Meteor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) API. As simple as [this](https://github.com/Atmosphere/atmosphere/blob/master/samples/meteor-chat/src/main/java/org/atmosphere/samples/chat/MeteorChat.java#L37)
+The [MeteorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/MeteorService.html) can be used to configure existing Servlet based Application. Any Servlet can be simply annotated and can start using the Atmosphere's [Meteor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html) API. As simple as [this](https://github.com/Atmosphere/atmosphere-samples/blob/master/samples/meteor-chat/src/main/java/org/atmosphere/samples/chat/MeteorChat.java#L37)
 
 ### @MeteorService
 The annotation's attributes available are
