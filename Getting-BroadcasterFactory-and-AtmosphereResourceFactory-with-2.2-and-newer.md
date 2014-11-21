@@ -52,6 +52,7 @@ AtmosphereResourceFactory atmosphereResourceFactory = framework().atmosphereFact
 ```
 
 ```java
+ServletContext servletContext = ServletContextFactory.getDefault().getServletContext();
 AtmosphereFramework framework = (AtmosphereFramework) servletContext.getAttribute("AtmosphereServlet");
 BroadcasterFactory broadcasterFactory = framework().getBroadcasterFactory();
 AtmosphereResourceFactory atmosphereResourceFactory = framework().atmosphereFactory();
