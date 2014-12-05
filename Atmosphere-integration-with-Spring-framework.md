@@ -1,13 +1,14 @@
 To configure Atmosphere as a Spring bean follow these steps:
 
 1. Define a Spring context:
-`<beans xmlns="http://www.springframework.org/schema/beans"
+
+    <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xmlns:context="http://www.springframework.org/schema/context"
        xsi:schemaLocation="http://www.springframework.org/schema/beans
        http://www.springframework.org/schema/beans/spring-beans.xsd
        http://www.springframework.org/schema/context
-       http://www.springframework.org/schema/context/spring-context-3.2.xsd">
+       http://www.springframework.org/schema/context/spring-context-3.2.xsd">`
 
     <!-- Bean creation using appropriate constructor -->
     <bean id="framework" class="org.atmosphere.cpr.AtmosphereFramework">
@@ -65,11 +66,11 @@ To configure Atmosphere as a Spring bean follow these steps:
         </property>
     </bean>
 
-</beans>`
+    </beans>
 
 Context uses fake class that implements ServletConfig:
 
-`public class AtmosphereServletConfig implements ServletConfig {
+    public class AtmosphereServletConfig implements ServletConfig {
 
     private Map<String, String> config;
 
@@ -108,11 +109,10 @@ Context uses fake class that implements ServletConfig:
         this.config = config;
     }
 
-}`
+    }
 
 2. Define simple servlet:
-
-`public class AtmosphereServlet extends HttpServlet {
+    public class AtmosphereServlet extends HttpServlet {
 
     private static final long serialVersionUID = 6755906261738522768L;
 
@@ -142,13 +142,13 @@ Context uses fake class that implements ServletConfig:
         framework.doCometSupport(AtmosphereRequest.wrap(req), AtmosphereResponse.wrap(res));
     }
 
-}`
+    }
 
 It's almost as a standard Atmosphere servlet, but framework is autowired from Spring.
 
 3. Define servlet in web.xml with no configuration:
 
-`    <servlet>
+    <servlet>
         <servlet-name>AtmosphereServlet</servlet-name>
         <servlet-class>ru.sbrf.clt.web.server.AtmosphereServlet</servlet-class>
         <async-supported>true</async-supported>
@@ -156,4 +156,4 @@ It's almost as a standard Atmosphere servlet, but framework is autowired from Sp
     <servlet-mapping>
         <servlet-name>AtmosphereServlet</servlet-name>
         <url-pattern>/NewDesign/atmosphere/*</url-pattern>
-    </servlet-mapping>`
+    </servlet-mapping>
