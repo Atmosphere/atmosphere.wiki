@@ -2,58 +2,58 @@ To configure Atmosphere as a Spring bean follow these steps:
 
 1. Define a Spring context:
 
-``<beans xmlns="http://www.springframework.org/schema/beans"``
-       ``xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"``
-       ``xmlns:context="http://www.springframework.org/schema/context"``
-       ``xsi:schemaLocation="http://www.springframework.org/schema/beans``
-       ``http://www.springframework.org/schema/beans/spring-beans.xsd``
-       ``http://www.springframework.org/schema/context``
-       ``http://www.springframework.org/schema/context/spring-context-3.2.xsd">``
+`<beans xmlns="http://www.springframework.org/schema/beans"`
+       `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+       `xmlns:context="http://www.springframework.org/schema/context"`
+       `xsi:schemaLocation="http://www.springframework.org/schema/beans`
+       `http://www.springframework.org/schema/beans/spring-beans.xsd`
+       `http://www.springframework.org/schema/context`
+       `http://www.springframework.org/schema/context/spring-context-3.2.xsd">`
 
-    ``<!-- Bean creation using appropriate constructor -->``
-    ``<bean id="framework" class="org.atmosphere.cpr.AtmosphereFramework">``
-        ``<constructor-arg index="0" value="false"/>``
-        ``<constructor-arg index="1" value="false"/>``
-    ``</bean>``
+    `<!-- Bean creation using appropriate constructor -->`
+    `<bean id="framework" class="org.atmosphere.cpr.AtmosphereFramework">`
+        `<constructor-arg index="0" value="false"/>`
+        `<constructor-arg index="1" value="false"/>`
+    `</bean>`
 
-    ``<!-- Configure Atmosphere framework -->``
-    ``<bean class="org.springframework.beans.factory.config.MethodInvokingFactoryBean">``
-        ``<property name="targetObject" ref ="framework"/>``
-        ``<property name="targetMethod" value="init"/>``
-        ``<property name="arguments">``
-            ``<list>``
-                ``<bean class="ru.sbrf.clt.web.server.AtmosphereServletConfig">``
-                    ``<property name="config">``
-                        ``<map>``
-                            ``<entry key="org.atmosphere.cpr.broadcasterClass" value="org.atmosphere.cpr.DefaultBroadcaster"/>``
-                            ``<entry key="org.atmosphere.cpr.AtmosphereInterceptor"``
-                                   ``value="org.atmosphere.gwt20.server.GwtRpcInterceptor,``
-                                          ``org.atmosphere.interceptor.AtmosphereResourceStateRecovery"``
-                            ``/>``
-                            ``<entry key="org.atmosphere.cpr.AnnotationProcessor" value="ru.sbrf.clt.web.server.NullAnnotationProcessor"/>``
-                            ``<entry key="org.atmosphere.cpr.broadcaster.shareableThreadPool" value="true"/>``
-                            ``<entry key="org.atmosphere.cpr.broadcaster.maxProcessingThreads" value="20"/>``
-                            ``<entry key="org.atmosphere.cpr.broadcaster.maxAsyncWriteThreads" value="20"/>``
-                            ``<entry key="org.atmosphere.cpr.broadcasterLifeCyclePolicy" value="IDLE_DESTROY"/>``
-                        ``</map>``
-                    ``</property>``
-                ``</bean>``
-                ``<value>false</value>``
-            ``</list>``
-        ``</property>``
-    ``</bean>``
+    `<!-- Configure Atmosphere framework -->`
+    `<bean class="org.springframework.beans.factory.config.MethodInvokingFactoryBean">`
+        `<property name="targetObject" ref ="framework"/>`
+        `<property name="targetMethod" value="init"/>`
+        `<property name="arguments">`
+            `<list>`
+                `<bean class="ru.sbrf.clt.web.server.AtmosphereServletConfig">`
+                    `<property name="config">`
+                        `<map>`
+                            `<entry key="org.atmosphere.cpr.broadcasterClass" value="org.atmosphere.cpr.DefaultBroadcaster"/>`
+                            `<entry key="org.atmosphere.cpr.AtmosphereInterceptor"`
+                                   `value="org.atmosphere.gwt20.server.GwtRpcInterceptor,`
+                                          `org.atmosphere.interceptor.AtmosphereResourceStateRecovery"`
+                            `/>`
+                            `<entry key="org.atmosphere.cpr.AnnotationProcessor" value="ru.sbrf.clt.web.server.NullAnnotationProcessor"/>`
+                            `<entry key="org.atmosphere.cpr.broadcaster.shareableThreadPool" value="true"/>`
+                            `<entry key="org.atmosphere.cpr.broadcaster.maxProcessingThreads" value="20"/>`
+                            `<entry key="org.atmosphere.cpr.broadcaster.maxAsyncWriteThreads" value="20"/>`
+                            `<entry key="org.atmosphere.cpr.broadcasterLifeCyclePolicy" value="IDLE_DESTROY"/>`
+                        `</map>`
+                    `</property>`
+                `</bean>`
+                `<value>false</value>`
+            `</list>`
+        `</property>`
+    `</bean>`
 
-    ``<!-- Add an Atomsphere handler (if necessary) -->``
-    ``<bean class="org.springframework.beans.factory.config.MethodInvokingFactoryBean">``
-        ``<property name="targetObject" ref ="framework"/>``
-        ``<property name="targetMethod" value="addAtmosphereHandler"/>``
-        ``<property name="arguments">``
-            ``<list>``
-                ``<value>/NewDesign/atmosphere/rpc</value>``
-                ``<bean class="ru.sbrf.clt.web.server.GwtRpcAtmosphereHandler"/>``
-            ``</list>``
-        ``</property>``
-    ``</bean>``
+    `<!-- Add an Atomsphere handler (if necessary) -->`
+    `<bean class="org.springframework.beans.factory.config.MethodInvokingFactoryBean">`
+        `<property name="targetObject" ref ="framework"/>`
+        `<property name="targetMethod" value="addAtmosphereHandler"/>`
+        `<property name="arguments">`
+            `<list>`
+                `<value>/NewDesign/atmosphere/rpc</value>`
+                `<bean class="ru.sbrf.clt.web.server.GwtRpcAtmosphereHandler"/>`
+            `</list>`
+        `</property>`
+    `</bean>`
 
     `<!-- Add an Atomsphere listener (if necessary) -->`
     `<bean class="org.springframework.beans.factory.config.MethodInvokingFactoryBean">`
@@ -147,6 +147,7 @@ Context uses fake class that implements ServletConfig:
 It's almost as a standard Atmosphere servlet, but framework is autowired from Spring.
 
 3. Define servlet in web.xml with no configuration:
+
     `<servlet>`
         `<servlet-name>AtmosphereServlet</servlet-name>`
         `<servlet-class>ru.sbrf.clt.web.server.AtmosphereServlet</servlet-class>`
