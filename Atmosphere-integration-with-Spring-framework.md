@@ -1,8 +1,7 @@
 To configure Atmosphere as a Spring bean follow these steps:
 
 1. Define a Spring context:
-`
-<beans xmlns="http://www.springframework.org/schema/beans"
+`<beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xmlns:context="http://www.springframework.org/schema/context"
        xsi:schemaLocation="http://www.springframework.org/schema/beans
@@ -66,11 +65,11 @@ To configure Atmosphere as a Spring bean follow these steps:
         </property>
     </bean>
 
-</beans>
-`
+</beans>`
+
 Context uses fake class that implements ServletConfig:
-`
-public class AtmosphereServletConfig implements ServletConfig {
+
+`public class AtmosphereServletConfig implements ServletConfig {
 
     private Map<String, String> config;
 
@@ -109,11 +108,11 @@ public class AtmosphereServletConfig implements ServletConfig {
         this.config = config;
     }
 
-}
-`
+}`
+
 2. Define simple servlet:
-`
-public class AtmosphereServlet extends HttpServlet {
+
+`public class AtmosphereServlet extends HttpServlet {
 
     private static final long serialVersionUID = 6755906261738522768L;
 
@@ -143,8 +142,8 @@ public class AtmosphereServlet extends HttpServlet {
         framework.doCometSupport(AtmosphereRequest.wrap(req), AtmosphereResponse.wrap(res));
     }
 
-}
-`
+}`
+
 It's almost as a standard Atmosphere servlet, but framework is autowired from Spring.
 
 3. Define servlet in web.xml with no configuration:
@@ -157,6 +156,4 @@ It's almost as a standard Atmosphere servlet, but framework is autowired from Sp
     <servlet-mapping>
         <servlet-name>AtmosphereServlet</servlet-name>
         <url-pattern>/NewDesign/atmosphere/*</url-pattern>
-    </servlet-mapping>
-
-`
+    </servlet-mapping>`
