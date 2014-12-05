@@ -27,11 +27,9 @@
                     <property name="config">
                         <map>
                             <entry key="org.atmosphere.cpr.broadcasterClass" value="org.atmosphere.cpr.DefaultBroadcaster"/>
-                            <entry key="org.atmosphere.cpr.AtmosphereInterceptor" value="org.atmosphere.gwt20.server.GwtRpcInterceptor,org.atmosphere.interceptor.AtmosphereResourceStateRecovery"/>
-                            <entry key="org.atmosphere.cpr.AnnotationProcessor" value="ru.sbrf.clt.web.server.NullAnnotationProcessor"/>
-                            <entry key="org.atmosphere.cpr.broadcaster.shareableThreadPool" value="true"/>
-                            <entry key="org.atmosphere.cpr.broadcaster.maxProcessingThreads" value="20"/>
-                            <entry key="org.atmosphere.cpr.broadcaster.maxAsyncWriteThreads" value="20"/>
+                            <entry key="org.atmosphere.cpr.AtmosphereInterceptor" value="__LIST_OF_ATMOSPHEREINTERCEPTOR__"/>
+                            <entry key="org.atmosphere.cpr.AnnotationProcessor" value="org.atmosphere.cpr.VoidAnnotationProcessor"/>
+                             <!-- Add you Atmosphere's Properties here. See @org.atmosphere.cpr.AtmosphereConfig -->
                             <entry key="org.atmosphere.cpr.broadcasterLifeCyclePolicy" value="IDLE_DESTROY"/>
                         </map>
                     </property>
@@ -47,8 +45,8 @@
         <property name="targetMethod" value="addAtmosphereHandler"/>
         <property name="arguments">
             <list>
-                <value>/NewDesign/atmosphere/rpc</value>
-                <bean class="ru.sbrf.clt.web.server.GwtRpcAtmosphereHandler"/>
+                <value>__PATH__</value>
+                <bean class="__YOUR_ATMOSPHERE_HANDLER__"/>
             </list>
         </property>
     </bean>
@@ -59,7 +57,7 @@
         <property name="targetMethod" value="addBroadcasterListener"/>
         <property name="arguments">
             <list>
-                <bean class="ru.sbrf.clt.web.server.JGroupsBroadcasterListener"/>
+                <bean class="__YOUR_ATMOSPHERE_HANDLER__"/>
             </list>
         </property>
     </bean>
@@ -149,12 +147,12 @@ It's almost as a standard Atmosphere servlet, but framework is autowired from Sp
 ```xml
     <servlet>
         <servlet-name>AtmosphereServlet</servlet-name>
-        <servlet-class>ru.sbrf.clt.web.server.AtmosphereServlet</servlet-class>
+        <servlet-class>__YOUR_ATMOSPHERE_SERVLET__</servlet-class>
         <async-supported>true</async-supported>
     </servlet>
     <servlet-mapping>
         <servlet-name>AtmosphereServlet</servlet-name>
-        <url-pattern>/NewDesign/atmosphere/*</url-pattern>
+        <url-pattern>__PATH__</url-pattern>
     </servlet-mapping>
 ```
 
