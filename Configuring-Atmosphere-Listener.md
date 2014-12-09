@@ -76,8 +76,8 @@ public interface AsyncSupportListener {
 ```
 The Atmosphere Framework will invoke each method based on the life cycle of the connection.
 
-### Using AtmosphereResource
-If you are using Atmosphere's Runtime module and have implemented an [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html), you can add an [AtmosphereResourceEventListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html):
+### Using AtmosphereResourceEventListener
+If you are using Atmosphere's Runtime module and have implemented an [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html) or [ManagedService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html), you can add an [AtmosphereResourceEventListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceEventListener.html):
 ```java
 public interface AtmosphereResourceEventListener {
 
