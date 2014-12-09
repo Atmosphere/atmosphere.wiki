@@ -1,4 +1,38 @@
-The Atmosphere Framework supports several event listeners that can be used to monitor when a connection gets suspended, resumed, timed out or canceled. Those listeners can be used to track and clean the state that is associated with a connection.
+The Atmosphere Framework supports several event listeners that can be used to monitor when a connection gets suspended, resumed, timed out or canceled. Those listeners can be used to track and clean the state that is associated with a connection. You can defined them in [META-INF/services](https://github.com/Atmosphere/atmosphere/wiki/Manage-Installed-Services), annotate them or add it programmatically.
+
+### Using an AtmosphereFrameworkListener
+You can configure AtmosphereFrameworkListener by implementing the interface and by annotating it using an [AtmosphereFrameworkListenerService]() annotation. The interface is defined as
+```java
+public interface AtmosphereFrameworkListener {
+    /**
+     * Invoked before {@link AtmosphereFramework#init()} gets invoked
+     *
+     * @param f an {@link org.atmosphere.cpr.AtmosphereFramework}
+     */
+    void onPreInit(AtmosphereFramework f);
+
+    /**
+     * Invoked after {@link AtmosphereFramework#init()} gets invoked
+     *
+     * @param f an {@link org.atmosphere.cpr.AtmosphereFramework}
+     */
+    void onPostInit(AtmosphereFramework f);
+
+    /**
+     * Invoked before {@link AtmosphereFramework#destroy()} gets invoked
+     *
+     * @param f an {@link org.atmosphere.cpr.AtmosphereFramework}
+     */
+    void onPreDestroy(AtmosphereFramework f);
+
+    /**
+     * Invoked after {@link AtmosphereFramework#destroy()} gets invoked
+     *
+     * @param f an {@link org.atmosphere.cpr.AtmosphereFramework}
+     */
+    void onPostDestroy(AtmosphereFramework f);
+}
+```
 
 ### Using an AsyncSupportListener
 You can configure [AsyncSupportListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AsyncSupportListener.html) by implementing the interface and by annotating it using an [AsyncSupportListenerService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/AsyncSupportListenerService.html) annotation. The interface is defined as:
