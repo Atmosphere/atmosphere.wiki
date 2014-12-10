@@ -1,7 +1,7 @@
 ## Introduction
 The Atmosphere Framework is designed to make it easier to build Asynchronous Web applications that include a mix of WebSocket, Comet and RESTful behavior. The Atmosphere Framework is portable and can be deployed on _any Web Server that supports the Servlet Specification 2.3_ or directly on top of frameworks like Vert.x, Netty and Play!. 
 
-If you are using Atmosphere, please help this project by adding your company to the [PoweredBy Page](https://github.com/Atmosphere/atmosphere/wiki/PoweredBy)
+Scaling and Debugging Atmosphere using [AtmospherePro](http://async-io.org/AtmospherePro.html)
 
 NO TIME TO READ? Get [directly to the point](http://goo.gl/aa38CE)
 
