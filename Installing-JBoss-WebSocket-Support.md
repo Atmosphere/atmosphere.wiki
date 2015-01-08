@@ -3,7 +3,7 @@ To enable Atmosphere websocket support in JBoss 7.1.2 and up, add the following 
     <dependency>
         <groupId>org.atmosphere</groupId>
         <artifactId>atmosphere-runtime-native</artifactId>
-        <version>2.0.0.x</version>
+        <version>2.x</version>
     </dependency>
     <dependency>
         <groupId>org.atmosphere.jboss.as</groupId>
