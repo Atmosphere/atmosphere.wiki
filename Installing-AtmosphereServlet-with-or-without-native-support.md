@@ -1,3 +1,4 @@
+# Use it with Tomcat 6, WebLogic and JBoss 7.x ONLY.
 ## Dependencies
 Starting with 2.0, the only dependency an application needs, by default:
 ```bash
