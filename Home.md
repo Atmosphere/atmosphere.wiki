@@ -1,7 +1,7 @@
 ## How to search this wiki
 
 To search this wiki using Google, include this string in your search: [`site:https://github.com/Atmosphere/atmosphere/wiki`](http://www.google.com/#hl=en&output=search&q=site:%2F%2Fhttps%3
-A%2F%2Fgithub.com%2FAtmosphere3d%2Fatmosphere%2Fwiki)
+A%2F%2Fgithub.com%2FAtmosphere%2Fatmosphere%2Fwiki)
 
 ## Introduction
 The Atmosphere Framework is designed to make it easier to build Asynchronous Web applications that include a mix of WebSocket, Comet and RESTful behavior. The Atmosphere Framework is portable and can be deployed on _any Web Server that supports the Servlet Specification 2.3_ or directly on top of frameworks like Vert.x, Netty and Play!. 
