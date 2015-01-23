@@ -11,7 +11,6 @@ NO TIME TO READ? Get [directly to the point](http://goo.gl/aa38CE)
 
 ## <font color="red">FAQ
 * [FAQ](https://github.com/Atmosphere/atmosphere/wiki/Frequently-Asked-Questions)
-* [Migrating to 2.0.x](https://github.com/Atmosphere/atmosphere/wiki/Migration-from-Atmosphere-1.0.x-to-2.0.x)
 
 ## <font color="green">Installing Atmosphere
 * [Terminology](https://github.com/Atmosphere/atmosphere/wiki/Terminology)
