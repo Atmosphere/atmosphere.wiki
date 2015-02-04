@@ -66,3 +66,4 @@
 * [Using Apache Shiro](https://github.com/Atmosphere/atmosphere/wiki/Using-Apache-Shiro)
 * [Apache and Tomcat default ports issue with Trend Micro agent] (https://github.com/Atmosphere/atmosphere/wiki/Apache-and-Tomcat-default-ports-with-websocket-transport)
 * [No AtmosphereHandler found when using hierarchical classloaders] (https://github.com/Atmosphere/atmosphere/wiki/No-AtmosphereHandler-found-when-using-hierarchical-classloaders)
+* [Running Atmosphere with Apache Kafka](https://github.com/Atmosphere/atmosphere-extensions/tree/master/kafka/modules)
