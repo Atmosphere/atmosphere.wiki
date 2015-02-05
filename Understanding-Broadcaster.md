@@ -39,31 +39,31 @@ You can create channels (or Broadcasters) on the fly, using the [BroadcasterFact
 The [MetaBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/index.html?org/atmosphere/cpr/MetaBroadcaster.html) utility class can be really helpful when you want to broadcast messages to all or a subset of existing Broadcasters. For example, executing
 
 ```java
-MetaBroadcaster.getDefault().broadcastTo("/", "hello world");
+metaBroadcaster.broadcastTo("/", "hello world");
 ```
 
 will broadcast the "hello world" message to all AtmosphereResource associated to all Broadcaster. To be more specific, assume you create
 ```java
-  BroadcasterFactory.getDefault().get("/a");
-  BroadcasterFactory.getDefault().get("/a/a1");
-  BroadcasterFactory.getDefault().get("/a/a2");
-  BroadcasterFactory.getDefault().get("/b");
-  BroadcasterFactory.getDefault().get("/c");
+  broadcasterFactory.get("/a");
+  broadcasterFactory.get("/a/a1");
+  broadcasterFactory.get("/a/a2");
+  broadcasterFactory.get("/b");
+  broadcasterFactory.get("/c");
 ```
 Doing
 ```java
-   MetaBroadcaster.getDefault().broadcastTo("/a/*", "hello world");
+   metaBroadcaster.broadcastTo("/a/*", "hello world");
 ```
 is equivalent of doing:
 ```java
   // Retrieve the Broadcaster named "/a/a1"
-  BroadcasterFactory.getDefault().lookup("/a/a1", true).broadcast("hello world");
+  broadcasterFactory.lookup("/a/a1", true).broadcast("hello world");
   // Retrieve the Broadcaster named "/a/a2"
-  BroadcasterFactory.getDefault().lookup("/a/a2", true).broadcast("hello world");
+  broadcasterFactory).lookup("/a/a2", true).broadcast("hello world");
 ```
 You can also schedule periodic tasks using the 
 ```java
-   MetaBroadcaster.getDefault().scheduleTo("/a/*", new Callable<String>() {
+   metaBroadcaster.scheduleTo("/a/*", new Callable<String>() {
          public String call() {
              return "Hello world";   
          }
@@ -72,22 +72,30 @@ You can also schedule periodic tasks using the
 is equivalent of doing:
 ```java
   // Retrieve the Broadcaster named "/a/a1"
-  BroadcasterFactory.getDefault().lookup("/a/a1", true).scheduleFixedBroadcast(new Callable<String>() {
+  broadcasterFactory.lookup("/a/a1", true).scheduleFixedBroadcast(new Callable<String>() {
          public String call() {
              return "Hello world";   
          }
    }, 10, TimeUnit.SECONDS)
   // Retrieve the Broadcaster named "/a/a2"
-  BroadcasterFactory.getDefault().lookup("/a/a2", true).scheduleFixedBroadcast(new Callable<String>() {
+  broadcasterFactory.lookup("/a/a2", true).scheduleFixedBroadcast(new Callable<String>() {
          public String call() {
              return "Hello world";   
          }
    }, 10, TimeUnit.SECONDS)
 ```
+By default there is no cache associated with a MetaBroadcaster. That means broadcasted messages can be lost if you do
+```java
+  metaBroadcaster.broadcastTo("/a/*", "hello world");
+```
+when there are no associated AtmosphereResource found. You can configure a [MetaBroadcasterCache](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/MetaBroadcaster.MetaBroadcasterCache.html) by doing:
+```java
+  metaBroadcaster.cache(new MetaBroadcaster.ThirtySecondsCache(m, framework.getAtmosphereConfig()));
+```
 
 Finally, MetaBroadcaster also supports BroadcastListener
 ```java
-MetaBroadcaster.getDefault().addBroadcasterListener(new BroadcasterListener() {
+metaBroadcaster.addBroadcasterListener(new BroadcasterListener() {
    public void onComplete(Broadcaster b) {
        // do something
    }
@@ -125,6 +133,7 @@ Atmosphere is able to auto discover the following Broadcaster when available on 
 * [HazelcastBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/plugin/hazelcast/HazelcastBroadcaster.html)
 * [JMSBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/plugin/jms/JMSBroadcaster.html)
 * [KafkaBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/kafka/KafkaBroadcaster.html)
+
 That means you don't have to specify them by default.
 ### Asynchronous I/O and Broadcast
 By default, a Broadcaster always creates three ExecutorServices: one for supporting asynchronous broadcast, one for supporting asynchronous write and one for scheduling tasks. If you don't need asynchronous I/O, it is recommended you use the [SimpleBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/util/SimpleBroadcaster.html) or [SimpleJerseyBroadcaster](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/jersey/util/JerseySimpleBroadcaster.html), they aren't using any ExecutorServices.
@@ -134,7 +143,7 @@ By default, a Broadcaster always creates three ExecutorServices: one for support
 If your application creates a lot of Broadcasters, you may experience some **Out Of Memory** error because too many instances of ExecutorServices have been created, e.g number of broadcaster * 3. If that's the case, you can configure Atmosphere to share ExecutorServices amongst Broadcasters. In that case only two ExecutorServices will be created:
 ##### Programatically
 ```java
- Broadcaster b = BroadcasterFactory.getDefault().get();
+ Broadcaster b = broadcasterFactory.get();
  b.getBroacasterConfig().setExecutorServices(...).setAsyncWriteService(...);
 ```
 ##### Using web/atmosphere.xml
@@ -171,7 +180,7 @@ and for the one used for the write operation,
 #### Using BroadcasterFilter
 Instead of creating several Broadcasters, you can always reduce the number by instead adding [BroadcasterFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcastFilter.html) and [PerRequestBroadcasterFilter](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/PerRequestBroadcastFilter.html) to a Broadcaster. You can then filter which broadcasted messages get delivered to which AtmosphereResource (client).
 ```java
- Broadcaster b = BroadcasterFactory.getDefault().get();
+ Broadcaster b = broadcasterFactory.get();
  b.getBroacasterConfig().addFilter(...);
 ```
 
@@ -188,7 +197,7 @@ The default is NEVER, which means that a fair amount of Broadcasters may 'polute
 ##### Programmatically
 You can configure the policy on a Broadcaster directly:
 ```java
- Broadcaster b = BroadcasterFactory.getDefault().get();
+ Broadcaster b = broadcasterFactory.get();
  b.setBroadcasterLifeCyclePolicy(BroadcasterLifeCyclePolicy.IDLE);
 ```
 You can also associate [BroadcasterLifeCyclePolicyListener](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/BroadcasterLifeCyclePolicyListener.html) to a Broadcaster so you get notified when a policy is executed.
