@@ -58,7 +58,7 @@
 * [How to use the older WebSocket draft-00/hybi-00/hixie-76 protocol](https://github.com/Atmosphere/atmosphere/wiki/How-to-use-the-older-WebSocket-draft-00-hybi-00-hixie-76-protocol)
 * [Atmosphere startup hook: Executing task after deploy](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere's-Startup-Hook:-Executing-Task-after-deploy)
 * [Atmosphere and Apache/Tomcat AJP Protocol](https://github.com/Atmosphere/atmosphere/issues/1459)
-* [Enabling WebSocket support in JBoss EAP 6.2 and up](https://github.com/Atmosphere/atmosphere/wiki/Enabling-WebSocket-Support-in-JBoss-EAP-6.2-and-up)
+* [Enabling WebSocket support in JBoss EAP 6.3 and up](https://github.com/Atmosphere/atmosphere/wiki/Enabling-WebSocket-Support-in-JBoss-EAP-6.3-and-up)
 * [Using Spring Request Scoped Beans in Atmosphere Requests](https://github.com/Atmosphere/atmosphere/wiki/Using-Spring-Request-Scoped-Beans-in-Atmosphere-Requests)
 * [java.lang.IllegalStateException: JBoss[Tomcat] failed to detect...](https://github.com/Atmosphere/atmosphere/wiki/Caused-by:-java.lang.IllegalStateException:-JBoss%5BTomcat%5D-failed-to-detect)
 * [Clustering Atmosphere using Apache TomEE and ActiveMQ](https://github.com/Atmosphere/atmosphere/wiki/Clustering-Atmosphere-using-Apache-TomEE-and-ActiveMQ)
