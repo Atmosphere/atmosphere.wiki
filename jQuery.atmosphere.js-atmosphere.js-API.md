@@ -45,7 +45,7 @@ The URL to connect. URL must always starts with _http://_ or _https://_
 Useful if you want atmosphere to use a particular url for websocket transport.
 When **webSocketUrl** is not defined, **url** is used instead.
 #### **connectTimeout** [default = -1]
-The connect timeout. If the client fail to connect, the _fallbackTransport_ will be used.
+The connect timeout. If the client fails to connect, the _fallbackTransport_ will be used.
 #### **reconnectInterval** [default = 0]
 The interval in milliseconds before an attempt to reconnect will be made. 
 #### **timeout** [default = 300000]
