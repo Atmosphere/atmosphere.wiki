@@ -19,6 +19,7 @@
 * [Configuring Atmosphere for Performance](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-Performance)
 * [Understanding JavaScript functions](https://github.com/Atmosphere/atmosphere/wiki/Understanding-JavaScript-functions)
 * [Understanding AtmosphereResourceSession](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResourceSession)
+* [Improving Performance by using the PoolableBroadcasterFactory](http://goo.gl/EB93TV)
 
 ## <font color="green">15 Minutes Tutorial</font>
 * [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
