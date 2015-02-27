@@ -1,6 +1,6 @@
 ### PoolableBroadcasterFactory (2.3.0+)
 
-The `DefaultBroadcasterFactory` kepts a reference to all created `Broadcaster`, and for some applications that heavily creates new `Broadcaster`s, executing the retrieval operation can cause serious performance issue. If your application creates a lot of Broadcasters, you can take a look at the `PoolableBroadcasterFactory`, which can be used to significatly improves throughput of an application. By default, Appache Common Pool2 is used so you need to add
+The `DefaultBroadcasterFactory` keeps references to all created `Broadcaster`s, and for applications that heavily creates new `Broadcaster`s, executing the retrieval operation can cause serious performance issues. If your application creates a lot of Broadcasters, you can take a look at the `PoolableBroadcasterFactory`, which can be used to significantly improve throughput of an application. By default, Appache Commons Pool2 is used, so you need to add the following dependency:
 
 ```xml
   <groupId>org.apache.commons</groupId>
@@ -21,7 +21,7 @@ Finally, you can configure or define your own [pool provider](https://github.com
 ```xml
 <init-param>
     <param-name>org.atmosphere.pool.poolableProvider</param-name>
-    <param-value>your class that implement org.atmosphere.pool.PoolableProvider</param-value>
+    <param-value>your class that implements org.atmosphere.pool.PoolableProvider</param-value>
 </init-param>
 ```
-The complete implementation can be found [here](http://goo.gl/xf6uej)
+The complete implementation can be found [here](http://goo.gl/xf6uej).
