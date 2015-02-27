@@ -1,10 +1,10 @@
 # Committer How To
 ## Release Manager
-2.0.x: JeanFrançois Arcand
-2.1.x: Sebastian Lövdahl 
-2.2.x: Aki Yoshida
-2.3.x: JeanFrançois Arcand
-3.0.x: Donghwan Kim
+* 2.0.x: JeanFrançois Arcand
+* 2.1.x: Sebastian Lövdahl 
+* 2.2.x: Aki Yoshida
+* 2.3.x: JeanFrançois Arcand
+* 3.0.x: Donghwan Kim
 
 ## How to cut a release
 
