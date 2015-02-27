@@ -1,4 +1,23 @@
-## Git Commit
+# Committer How To
+## Release Manager
+2.0.x: JeanFrançois Arcand
+2.1.x: Sebastian Lövdahl 
+2.2.x: Aki Yoshida
+2.3.x: JeanFrançois Arcand
+3.0.x: Donghwan Kim
+
+## How to cut a release
+
+### Pre release Announcement
+
+### Post release Announcement
+
+### Document to update
+
+## Commits
+* All commits dot dot branches MUST have an associated issue.
+
+### Proposal for Git Commit
 * Consider starting the commit message with an applicable emoji:
     * :lipstick: `:lipstick:` when improving the format/structure of the code
     * :racehorse: `:racehorse:` when improving performance
