@@ -24,4 +24,19 @@ Finally, you can configure or define your own [pool provider](https://github.com
     <param-value>your class that implements org.atmosphere.pool.PoolableProvider</param-value>
 </init-param>
 ```
+For example, to use the BoundedApachePoolableProvider, set
+```xml
+<init-param>
+    <param-name>org.atmosphere.pool.poolableProvider</param-name>
+    <param-value>org.atmosphere.pool.BoundedApachePoolableProvider</param-value>
+</init-param>
+```
+and then it max size
+```xml
+<init-param>
+    <param-name>org.atmosphere.pool.BoundedApachePoolableProvider.size</param-name>
+    <param-value>200</param-value>
+</init-param>
+```
+
 The complete implementation can be found [here](http://goo.gl/xf6uej).
