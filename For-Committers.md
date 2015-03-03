@@ -8,19 +8,19 @@
 
 ## How to cut a release
 
-### Pre release Announcement
-First, send an email to the [mailing list](https://groups.google.com/group/atmosphere-framework?pli=1) asking the community to test current SNAPSHOT if that's a dot dot release (2.2.x), or an RC if that a major release (2.x). Gives the community 24 hours. 
+### Pre-release Announcement
+First, send an email to the [mailing list](https://groups.google.com/group/atmosphere-framework?pli=1) asking the community to test current SNAPSHOT if it's a dot dot release (2.2.x), or an RC if it's a major release (2.x). Give the community 24 hours. 
 
-If you are release `atmosphere-runtime`, please make sure you also release `atmosphere-sample` with this new version.
+If you release `atmosphere-runtime`, please make sure you also release `atmosphere-samples` with this new version.
 
-### Post release Announcement
-Send an email to the mailing list describing which module/project as been released: Atmosphere, NettoSphere, atmosphere-samples, etc with their respective changes log. The change log can be generated using the issues labelled for that release.  
+### Post-release Announcement
+Send an email to the mailing list describing which module/project has been released: Atmosphere, NettoSphere, atmosphere-samples, etc with their respective changelog. The changelog can be generated using the issues labelled for that release.
 
-### Document to update
-Each README.md of each project needs to be updated, inclusing the changes log section.
+### Document the update
+Each README.md of each project needs to be updated, including the changelog section.
 
 ## Commits
-* All commits dot dot branches MUST have an associated issue.
+* All commits on dot dot branches MUST have an associated issue.
 
 ### Proposal for Git Commit
 * Consider starting the commit message with an applicable emoji:
