@@ -4,7 +4,6 @@
 * 2.1.x: Sebastian Lövdahl 
 * 2.2.x: Aki Yoshida
 * 2.3.x: JeanFrançois Arcand
-* 3.0.x: Donghwan Kim
 
 ## How to cut a release
 
@@ -16,8 +15,9 @@ If you release `atmosphere-runtime`, please make sure you also release `atmosphe
 ### Post-release Announcement
 Send an email to the mailing list describing which module/project has been released: Atmosphere, NettoSphere, atmosphere-samples, etc with their respective changelog. The changelog can be generated using the issues labelled for that release.
 
-### Document the update
-Each README.md of each project needs to be updated, including the changelog section.
+### Documentation
+# Each README.md of each project needs to be updated, including the changelog section.
+# `script/javadoc.sh` must be run to update the Javadoc
 
 ## Commits
 * All commits on dot dot branches MUST have an associated issue.
