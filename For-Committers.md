@@ -16,8 +16,8 @@ If you release `atmosphere-runtime`, please make sure you also release `atmosphe
 Send an email to the mailing list describing which module/project has been released: Atmosphere, NettoSphere, atmosphere-samples, etc with their respective changelog. The changelog can be generated using the issues labelled for that release.
 
 ### Documentation
-# Each README.md of each project needs to be updated, including the changelog section.
-# `script/javadoc.sh` must be run to update the Javadoc
+* Each README.md of each project needs to be updated, including the changelog section.
+* `script/javadoc.sh` must be run to update the Javadoc
 
 ## Commits
 * All commits on dot dot branches MUST have an associated issue.
