@@ -355,7 +355,7 @@ The current list of Browsers have been tested with Atmosphere using the [atmosph
     </tr>
     <tr>
         <td>Firefox</td>
-        <td>9.x+</td>
+        <td>9.x and higher</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -391,7 +391,7 @@ The current list of Browsers have been tested with Atmosphere using the [atmosph
     </tr>
     <tr>
         <td>Internet Explorer</td>
-        <td>10.x+</td>
+        <td>10.x and higher</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -409,7 +409,7 @@ The current list of Browsers have been tested with Atmosphere using the [atmosph
     </tr>
     <tr>
         <td>Opera</td>
-        <td>11.x+</td>
+        <td>11.x and higher</td>
         <td>X</td>
         <td>X</td>
         <td> </td>
@@ -427,7 +427,7 @@ The current list of Browsers have been tested with Atmosphere using the [atmosph
     </tr>
     <tr>
         <td>Safari</td>
-        <td>5.x+</td>
+        <td>5.x and higher/td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
@@ -454,7 +454,7 @@ The current list of Browsers have been tested with Atmosphere using the [atmosph
     </tr>
     <tr>
         <td>Safari (iOS)</td>
-        <td>5.x+</td>
+        <td>5.x and higher</td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
