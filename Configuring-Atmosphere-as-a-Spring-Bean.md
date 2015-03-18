@@ -1,10 +1,68 @@
 # Configururing Atmosphere as a Spring bean
 
-First, you need to define in your pom.xml the `atmosphere-spring`. This jar contains the Spring related classes needed to make it work. You can also cut and paste the [Servlet](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/modules/src/main/java/org/atmosphere/spring/bean/AtmosphereSpringServlet.java) and [ServletContext](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/modules/src/main/java/org/atmosphere/spring/bean/AtmosphereSpringContext.java) in your application.
+First, you need to define in your pom.xml the `atmosphere-spring`. This jar contains the Spring related classes needed to make it work. 
+You can also cut and paste either the xml config **or** the java config below from step 2, and add the  [Servlet](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/modules/src/main/java/org/atmosphere/spring/bean/AtmosphereSpringServlet.java) to the web.xml in your application.
 
-##1. Define a Spring context:
+##1. Add to your pom.xml
 
-```xml
+     <dependency>
+			<groupId>org.atmosphere</groupId>
+			<artifactId>atmosphere-spring</artifactId>
+			<version>${atmosphere-version}</version>
+		</dependency>
+
+##2. Define a Spring context:
+
+### Java Config
+
+    @Configuration 
+     public class AtmosphereConfig {
+
+	@Bean
+	public AtmosphereFramework atmosphereFramework() throws ServletException, InstantiationException, IllegalAccessException {
+		AtmosphereFramework atmosphereFramework = new AtmosphereFramework(false, false);
+		// atmosphereFramework.setBroadcasterCacheClassName(UUIDBroadcasterCache.class.getName());
+		atmosphereFramework.init(atmosphereSpringContext(), false);
+		List<AtmosphereInterceptor> interceptors = new ArrayList<>();
+		for (Class<? extends AtmosphereInterceptor> a : atmosphereFramework.defaultInterceptors()) {
+			interceptors.add(a.newInstance());
+		}
+		interceptors.addAll(interceptors());
+		atmosphereFramework.addAtmosphereHandler("/chat/*", atmosphereChatHandler(), interceptors);
+		return atmosphereFramework;
+	}
+
+	@Bean
+	public AtmosphereChatHandler atmosphereChatHandler() {
+		return new AtmosphereChatHandler();
+	}
+
+	private List<AtmosphereInterceptor> interceptors() {
+		List<AtmosphereInterceptor> atmosphereInterceptors = new ArrayList<>();
+		// atmosphereInterceptors.add(new TrackMessageSizeInterceptor());
+		return atmosphereInterceptors;
+	}
+
+	@Bean
+	public BroadcasterFactory broadcasterFactory() throws ServletException, InstantiationException, IllegalAccessException {
+		return atmosphereFramework().getAtmosphereConfig().getBroadcasterFactory();
+	}
+
+	@Bean
+	public AtmosphereSpringContext atmosphereSpringContext() {
+		AtmosphereSpringContext atmosphereSpringContext = new AtmosphereSpringContext();
+		Map<String, String> map = new HashMap<>();
+		map.put("org.atmosphere.cpr.broadcasterClass", org.atmosphere.cpr.DefaultBroadcaster.class.getName());
+		map.put(AtmosphereInterceptor.class.getName(), TrackMessageSizeInterceptor.class.getName());
+		map.put(AnnotationProcessor.class.getName(), VoidAnnotationProcessor.class.getName());
+		map.put("org.atmosphere.cpr.broadcasterLifeCyclePolicy", ATMOSPHERE_RESOURCE_POLICY.IDLE_DESTROY.toString());
+		atmosphereSpringContext.setConfig(map);
+		return atmosphereSpringContext;
+	}
+    }
+
+
+### XML Config
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xmlns:context="http://www.springframework.org/schema/context"
@@ -66,10 +124,11 @@ First, you need to define in your pom.xml the `atmosphere-spring`. This jar cont
     </bean>
 
 </beans>
-```
 
-## 3. Define servlet in web.xml with no configuration:
-```xml
+
+##3. Define servlet in web.xml with no configuration:
+
+    web.xml...
     <servlet>
         <servlet-name>AtmosphereServlet</servlet-name>
         <servlet-class>org.atmosphere.spring.bean.AtmosphereSpringServlet</servlet-class>
@@ -79,6 +138,4 @@ First, you need to define in your pom.xml the `atmosphere-spring`. This jar cont
         <servlet-name>AtmosphereServlet</servlet-name>
         <url-pattern>__PATH__</url-pattern>
     </servlet-mapping>
-```
-
-That's all.
+    
