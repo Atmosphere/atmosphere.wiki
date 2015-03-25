@@ -4,17 +4,17 @@ First, you need to define in your pom.xml the `atmosphere-spring`. This jar cont
 You can also cut and paste either the xml config **or** the java config below from step 2, and add the  [Servlet](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/modules/src/main/java/org/atmosphere/spring/bean/AtmosphereSpringServlet.java) to the web.xml in your application.
 
 ##1. Add to your pom.xml
-
+```xml
      <dependency>
 			<groupId>org.atmosphere</groupId>
 			<artifactId>atmosphere-spring</artifactId>
 			<version>${atmosphere-version}</version>
 		</dependency>
-
+```
 ##2. Define a Spring context:
 
 ### Java Config
-
+```java
     @Configuration 
      public class AtmosphereConfig {
 
@@ -60,9 +60,10 @@ You can also cut and paste either the xml config **or** the java config below fr
 		return atmosphereSpringContext;
 	}
     }
-
+```
 
 ### XML Config
+```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xmlns:context="http://www.springframework.org/schema/context"
@@ -124,10 +125,11 @@ You can also cut and paste either the xml config **or** the java config below fr
     </bean>
 
 </beans>
-
+```
 
 ##3. Define servlet in web.xml with no configuration:
 
+```xml
     web.xml...
     <servlet>
         <servlet-name>AtmosphereServlet</servlet-name>
@@ -138,4 +140,4 @@ You can also cut and paste either the xml config **or** the java config below fr
         <servlet-name>AtmosphereServlet</servlet-name>
         <url-pattern>__PATH__</url-pattern>
     </servlet-mapping>
-    
+```    
