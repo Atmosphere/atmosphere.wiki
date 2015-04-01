@@ -110,6 +110,14 @@ The reconnect interval when long-polling transport is used and a response receiv
 By default, if the server respond with a status code higher than 300, a reconnect will be executed and the `onReconnect` invoked. Setting it to false and the `onError` function will be called instead.
 #### ** heartbeat.server** [default='null']
 The specific interval in seconds of heartbeat sent from the server to this client. The value will be accepted by the server if and only if it's greater than the [setting](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html#HEARTBEAT_INTERVAL_IN_SECONDS) configured on server side. Note that the client does not define himself the interval of heartbeat sent from client to the server. This interval is specifies by the server with this [setting](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/ApplicationConfig.html#CLIENT_HEARTBEAT_INTERVAL_IN_SECONDS).
+#### ** closeAsync ** [default = 'false']
+When the page is about to reload, atmosphere.js will send a 'close' message to the server synschronously. Set that value to `true` to send the close asynchronously.
+#### ** ackInterval ** [default = '0']
+Set that value to the time, in millisecond, to wait for the ACK message from the server. This property only works when [atmosphere-postman](http://async-io.org/AtmospherePro.html) is used.
+#### ** reconnectOnServerError ** [default = 'true']
+Set it to false if to prevent atmosphere.js to reconnect when the server is going down.
+#### ** reconnectOnWindowLocationChange** [default = 'false']
+Firefox will change the `window.location` value when a file is downloaded from the same page and will close all connection. To prevent the issue with websocket, set that value to `true`. The drawback is 2 connections will be made when the page is reloading.
 ### <font color="blue">Functions</font>
 #### **callback(AtmosphereResponse)** [default = null] 
 A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
