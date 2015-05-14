@@ -294,3 +294,12 @@ public class GuiceObjectFactory implements AtmosphereObjectFactory<AbstractModul
     }
 }
 ```
+
+You can install it by adding in your pom.xml:
+```xml
+ <dependency>
+    <groupId>org.atmosphere</groupId>
+    <artifactId>atmosphere-guice</artifactId>
+    <version>2.3.0+</version>
+</dependency>
+```
