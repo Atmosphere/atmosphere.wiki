@@ -7,7 +7,7 @@ Starting with Atmosphere 2.1+, it is possible to configure an [AtmosphereObjectF
 </init-param>
 ```
 ## Built In Framework Support
-By default, Atmosphere doesn't support Injection, but you can enable one of the following supported frameworks by just adding the artifact on you classpath.
+Starting with Atmosphere 2.3.0+ [Atmosphere have basic support for injection](). You can also enable one of the following supported frameworks by just adding the artifact on you classpath.
 
 ### Using Contexts and Dependency Injection (CDI)
 For CDI, Atmosphere will use the following code for injecting/creating object:
