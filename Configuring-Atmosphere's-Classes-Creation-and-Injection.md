@@ -170,6 +170,7 @@ public class SpringWebObjectFactory implements AtmosphereObjectFactory<Class<?>>
         }
     }
 }
+```
 
 You can install it by adding in your pom.xml:
 ```xml
