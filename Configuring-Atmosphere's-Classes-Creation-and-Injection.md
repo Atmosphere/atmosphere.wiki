@@ -7,7 +7,9 @@ Starting with Atmosphere 2.1+, it is possible to configure an [AtmosphereObjectF
 </init-param>
 ```
 ## Built In Framework Support
-Starting with Atmosphere 2.3.0+ [Atmosphere have basic support for injection](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere-components-and-factories-using-the-javax.inject.Inject). You can also enable one of the following supported frameworks by just adding the artifact on you classpath.
+Starting with Atmosphere 2.3.0+ [Atmosphere have basic support for injection](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere-components-and-factories-using-the-javax.inject.Inject). If you are using 2.3.2+, you can also defines under `META-INF/services/org.atmosphere.inject.Injectable`classes that implements the [Injectable](http://goo.gl/7I2d7r) interface so the [AtmosphereObjectFactory](http://goo.gl/oxsxDZ) can inject those objects into your classes.
+
+You can also enable one of the following supported frameworks by just adding the artifact on you classpath.
 
 ### Using Contexts and Dependency Injection (CDI)
 For CDI, Atmosphere will use the following code for injecting/creating object:
