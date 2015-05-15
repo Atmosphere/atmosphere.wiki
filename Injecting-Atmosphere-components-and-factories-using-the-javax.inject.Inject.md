@@ -19,3 +19,4 @@ Starting with Atmosphere 2.3+, the [Inject](http://docs.oracle.com/javaee/6/api/
         private AtmosphereResourceSessionFactory sessionFactory;
 
 ```
+If you are using 2.3.2+, you can also defines under `META-INF/services/org.atmosphere.inject.Injectable`classes that implements the [Injectable](http://goo.gl/7I2d7r) interface so the [AtmosphereObjectFactory](http://goo.gl/oxsxDZ) can inject those objects into your application.
