@@ -19,6 +19,20 @@ broadcaster.addBroadcasterListener(new BroadcasterListener() {
 You can associate a Broadcaster with an AtmosphereResource by doing
 ```java
   atmosphereResource.setBroadcaster(broadcaster);
+
+  ...
+
+  // Always return the broadcaster at position 0, or the one used when calling setBroadcaster(...);
+  Broadcaster b = atmosphereResource.getBroadcaster();
+```
+or
+```java
+  atmosphereResource.addBroadcaster(broadcaster);
+
+  ...
+
+  // Return all Broadcasters
+  List<Broadcaster> l = atmosphereResource.broadcasters();
 ```
 You can associate an AtmosphereResource to several Broadcasters by doing
 ```java
