@@ -15,11 +15,19 @@ If you are familiar with the Servlet technology, [AtmosphereRequest](http://atmo
 ```java
   atmosphereResource.write("hello").write("world");
 ```
-An AtmosphereResource gets delivered to an [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html), and created every time a new connection is made. 
+An AtmosphereResource gets delivered to an Atmosphere components, which can be 
+* [AtmosphereHandler](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereHandler.html)
+* [Meteor](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/cpr/Meteor.html)
+* Service annotated class [ManagedService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html), [MeteorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/MeteorService.html), [WebSocketHandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketHandlerService.html), [AtmospherehandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereHandlerService.html) and [AtmosphereService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereService.html)
+* [WebSocketHandler](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/websocket/WebSocketHandler.html)
+* Jersey Resource  
+and created every time a new connection is made, including when a WebSocket messages is received. 
 
-An AtmosphereResource is always associated with one or several channels of communication (read [Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster)). When created, a Broadcaster is always associated with an AtmosphereResource and can be retrieved using
+An AtmosphereResource is always associated with one or several channels of communication (read [Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster)). When created, one or more Broadcasters are associated with an AtmosphereResource and can be retrieved using
 ```java
   Broadcaster b = atmosphereResource.getBroadcaster();
+  atmosphereResource.setBroadcaster(broadcasterX); // returned when getBroadcaster() gets called.
+  atmosphereResource.addBroadcaster(broadcasterY); // returned when broadcasters() gets called.
 ```
 You can see a Broadcaster as a "topic" or "channel". You can subscribe to a channel, or Broadcaster, by adding an AtmosphereResource to it. You simply do:
 ```java
@@ -29,10 +37,17 @@ Once added, messages or events will be delivered to an AtmosphereResource every 
 ```java
   Object message = atmosphereResource.getAtmosphereResourceEvent().getMessage();
 ```
+If you use annotation, the message will be directly delivered to your annotated method.
+
 This allows applications to write the event back to the remote client. For example, a remote browser can subscribe to two broadcasters:
 ```java
- BroadcasterFactory.getDefault().lookup("Java topic").addAtmosphereResource(atmosphereResource);
- BroadcasterFactory.getDefault().lookup("Scala topic").addAtmosphereResource(atmosphereResource);
+ @Inject
+ private BroadcasterFactory factory;
+
+ ...
+
+ factory.lookup("Java topic").addAtmosphereResource(atmosphereResource);
+ factory.lookup("Scala topic").addAtmosphereResource(atmosphereResource);
 ```
 Now every time a new event or message gets broadcasted, it will be sent back to the browser for further processing.
 
