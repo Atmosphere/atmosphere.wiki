@@ -21,7 +21,8 @@ An AtmosphereResource gets delivered to an Atmosphere components, which can be
 * Service annotated class [ManagedService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/ManagedService.html), [MeteorService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/MeteorService.html), [WebSocketHandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/WebSocketHandlerService.html), [AtmospherehandlerService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereHandlerService.html) and [AtmosphereService](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/AtmosphereService.html)
 * [WebSocketHandler](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/websocket/WebSocketHandler.html)
 * Jersey Resource  
-and created every time a new connection is made, including when a WebSocket messages is received. 
+
+An AtmosphereResource is created every time a new connection is made, including when a WebSocket messages is received. 
 
 An AtmosphereResource is always associated with one or several channels of communication (read [Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster)). When created, one or more Broadcasters are associated with an AtmosphereResource and can be retrieved using
 ```java
