@@ -1,14 +1,12 @@
 The Atmosphere Framework easily allow the implementation of custom WebSocket Protocol (or sub protocol). Implementation of  [WebSocketProtocol](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/websocket/WebSocketProcessor.html) as portable and works transparently on [server](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers) supporting the WebSocket. The interface to implement is called WebSocketProtocol. The simplest way is to annotate your implementation using the [WebSocketProtocolService](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/config/service/WebSocketProtocolService.html) annotation. You can also define it in `web.xml` or `application.xml`.
 
-In web.xml
+In web.xml or atmosphere.xml
 ```xml
         <init-param>
             <param-name>org.atmosphere.websocket.WebSocketProtocol</param-name>
             <param-value>org.foo.BarWebSocketProtocol</param-value>
         </init-param>
-```
-or in atmosphere.xml
-```xml
+
         <applicationConfig>
             <param-name>org.atmosphere.cpr.AtmosphereInterceptor</param-name>
             <param-value>org.foo.BarWebSocketProtocol</param-value>
