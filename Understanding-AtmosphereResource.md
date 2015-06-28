@@ -65,11 +65,11 @@ An AtmosphereResource has a unique identifier that can be retrieved using
 ```
 Since, by default, an AtmosphereResource is always associated with one or several Broadcasters, you can store that unique id and later retrieve its associated AtmosphereResource using the [AtmosphereResourceFactory](http://atmosphere.github.com/atmosphere/apidocs/org/atmosphere/cpr/AtmosphereResourceFactory.html):
 ```java
-  AtmosphereResource r = AtmosphereResourceFactory.find(uuid);
+  AtmosphereResource r = atmosphereResourceFactory.find(uuid);
 ```
 The AtmosphereResourceFactory will look inside all available Broadcasters. You can also remove an AtmosphereResource from all Broadcasters by doing
 ```java
-   AtmosphereResource r = AtmosphereResourceFactory.remove(uuid);
+   AtmosphereResource r = atmosphereResourceFactory.remove(uuid);
 ```
 That means no more events will be written back to the client, unless you use the AtmosphereResource.write API directly.
 
@@ -77,5 +77,5 @@ That means no more events will be written back to the client, unless you use the
 To support WebSocket the same way as other transport, Atmosphere, by default, creates an AtmosphereResource for the handshake operation, and new AtmosphereResource every time a new websocket message is received. In case your application needs to retrieve the original one, e.g the one used for the handshake, just use the following attribute from any AtmosphereRequest:
 ```java
    String uuid = (String)request.getAttribute(ApplicationConfig.SUSPENDED_ATMOSPHERE_RESOURCE_UUID);
-   AtmosphereResource resource = AtmosphereResourceFactory.getDefault().find(uuid);
+   AtmosphereResource resource = atmosphereResourceFactory.find(uuid);
 ```
