@@ -4,6 +4,5 @@ To support WebSocket the same way as other transport, Atmosphere, by default, cr
 ```java
    String uuid = (String) request
         .getAttribute(ApplicationConfig.SUSPENDED_ATMOSPHERE_RESOURCE_UUID);
-   AtmosphereResource resource = AtmosphereResourceFactory
-         .getDefault().find(uuid);
+   AtmosphereResource resource = atmosphereResourceFactory.find(uuid);
 ```
