@@ -85,5 +85,5 @@ An application can ban (or block) a client from receiving cached messages:
 ```
 Now the client represented by the AtmosphereResource.uuid() won't receive any cached messages from Broadcaster.getID(). You can re-add the AtmosphereResource by doing:
 ```java
-   cache.includeInCache(atmosphereResource.getBroadcaster().getID(), atmosphereResource);
+   cache.cacheCandidate(atmosphereResource.getBroadcaster().getID(), atmosphereResource.uuid());
 ```
