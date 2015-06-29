@@ -16,7 +16,7 @@ The available Broadcasters are:
 * [RedisBroadcaster] (https://github.com/Atmosphere/atmosphere-extensions/blob/master/redis/modules/src/main/java/org/atmosphere/plugin/redis/RedisBroadcaster.java#L36):  allow events to be broadcasted using the [Redis](http://redis.io/) pubsub API.
 * [JGroupsBroadcaster](https://github.com/Atmosphere/atmosphere-extensions/blob/master/jgroups/modules/src/main/java/org/atmosphere/plugin/jgroups/JGroupsBroadcaster.java): allow events to be broadcasted using the [JGroups](http://www.jgroups.org/) framework.
 * [RMIBroadcaster](https://github.com/Atmosphere/atmosphere-extensions/blob/master/rmi/modules/src/main/java/org/atmosphere/plugin/rmi/RMIBroadcaster.java): alow events to be broadcasted using the RMI protocol. 
-* [KafkaBroadcaster](https://github.com/Atmosphere/atmosphere-extensions/blob/master/kafka/modules/src/main/java/org/atmosphere/kafka/KafkaBroadcaster.java) : allow events to be broadcasted via the [Kafka](http://kafka.apache.org/) framework. 
+* [KafkaBroadcaster](https://github.com/Atmosphere/atmosphere-extensions/blob/master/kafka/modules/src/main/java/org/atmosphere/kafka/KafkaBroadcaster.java) : allow events to be broadcasted via the [Kafka](http://kafka.apache.org/) broker. 
 
 ### Cache
 
