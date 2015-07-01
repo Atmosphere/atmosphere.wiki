@@ -30,11 +30,11 @@ You can inject `Broadcaster` by using the [@Named](http://docs.oracle.com/javaee
     private Broadcaster broadcaster;
 ```
 ## Injecting AtmosphereResource, AtmosphereRequest, AtmosphereResponse and AtmosphereResourceEvent:
+As simple as:
 ```java
     @Inject
     private AtmosphereResource resource;
 ```
-
 ## Injecting your own objects
 If you are using 2.3.2+, you can also defines under `META-INF/services/org.atmosphere.inject.Injectable`classes that implements the [Injectable](http://goo.gl/7I2d7r) interface so the [AtmosphereObjectFactory](http://goo.gl/oxsxDZ) can inject those objects into your application. For [example](https://github.com/Atmosphere/atmosphere/blob/master/modules/cpr/src/main/java/org/atmosphere/inject/BroadcasterFactoryInjectable.java#L23-L34), Atmosphere uses this mechanism to allow injection of the [classes listed above](https://github.com/Atmosphere/atmosphere/tree/master/modules/cpr/src/main/java/org/atmosphere/inject).
 
