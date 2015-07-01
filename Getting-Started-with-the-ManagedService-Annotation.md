@@ -2,7 +2,7 @@ The easiest way to create an Atmosphere application is by using the [ManagedServ
 
 For example, Atmosphere ships with an extremely simple [Chat application](https://github.com/Atmosphere/atmosphere-samples/blob/master/samples/chat-multiroom/src/main/java/org/atmosphere/samples/chat/ChatRoom.java), which supports multi room, all transports transparently, message caching, etc. All of this in less than 100 lines! It is strongly recommended to take a look at the [Chat](https://github.com/Atmosphere/atmosphere-samples/tree/master/samples/chat) and [MultiChat](https://github.com/Atmosphere/atmosphere-samples/tree/master/samples/chat-multiroom) sample after reading this introduction to see how simple it is to build an application with Atmosphere.
 
-You can use the default built-in injection framework of Atmosphere for injecting [Atmosphere's object](http://goo.gl/zKUn7t), at runtime or request scoped, or [jsr330, Spring or Guice]{https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere's-Classes-Creation-and-Injection]).
+You can use the default built-in injection framework of Atmosphere for injecting [Atmosphere's object](http://goo.gl/zKUn7t), at runtime or request scoped, or [jsr330, Spring or Guice](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere's-Classes-Creation-and-Injection).
 
 You can also inject your own object by implementing the [Injectable](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/inject/Injectable.html) as described [here](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere-components-and-factories-using-the-javax.inject.Inject)
 
