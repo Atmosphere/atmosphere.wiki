@@ -21,7 +21,7 @@ Starting with Atmosphere 2.3+, the [Inject](http://docs.oracle.com/javaee/6/api/
 ```
 You can also use [CDI(jsr 330), Guice or Spring as well](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere's-Classes-Creation-and-Injection).
 
-## Request Scoped Injection (2.3.3+)
+## Request Scoped Injection (2.4.0+)
 ### Injecting Broadcaster
 You can inject `Broadcaster` by using the [@Named](http://docs.oracle.com/javaee/6/api/javax/inject/Named.html)
 ```java
