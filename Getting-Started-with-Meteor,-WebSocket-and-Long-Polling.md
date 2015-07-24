@@ -1,3 +1,5 @@
+It is recommended to start with [@ManagedService](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation) tutorial before reading this article.
+
 This document describes how to get started with the Atmosphere Framework. This document will demonstrates how to use [atmosphere.js](https://github.com/Atmosphere/atmosphere/blob/master/modules/jquery/src/main/webapp/jquery/jquery.atmosphere.js#L27) client and the Meteor extension point. If you aren't planning to use the Meteor extension, see Getting started with [Atmosphere Jersey](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket), [AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler%2C-WebSocket-and-Long-Polling/) or [WebSocketProtocol]() documents. 
 
 ## <font color="green">Note</font>
