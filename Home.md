@@ -25,7 +25,9 @@ NO TIME TO READ? Get [directly to the point](http://goo.gl/aa38CE)
 * [Atmosphere's @ManagedService and Angular JS to write powerful real time application](http://angularjstutorial.blogspot.ca/2013/10/atmosphere-and-angularjs.html#.UmU8fJR7Iap)
 
 ## <font color="green">Concepts & Architecture</font>
-* [Picking the right Atmosphere API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation)
+* [Understanding @ManagedService](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation)
+* [Using javax.inject.Inject and javax.inject.PostConstruct annotation](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere-components-and-factories-using-the-javax.inject.Inject)
+* [Understanding Atmosphere's Annotation](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Atmosphere-Annotations-for-Building-Application)
 * [Understanding AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource)
 * [Understanding AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereHandler)
 * [Understanding WebSocketHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-WebSocketHandler)
@@ -38,7 +40,7 @@ NO TIME TO READ? Get [directly to the point](http://goo.gl/aa38CE)
 * [Configuring Atmosphere for Performance](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-Performance)
 * [Understanding JavaScript functions](https://github.com/Atmosphere/atmosphere/wiki/Understanding-JavaScript-functions)
 * [Understanding AtmosphereResourceSession](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResourceSession)
-* [Understanding @ManagedService](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation)
+* [Improving Performance by using the PoolableBroadcasterFactory](http://goo.gl/EB93TV)
 
 ## <font color="green">15 Minutes Tutorial</font>
 * [Using the @ManagedService annotation and injection](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation)
