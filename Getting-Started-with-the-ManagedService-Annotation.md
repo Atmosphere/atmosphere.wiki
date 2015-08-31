@@ -120,14 +120,14 @@ public void onPost(AtmosphereResource r) {...}
 ```
 You can only annotate a single method with this annotation.
 #### @Delete: 
-The [Delete](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP Delete to the annotated method. Annotated method needs to take the form of:
+The [Delete](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP DELETE to the annotated method. Annotated method needs to take the form of:
 ```java
 @Delete
 public void onDelete(AtmosphereResource r) {...}
 ```
 You can only annotate a single method with this annotation.
 #### @Put: 
-The [Put](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP Delete to the annotated method. Annotated method needs to take the form of:
+The [Put](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP PUT to the annotated method. Annotated method needs to take the form of:
 ```java
 @Put
 public void onPut(AtmosphereResource r) {...}
