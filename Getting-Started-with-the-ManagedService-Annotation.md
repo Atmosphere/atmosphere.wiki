@@ -113,7 +113,7 @@ public void onGet(AtmosphereResource r) {...}
 ```
 You can only annotate a single method with this annotation.
 #### @Post: 
-The [Post](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP GET to the annotated method. Annotated method needs to take the form of:
+The [Post](http://atmosphere.github.io/atmosphere/apidocs/org/atmosphere/config/service/Post.html) will tell the framework to dispatch HTTP POST to the annotated method. Annotated method needs to take the form of:
 ```java
 @Post
 public void onPost(AtmosphereResource r) {...}
