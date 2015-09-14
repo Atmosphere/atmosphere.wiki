@@ -23,7 +23,7 @@ You can also cut and paste either the xml config **or** the java config below fr
 		AtmosphereFramework atmosphereFramework = new AtmosphereFramework(false, false);
 		// atmosphereFramework.setBroadcasterCacheClassName(UUIDBroadcasterCache.class.getName());
 		atmosphereFramework.init(atmosphereSpringContext(), false);
-		List<AtmosphereInterceptor> interceptors = new ArrayList<>();
+		List<? extends AtmosphereInterceptor> interceptors = new ArrayList<>();
 		for (Class<? extends AtmosphereInterceptor> a : atmosphereFramework.defaultInterceptors()) {
 			interceptors.add(a.newInstance());
 		}
