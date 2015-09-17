@@ -1,4 +1,4 @@
-To download Atmosphere SNAPSHOT version, just add in your Maven's setting.xml:
+To download Atmosphere SNAPSHOT version, just add in your Maven's ~/.m2/settings.xml:
 ```xml
 <repositories>
     <repository>
