@@ -118,6 +118,8 @@ Set that value to the time, in millisecond, to wait for the ACK message from the
 Set it to false if to prevent atmosphere.js to reconnect when the server is going down.
 #### **reconnectOnWindowLocationChange** [default = 'false']
 Firefox will change the `window.location` value when a file is downloaded from the same page and will close all connection. To prevent the issue with websocket, set that value to `true`. The drawback is 2 connections will be made when the page is reloading.
+#### **handleOnlineOffline** [default = 'true']
+Whether atmosphere should handle [online/offline events.](https://developer.mozilla.org/en-US/docs/Online_and_offline_events).  The default is to close the connection on an offline event and reconnect automatically on the online event, and generate callback events for each as appropriate).  If your app is going to be handling the online/offline events itself it may make sense to disable the automatic atmosphere handling.  Each connection is individually configured, so some connections may be automatic, while others handled by the application.
 ### <font color="blue">Functions</font>
 #### **callback(AtmosphereResponse)** [default = null] 
 A function that will be invoked during the life cycle of a request. The response's function callback is defined as:
