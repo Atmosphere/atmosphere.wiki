@@ -1,4 +1,4 @@
-# Configururing Atmosphere as a Spring bean
+# Configuring Atmosphere as a Spring bean
 
 First, you need to define in your pom.xml the `atmosphere-spring`. This jar contains the Spring related classes needed to make it work. 
 You can also cut and paste either the xml config **or** the java config below from step 2, and add the  [Servlet](https://github.com/Atmosphere/atmosphere-extensions/blob/master/spring/modules/src/main/java/org/atmosphere/spring/bean/AtmosphereSpringServlet.java) to the web.xml in your application.
