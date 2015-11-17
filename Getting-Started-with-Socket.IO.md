@@ -81,7 +81,7 @@ $(function () {
         });
     });
 
-    socket.on('chat message', msg);
+    socket.on('chat message', message);
 
     socket.on('disconnect', function () {
         content.html($('<p>', { text: 'Sorry, '
