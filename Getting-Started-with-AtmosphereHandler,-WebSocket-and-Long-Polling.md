@@ -58,7 +58,8 @@ Let's build a really simple chat to demonstrate how simple the Atmosphere Framew
  43                 case LONG_POLLING:
  44                     event.getResource().resume();
  45                     break;
- 46                 case WEBSOCKET :
+ 46                 case WEBSOCKET:
+                        break;
  47                 case STREAMING:
  48                     res.getWriter().flush();
  49                     break;
