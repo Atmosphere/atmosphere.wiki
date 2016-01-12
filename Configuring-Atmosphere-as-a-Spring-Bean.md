@@ -22,7 +22,6 @@ You can also cut and paste either the xml config **or** the java config below fr
 	public AtmosphereFramework atmosphereFramework() throws ServletException, InstantiationException, IllegalAccessException {
 		AtmosphereFramework atmosphereFramework = new AtmosphereFramework(false, false);
 		// atmosphereFramework.setBroadcasterCacheClassName(UUIDBroadcasterCache.class.getName());
-		atmosphereFramework.init(atmosphereSpringContext(), false);
 		List<? extends AtmosphereInterceptor> interceptors = new ArrayList<>();
 		for (Class<? extends AtmosphereInterceptor> a : atmosphereFramework.defaultInterceptors()) {
 			interceptors.add(a.newInstance());
@@ -79,12 +78,7 @@ You can also cut and paste either the xml config **or** the java config below fr
     </bean>
 
     <!-- Configure Atmosphere framework -->
-    <bean class="org.springframework.beans.factory.config.MethodInvokingFactoryBean">
-        <property name="targetObject" ref ="framework"/>
-        <property name="targetMethod" value="init"/>
-        <property name="arguments">
-            <list>
-                <bean class="org.atmosphere.spring.bean.AtmosphereSpringContext">
+    <bean class="org.atmosphere.spring.bean.AtmosphereSpringContext">
                     <property name="config">
                         <map>
                             <entry key="org.atmosphere.cpr.broadcasterClass" value="org.atmosphere.cpr.DefaultBroadcaster"/>
@@ -96,10 +90,6 @@ You can also cut and paste either the xml config **or** the java config below fr
                         </map>
                     </property>
                 </bean>
-                <value>false</value>
-            </list>
-        </property>
-    </bean>
 
     <!-- Add an Atomsphere handler (if necessary) -->
     <bean class="org.springframework.beans.factory.config.MethodInvokingFactoryBean">
