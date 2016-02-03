@@ -1,4 +1,4 @@
-By default, Atmosphere's WebSocket implementation will buffer websocket message of size up to 2 MG. If your application is planning to send messages of larger size, it is recommended to stream those bytes instead of letting Atmosphere to read them in memory. The first task is to add, in web.xml
+By default, Atmosphere's WebSocket implementation will buffer websocket message of size up to 2 Mb. If your application is planning to send messages of larger size, it is recommended to stream those bytes instead of letting Atmosphere to read them in memory. The first task is to add, in web.xml
 ```xml
 <init-param>
    <param-name>org.atmosphere.websocket.WebSocketProtocol</param-name>
