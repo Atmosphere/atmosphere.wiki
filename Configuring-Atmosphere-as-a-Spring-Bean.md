@@ -22,12 +22,7 @@ You can also cut and paste either the xml config **or** the java config below fr
 	public AtmosphereFramework atmosphereFramework() throws ServletException, InstantiationException, IllegalAccessException {
 		AtmosphereFramework atmosphereFramework = new AtmosphereFramework(false, false);
 		// atmosphereFramework.setBroadcasterCacheClassName(UUIDBroadcasterCache.class.getName());
-		List<? extends AtmosphereInterceptor> interceptors = new ArrayList<>();
-		for (Class<? extends AtmosphereInterceptor> a : atmosphereFramework.defaultInterceptors()) {
-			interceptors.add(a.newInstance());
-		}
-		interceptors.addAll(interceptors());
-		atmosphereFramework.addAtmosphereHandler("/chat/*", atmosphereChatHandler(), interceptors);
+		atmosphereFramework.addAtmosphereHandler("/chat/*", atmosphereChatHandler(), interceptors());
 		return atmosphereFramework;
 	}
 
