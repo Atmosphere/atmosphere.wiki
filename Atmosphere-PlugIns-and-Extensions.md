@@ -3,19 +3,19 @@
 The [PrimeFaces](http://www.primefaces.org/) natively supports the Atmosphere Framework. See it live [Samples](http://www.primefaces.org/showcase-labs/push/index.jsf) for more information.
 
 ### Netty Framework
-The Netty Framework can runs Atmosphere natively. Check the [NettoSphere](https://github.com/Atmosphere/nettosphere) pages for more information.
+The Netty Framework can run Atmosphere natively. Check the [NettoSphere](https://github.com/Atmosphere/nettosphere) pages for more information.
 
 ### Wicket
 The [Apache Wicket](http://wicket.apache.org/) framework supports Atmosphere (Wicket Atmosphere module).
 
 ### Vaadin
-The [Vaadin](https://vaadin.com/home) Framework supports natively support Atmosphere.
+The [Vaadin](https://vaadin.com/home) Framework natively supports Atmosphere.
 
 ### Grails
 The [Grails Framework](http://grails.org/) supports Atmosphere via the [Atmosphere Grails PlugIn](http://grails.org/plugin/atmosphere) and the [Atmosphere Meteor Plugin](http://www.grails.org/plugins/atmosphere-meteor).
 
 ### Grails-Event-Push
-Another great Grails extension is the [Grails Event Push](https://github.com/smaldini/grails-events-push), which is an client-side events bus based.
+Another great Grails extension is the [Grails Event Push](https://github.com/smaldini/grails-events-push), which is client-side events bus based.
 
 ### RichFaces
 The JSF [RichFaces](http://www.jboss.org/richfaces) supports Atmosphere via the [a4j:push](http://showcase.richfaces.org/richfaces/component-sample.jsf?demo=push) extension
