@@ -178,8 +178,19 @@ The following table describes what Atmosphere supports. Currently Atmosphere can
     </tr>
     <tr>
         <td>Tomcat</td>
-        <td>8.x</td>
+        <td>8.x below 8.5</td>
         <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+        <td>X</td>
+    </tr>
+    <tr>
+        <td>Tomcat</td>
+        <td>8.5 and up</td>
+        <td> </td>
         <td>X</td>
         <td>X</td>
         <td>X</td>
