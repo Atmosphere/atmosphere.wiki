@@ -44,7 +44,7 @@
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
 * Server Side: [atmosphere.xml and web.xml configuration](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-using-the-web.xml-or-atmosphere.xml)
-* Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/jQuery.atmosphere.js-atmosphere.js-API)
+* Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/atmosphere.js-API)
 
 ## <font color="red">Known WebServer Issues</font>
 * [Make sure you read this before starting](https://github.com/Atmosphere/atmosphere/wiki/WebServer-Issues)
