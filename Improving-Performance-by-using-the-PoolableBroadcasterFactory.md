@@ -1,6 +1,6 @@
 ### PoolableBroadcasterFactory (2.3.0+)
 
-The `DefaultBroadcasterFactory` keeps references to all created `Broadcaster`s, and for applications that heavily creates new `Broadcaster`s, executing the retrieval operation can cause serious performance issues. If your application creates a lot of Broadcasters, you can take a look at the `PoolableBroadcasterFactory`, which can be used to significantly improve throughput of an application. By default, Appache Commons Pool2 is used, so you need to add the following dependency:
+The `DefaultBroadcasterFactory` keeps references to all created `Broadcaster`s, and for applications that heavily creates new `Broadcaster`s, executing the retrieval operation can cause serious performance issues. If your application creates a lot of Broadcasters, you can take a look at the `PoolableBroadcasterFactory`, which can be used to significantly improve throughput of an application. By default, Apache Commons Pool2 is used, so you need to add the following dependency:
 
 ```xml
   <groupId>org.apache.commons</groupId>
