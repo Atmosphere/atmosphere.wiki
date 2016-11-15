@@ -1,7 +1,7 @@
 # Committer How To
 ## Release Manager
-* 2.0.x: JeanFrançois Arcand
-* 2.1.x: Sebastian Lövdahl 
+* 2.0.x: JeanFrançois Arcand (maintenance)
+* 2.1.x: Sebastian Lövdahl (maintenance)
 * 2.2.x: Aki Yoshida
 * 2.3.x: JeanFrançois Arcand
 
