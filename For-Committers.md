@@ -1,8 +1,8 @@
 # Committer How To
 ## Release Manager
-* 2.0.x: JeanFrançois Arcand (maintenance)
-* 2.1.x: Sebastian Lövdahl (maintenance)
-* 2.2.x: Aki Yoshida
+* 2.0.x: JeanFrançois Arcand (end of life)
+* 2.1.x: Sebastian Lövdahl (end of life)
+* 2.2.x: Aki Yoshida (end of life)
 * 2.3.x: JeanFrançois Arcand
 
 ## How to cut a release
