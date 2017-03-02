@@ -58,6 +58,13 @@ BroadcasterFactory broadcasterFactory = framework().getBroadcasterFactory();
 AtmosphereResourceFactory atmosphereResourceFactory = framework().atmosphereFactory();
 ```
 
+UPDATE (2017-03-02): The AtmosphereFramework does not appear to be stored as a servlet context attribute as described above.  However, I was able to find an attribute containing the BroadcasterFactory:
+
+```java
+ServletContext servletContext = ServletContextFactory.getDefault().getServletContext();
+BroadcasterFactory broadcasterFactory = (BroadcasterFactory) servletContext.getAttribute(BroadcasterFactory.class.getName());
+```
+
 ## Jersey
 If you're using the atmosphere-jersey extension, you can have jersey inject `BroadcasterFactory` with a context parameter:
 ```java
