@@ -41,7 +41,7 @@ Now on the client side, all we need to do is to tell Atmosphere to use SSE as it
  11     status.text('Choose name:');
  12 };
  13     
- 14 request.<span style="color:#ff6600;">onMessage</span> = function (response) {
+ 14 request.onMessage = function (response) {
  15     var message = response.responseBody;
  16     try {
  17         var json = JSON.parse(message); 
