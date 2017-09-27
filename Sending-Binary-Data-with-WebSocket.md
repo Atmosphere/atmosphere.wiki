@@ -6,15 +6,16 @@ Add disable the Atmosphere Protocol if you use a Browser as client
 ```
 X-atmo-protocol: false
 ```
+
 If you are using WAsync
 ```
-client.newRequestBuilder()
-                       .enableProtocol(false)
+client.newRequestBuilder().enableProtocol(false)
 ```
 You can also programmatically enable it by using
 ```java
 AtmosphereResource.forceBinaryWrite(true);
 ```
+
 If you are using WAsync
 ```
 optionsBuilder = client.newOptionsBuilder();
