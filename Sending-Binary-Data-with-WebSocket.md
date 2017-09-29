@@ -28,3 +28,11 @@ You can also enable it by using web.xml
             <param-value>true</param-value>
         </init-param>
 ```
+
+I you need to transfert big amount of data, you must increase default websocket size settings:
+
+Springboot example:
+```
+        registration.addInitParameter(ApplicationConfig.WEBSOCKET_MAXBINARYSIZE, "100000000");
+        registration.addInitParameter(ApplicationConfig.WEBSOCKET_BUFFER_SIZE, "100000000");
+```
