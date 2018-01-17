@@ -1,6 +1,6 @@
 ## External PlugIns
-### PrimeFaces
-The [PrimeFaces](http://www.primefaces.org/) natively supports the Atmosphere Framework. See it live [Samples](http://www.primefaces.org/showcase-labs/push/index.jsf) for more information.
+### Spring Boot
+Easy and straightforward, building a Spring Boot is super [simple](https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-atmosphere)
 
 ### Netty Framework
 The Netty Framework can run Atmosphere natively. Check the [NettoSphere](https://github.com/Atmosphere/nettosphere) pages for more information.
@@ -26,8 +26,8 @@ The [Scalatra](http://www.scalatra.org/) framework supports Atmosphere. See the 
 ### Apache Tuscany
 The [Apache Tuscany](http://tuscany.apache.org/) framework ships [with a binding](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.apache.tuscany.sca%22%20AND%20a%3A%22tuscany-binding-comet-runtime%22) for Atmosphere.
 
-### Portal
-The [Portal](https://github.com/flowersinthesand/portal-java) framework supports Atmosphere via the [portal-atmosphere](https://github.com/flowersinthesand/portal-java/tree/master/atmosphere) module.
+### PrimeFaces
+The [PrimeFaces](http://www.primefaces.org/) natively supports the Atmosphere Framework. See it live [Samples](http://www.primefaces.org/showcase-labs/push/index.jsf) for more information.
 
 ## Atmosphere PlugIns 
 ### SockJS
