@@ -138,7 +138,7 @@ Invoked when a message gets delivered
 Invoked when an unexpected error occurs
 #### **onReconnect**(AtmosphereRequest, AtmosphereResponse)
 Invoked when the client reconnects to the server
-#### **onMessagePublished**(AtmosphereRequest, AtmosphereResponse)
+#### **onMessagePublished**(AtmosphereRequest)
 Invoked when the request.transport value is polling and a response was sent back by the server.
 #### **onClientTimeout**(AtmosphereRequest)
 Invoked when the request.timeout value expire. An application may decide to reconnect in that case.
