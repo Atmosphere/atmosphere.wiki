@@ -59,6 +59,7 @@ NO TIME TO READ? Get [directly to the point](http://goo.gl/aa38CE)
 * [Sharing connection between Browser's windows and tabs](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
 * [Understanding AtmosphereResourceSession](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResourceSession)
 * [Manage installed services](https://github.com/Atmosphere/atmosphere/wiki/Manage-Installed-Services)
+* [Using SwaggerSocket in Atmosphere](https://github.com/Atmosphere/atmosphere/wiki/Using-SwaggerSocket-in-Atmosphere)
 
 ## <font color="green">API</font>
 * Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
