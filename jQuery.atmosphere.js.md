@@ -1,1 +1,1 @@
-test
+dude is it normal that I can edit wiki ?
