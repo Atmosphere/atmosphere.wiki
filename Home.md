@@ -23,7 +23,9 @@ Pick your deployment model:
 
 ## Client Library — atmosphere.js 5.0
 
-* [atmosphere.js API Reference](atmosphere.js-API) — subscribe, transports, rooms, framework hooks
+* [Getting Started with atmosphere.js 5.0](Getting-Started-with-atmosphere.js) — subscribe, transports, rooms
+* [Framework Hooks — React, Vue, Svelte](Framework-Hooks-React-Vue-Svelte) — `useRoom`, `usePresence`, stores
+* [atmosphere.js API Reference](atmosphere.js-API) — full type reference
 
 ## Advanced Topics
 

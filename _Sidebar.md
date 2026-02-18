@@ -14,6 +14,8 @@
 * [Clustering](Clustering-Kafka-and-Redis)
 
 **Client**
+* [atmosphere.js Getting Started](Getting-Started-with-atmosphere.js)
+* [React / Vue / Svelte Hooks](Framework-Hooks-React-Vue-Svelte)
 * [atmosphere.js API](atmosphere.js-API)
 
 **Advanced**
