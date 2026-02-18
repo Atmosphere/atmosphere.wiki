@@ -376,6 +376,80 @@ const { fullText, isStreaming, send } = useStreaming(
 | LangChain4j Chat | `atmosphere-langchain4j` | [spring-boot-langchain4j-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-langchain4j-chat) |
 | Embabel Agent Chat | `atmosphere-embabel` | [spring-boot-embabel-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-embabel-chat) |
 
+## Virtual Room Members — AI as a Room Participant
+
+Instead of streaming AI responses through a dedicated endpoint, you can add an LLM as a **virtual member** of a Room. When anyone broadcasts a message, the AI receives it, generates a response, and broadcasts the reply back — just like a human participant.
+
+### How It Works
+
+A `VirtualRoomMember` is a non-connection-based room participant — it has no WebSocket or HTTP connection. It participates purely through an `onMessage` callback:
+
+```java
+public interface VirtualRoomMember {
+    String id();
+    void onMessage(Room room, String senderId, Object message);
+    default Map<String, Object> metadata() { return Map.of(); }
+}
+```
+
+When `room.broadcast(message)` is called, the room dispatches the message to all connected clients **and** all virtual members. Virtual members can call `room.broadcast()` themselves to reply. Presence events fire for virtual members just like for real connections — `PresenceEvent.isVirtual()` returns `true` for these.
+
+### `LlmRoomMember` — Built-in LLM Implementation
+
+The `atmosphere-ai` module includes `LlmRoomMember`, a ready-to-use implementation backed by any OpenAI-compatible model:
+
+```java
+var settings = AiConfig.get();
+var assistant = new LlmRoomMember("assistant", settings.client(), settings.model());
+room.joinVirtual(assistant);
+
+// Now any room.broadcast("What is the weather?") triggers an LLM response
+// streamed back to all human members via room.broadcast()
+```
+
+With a custom system prompt:
+
+```java
+var assistant = new LlmRoomMember("code-reviewer", client, "gpt-4o",
+    "You are a senior code reviewer. Be concise and constructive.");
+room.joinVirtual(assistant);
+```
+
+### Example: AI-Powered Chat Room
+
+```java
+@RoomService(path = "/ai-room")
+public class AiRoom {
+
+    @Inject private AtmosphereResource resource;
+
+    @Ready
+    public void onReady(Room room) {
+        // Add the AI assistant if not already present
+        if (room.virtualMembers().isEmpty()) {
+            var settings = AiConfig.get();
+            room.joinVirtual(new LlmRoomMember("assistant",
+                settings.client(), settings.model()));
+        }
+    }
+
+    @Message(encoders = {JacksonEncoder.class}, decoders = {JacksonDecoder.class})
+    public ChatMessage onMessage(ChatMessage msg) {
+        return msg; // broadcast to all humans + the AI virtual member
+    }
+}
+```
+
+The AI sees every message, generates a response on a virtual thread, and broadcasts it back. The response appears to all connected clients as a normal room message from `"assistant"`.
+
+### Key Details
+
+- **Loop prevention** — `LlmRoomMember` ignores messages where `senderId` equals its own `id`, preventing infinite loops.
+- **Virtual threads** — LLM calls run on virtual threads to avoid blocking the room.
+- **Presence** — `room.joinVirtual()` fires a `PresenceEvent(JOIN)` and `room.leaveVirtual()` fires `LEAVE`. Use `event.isVirtual()` to distinguish from real connections.
+- **Metadata** — `LlmRoomMember` reports `{"type": "llm", "model": "gemini-2.5-flash"}` via `metadata()`, visible in presence events.
+- **Custom implementations** — Implement `VirtualRoomMember` directly for bots, notification services, or any server-side logic that should participate in room conversations.
+
 ## See Also
 
 - [Understanding @ManagedService](Understanding-ManagedService) — annotation-driven endpoints

@@ -309,3 +309,27 @@ const { store: lobby, broadcast } = createRoomStore(
 
 <p>Members: {$lobby.members.map(m => m.id).join(', ')}</p>
 ```
+
+## Virtual Room Members
+
+A `VirtualRoomMember` is a non-connection-based participant — an AI agent, bot, or server-side service that receives room messages and can respond, without a WebSocket or HTTP connection.
+
+```java
+Room lobby = rooms.room("lobby");
+
+// Add an AI assistant to the room
+var settings = AiConfig.get();
+lobby.joinVirtual(new LlmRoomMember("assistant", settings.client(), settings.model()));
+
+// Any message broadcast in the room is received by the AI,
+// which generates a response and broadcasts it back
+lobby.broadcast("What is the weather today?");
+```
+
+Virtual members:
+- Receive messages via the `onMessage(Room, senderId, message)` callback
+- Can call `room.broadcast()` to reply to all members
+- Fire presence events (`PresenceEvent.isVirtual()` returns `true`)
+- Report metadata visible in presence events (e.g., `{"type": "llm", "model": "gemini-2.5-flash"}`)
+
+Use `room.leaveVirtual(member)` to remove a virtual member. See [AI / LLM Streaming — Virtual Room Members](AI-LLM-Streaming#virtual-room-members--ai-as-a-room-participant) for the full guide.
