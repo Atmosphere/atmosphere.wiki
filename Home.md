@@ -1,87 +1,46 @@
-## How to search this wiki
+# Atmosphere Framework 4.0
 
-To search this wiki using Google, include this string in your search: [`site:https://github.com/Atmosphere/atmosphere/wiki`](http://www.google.com/#hl=en&output=search&q=site:%2F%2Fhttps%3A%2F%2Fgithub.com%2FAtmosphere%2Fatmosphere%2Fwiki)
+The Atmosphere Framework makes it easy to build real-time web applications using WebSocket and Server-Sent Events (SSE). It runs on **JDK 21+** and integrates with **Spring Boot 4.0**, **Quarkus 3.21+**, and **Embedded Jetty 12**.
 
-## Introduction
-The Atmosphere Framework is designed to make it easier to build Asynchronous Web applications that include a mix of WebSocket, Comet and RESTful behavior. The Atmosphere Framework is portable and can be deployed on _any Web Server that supports the Servlet Specification 2.3_ or directly on top of frameworks like Vert.x, Netty and Play!. 
+## Getting Started
 
-Scaling and Debugging Atmosphere using [AtmospherePro](http://async-io.org/AtmospherePro.html)
+* [Getting Started with Spring Boot 4.0](Getting-Started-with-Spring-Boot)
+* [Getting Started with Quarkus](Getting-Started-with-Quarkus)
+* [Getting Started with Embedded Jetty](Getting-Started-with-Embedded-Jetty)
+* [Getting Started with atmosphere.js 5.0](Getting-Started-with-atmosphere.js)
 
-NO TIME TO READ? Get [directly to the point](http://goo.gl/aa38CE)
+## Core Concepts
 
-## <font color="red">FAQ
-* [FAQ](https://github.com/Atmosphere/atmosphere/wiki/Frequently-Asked-Questions)
+* [Understanding AtmosphereHandler](Understanding-AtmosphereHandler)
+* [Understanding AtmosphereResource](Understanding-AtmosphereResource)
+* [Understanding Broadcaster](Understanding-Broadcaster)
+* [Understanding BroadcasterCache](Understanding-BroadcasterCache)
+* [Understanding BroadcastFilter](Understanding-BroadcastFilter)
+* [Understanding AtmosphereInterceptor](Understanding-AtmosphereInterceptor)
+* [Understanding the Atmosphere Protocol](Understanding-the-Atmosphere-Protocol)
 
-## <font color="green">Installing Atmosphere
-* [Terminology](https://github.com/Atmosphere/atmosphere/wiki/Terminology)
-* [Download JARs](https://github.com/Atmosphere/atmosphere/wiki/Downloading-Atmosphere-Jars)
-* [Download atmosphere.js](https://github.com/Atmosphere/atmosphere/wiki/Downloading-atmosphere.js)
-* [Getting started](https://github.com/Atmosphere/atmosphere/wiki/Installing-Atmosphere)
-* [Using Atmosphere's annotations](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Atmosphere-Annotations-for-Building-Application)
-* [Structure of an Atmosphere application](https://github.com/Atmosphere/atmosphere/wiki/Structure-of-an-Atmosphere's-Application)
+## Configuration
 
-## Step by Step Tutorials
-* Understanding [Atmosphere](http://async-io.org/tutorial.html) : Writing a Cloud Enabled Application.
-* [Atmosphere's @ManagedService and Angular JS to write powerful real time application](http://angularjstutorial.blogspot.ca/2013/10/atmosphere-and-angularjs.html#.UmU8fJR7Iap)
+* [Configuring AtmosphereFramework](Configuring-AtmosphereFramework)
+* [Configuring for Performance](Configuring-for-Performance)
+* [Enabling CORS](Enabling-CORS)
 
-## <font color="green">Concepts & Architecture</font>
-* [Understanding @ManagedService](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation)
-* [Using javax.inject.Inject and javax.inject.PostConstruct annotation](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere-components-and-factories-using-the-javax.inject.Inject)
-* [Understanding Atmosphere's Annotation](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Atmosphere-Annotations-for-Building-Application)
-* [Understanding AtmosphereResource](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResource)
-* [Understanding AtmosphereHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereHandler)
-* [Understanding WebSocketHandler](https://github.com/Atmosphere/atmosphere/wiki/Understanding-WebSocketHandler)
-* [Understanding Broadcaster](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Broadcaster)
-* [Understanding BroadcasterCache](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcasterCache)
-* [Understanding Meteor](https://github.com/Atmosphere/atmosphere/wiki/Understanding-Meteor)
-* [Understanding BroadcastFilter](https://github.com/Atmosphere/atmosphere/wiki/Understanding-BroadcastFilter)
-* [Understanding Atmosphere's Events Listeners](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-Listener)
-* [Understanding AtmosphereInterceptor](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereInterceptor)
-* [Configuring Atmosphere for Performance](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-Performance)
-* [Understanding JavaScript functions](https://github.com/Atmosphere/atmosphere/wiki/Understanding-JavaScript-functions)
-* [Understanding AtmosphereResourceSession](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResourceSession)
-* [Improving Performance by using the PoolableBroadcasterFactory](http://goo.gl/EB93TV)
+## Client Library — atmosphere.js 5.0
 
-## <font color="green">15 Minutes Tutorial</font>
-* [Using the @ManagedService annotation and injection](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-ManagedService-Annotation)
-* [Using Atmosphere Jersey API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-The-Atmosphere-Framework-and-WebSocket)
-* [Using Meteor API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Meteor,-WebSocket-and-Long-Polling)
-* [Using AtmosphereHandler API](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-AtmosphereHandler,-WebSocket-and-Long-Polling)
-* [Using Socket.IO](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-Socket.IO)
-* [Writing HTML5 Server-Sent Events](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-HTML5-Server-Sent-Events-%28SSE%29)
-* [Getting Started with GWT](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-GWT)
+* [atmosphere.js API Reference](atmosphere.js-API)
+* [Transport Negotiation](Transport-Negotiation)
 
-## <font color="green">Advanced Topics</font>
-* [Using AtmosphereInterceptor to customize Atmosphere Framework](https://github.com/Atmosphere/atmosphere/wiki/Using-AtmosphereInterceptor-to-customize-Atmosphere-Framework-Dispatch-Mechanism)
-* [Writing WebSocket sub protocol](https://github.com/Atmosphere/atmosphere/wiki/Writing-WebSocket-Sub-Protocol)
-* [Configuring Atmopshere for the Cloud](https://github.com/Atmosphere/atmosphere/wiki/Configuring-Atmosphere-for-the-Cloud)
-* [Injecting Atmosphere's Components in Jersey](https://github.com/Atmosphere/atmosphere/wiki/Injecting-Atmosphere's-Components-in-Jersey)
-* [Sharing connection between Browser's windows and tabs](https://github.com/Atmosphere/atmosphere/wiki/Sharing-connection-between-Browser's-windows-and-tabs)
-* [Understanding AtmosphereResourceSession](https://github.com/Atmosphere/atmosphere/wiki/Understanding-AtmosphereResourceSession)
-* [Manage installed services](https://github.com/Atmosphere/atmosphere/wiki/Manage-Installed-Services)
-* [Using SwaggerSocket in Atmosphere](https://github.com/Atmosphere/atmosphere/wiki/Using-SwaggerSocket-in-Atmosphere)
+## Samples
 
-## <font color="green">API</font>
-* Server Side: [javadoc API](http://atmosphere.github.com/atmosphere/apidocs/)
-* Server Side: [atmosphere.xml and web.xml configuration](http://async-io.org/config_table.html)
-* Client Side:  [atmosphere.js API](https://github.com/Atmosphere/atmosphere/wiki/atmosphere.js-API)
+* [Chat — Spring Boot](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-chat)
+* [Chat — Quarkus](https://github.com/Atmosphere/atmosphere/tree/main/samples/quarkus-chat)
+* [Chat — Embedded Jetty](https://github.com/Atmosphere/atmosphere/tree/main/samples/chat)
+* [Chat — Embedded Jetty WebSocket](https://github.com/Atmosphere/atmosphere/tree/main/samples/embedded-jetty-websocket-chat)
 
-## <font color="red">Known WebServer Issues</font>
-* [Make sure you read this before starting](https://github.com/Atmosphere/atmosphere/wiki/WebServer-Issues)
+## Migration
 
-## <font color="green">Useful tips for Framework Integrator</font>
-* [Understanding the Atmosphere Protocol](https://github.com/Atmosphere/atmosphere/wiki/Understanding-the-Atmosphere-Protocol)
+* [Migrating from Atmosphere 2.x to 4.0](Migrating-from-2.x-to-4.0)
 
-## <font color="green">References</font> 
-* [External Projects](https://github.com/Atmosphere/atmosphere/wiki/External-Samples)
-* [Getting started with Cometd](https://github.com/Atmosphere/atmosphere/wiki/Getting-started-with-Cometd)
-* [Getting Started with the Sample](https://github.com/Atmosphere/atmosphere/wiki/Getting-Started-with-the-samples)
-* [Supported WebServers and Browsers](https://github.com/Atmosphere/atmosphere/wiki/Supported-WebServers-and-Browsers)
-* [Atmosphere PlugIns and Extensions](https://github.com/Atmosphere/atmosphere/wiki/Atmosphere-PlugIns-and-Extensions)
+## Legacy Documentation
 
-## <font color="green">External Documentations</font> 
-* [Getting started with Atmosphere](http://www.ncolomer.net/2012/03/comewebsocket-introducing-the-atmosphere-framework/)
-* [Spring, WebSocket and Atmosphere](https://github.com/ghillert/atmosphere-spring-web-mvc)
-* [Atmosphere, Scala, SBT & Akka - Step-by-step](http://ntcoding.blogspot.co.uk/2013/09/atmosphere-scala-sbt-akka-step-by-step.html)
-
-## Looking for Atmosphere Support? Visit [Async-IO.org](http://async-io.org)
+Looking for Atmosphere 2.x documentation? See the [Legacy Documentation](Legacy-Documentation) page.
