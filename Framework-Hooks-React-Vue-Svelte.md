@@ -366,3 +366,4 @@ type ConnectionState = 'disconnected' | 'connected' | 'reconnecting' | 'closed' 
 - [atmosphere.js API Reference](atmosphere.js-API) — full type reference
 - [Understanding Rooms](Understanding-Rooms) — server-side Room API
 - [Understanding @RoomService](Understanding-RoomService) — declarative room handlers
+- [MCP Server](MCP-Server) — the MCP sample uses `useAtmosphere` for its React chat frontend

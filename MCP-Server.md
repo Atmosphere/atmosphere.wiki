@@ -163,6 +163,28 @@ atmosphere.packages=com.example.mcp
 
 The `@McpServer` class is discovered and registered automatically. Connect at `ws://localhost:8080/atmosphere/mcp`.
 
+### React Frontend with `useAtmosphere`
+
+The [Spring Boot MCP Server sample](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-mcp-server) ships with a React frontend that uses the `useAtmosphere` hook to provide a live chat UI alongside the MCP endpoint:
+
+```tsx
+import { useAtmosphere } from 'atmosphere.js/react';
+
+const { data, state, push } = useAtmosphere<ChatMessage>({
+  request: {
+    url: '/atmosphere/chat',
+    transport: 'websocket',
+    fallbackTransport: 'long-polling',
+    trackMessageLength: true,
+    contentType: 'application/json',
+  },
+});
+```
+
+This demonstrates a common pattern: **MCP tools + real-time UI in the same application**. AI agents connect to `/atmosphere/mcp` to invoke tools (list users, broadcast messages, ban users), while human users interact through the React chat UI at `/atmosphere/chat`.
+
+See [Framework Hooks — React, Vue, Svelte](Framework-Hooks-React-Vue-Svelte) for the full hooks API.
+
 ## Programmatic Registration
 
 For dynamic tools or when you prefer lambdas over annotations, register tools, resources, and prompts programmatically:
@@ -304,6 +326,7 @@ Because MCP runs over Atmosphere's transport, you get **automatic reconnection**
 
 ## See Also
 
+- [Framework Hooks — React, Vue, Svelte](Framework-Hooks-React-Vue-Svelte) — `useAtmosphere` hook used by the MCP sample frontend
 - [AI / LLM Streaming](AI-LLM-Streaming) — stream LLM responses token-by-token
 - [Understanding @ManagedService](Understanding-ManagedService) — real-time endpoints
 - [Sample: Spring Boot MCP Server](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-mcp-server)
