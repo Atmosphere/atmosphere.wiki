@@ -266,7 +266,7 @@ public class AiChat {
 
 ## Adapter: Embabel Agent Framework
 
-Bridges Embabel's `OutputChannel` pattern for agentic AI (Kotlin).
+Bridges Embabel's `OutputChannel` pattern for agentic AI. The Embabel `AgentPlatform` handles planning, tool calling, and orchestration — Atmosphere streams the agent events to the browser.
 
 ```xml
 <dependency>
@@ -274,21 +274,39 @@ Bridges Embabel's `OutputChannel` pattern for agentic AI (Kotlin).
     <artifactId>atmosphere-embabel</artifactId>
     <version>4.0.0-SNAPSHOT</version>
 </dependency>
+<dependency>
+    <groupId>com.embabel.agent</groupId>
+    <artifactId>embabel-agent-platform-autoconfigure</artifactId>
+    <version>0.3.5-SNAPSHOT</version>
+</dependency>
 ```
 
-```kotlin
-@ManagedService(path = "/ai-agent")
-class AgentChat {
-    @Inject lateinit var resource: AtmosphereResource
+Define an Embabel agent:
 
-    @Message
-    fun onMessage(prompt: String) {
-        val session = StreamingSessions.start(resource)
-        val channel = AtmosphereOutputChannel(session)
-        // Agent progress events stream to the browser
-        Thread.startVirtualThread { agentPlatform.runAgent(prompt, outputChannel = channel) }
+```java
+@Agent(name = "chat-assistant", description = "Answers user questions")
+public class ChatAssistantAgent {
+    @Action(description = "Answer the user's question")
+    public String answer(String userMessage) {
+        return "Answer clearly and concisely: " + userMessage;
     }
 }
+```
+
+Run it through Atmosphere:
+
+```java
+var session = StreamingSessions.start(resource);
+var agent = agentPlatform.agents().stream()
+        .filter(a -> "chat-assistant".equals(a.getName()))
+        .findFirst().orElseThrow();
+
+var agentRequest = new AgentRequest("chat-assistant", channel -> {
+    var options = ProcessOptions.DEFAULT.withOutputChannel(channel);
+    agentPlatform.runAgentFrom(agent, options, Map.of("userMessage", prompt));
+    return Unit.INSTANCE;
+});
+Thread.startVirtualThread(() -> adapter.stream(agentRequest, session));
 ```
 
 `AtmosphereOutputChannel` translates agent events (thinking, tool calls, results) into `StreamingSession` calls with appropriate `progress` / `token` / `complete` messages.
