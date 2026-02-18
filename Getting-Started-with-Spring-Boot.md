@@ -157,7 +157,96 @@ public class ChatApplication {
 }
 ```
 
-## 7. Run
+## 7. Add the Client
+
+Place `atmosphere.js` in `src/main/resources/static/javascript/`. You can grab the latest build from
+[atmosphere.js releases](https://github.com/Atmosphere/atmosphere/tree/main/atmosphere.js) or install via npm:
+
+```bash
+npm install atmosphere.js@5
+cp node_modules/atmosphere.js/dist/atmosphere.js src/main/resources/static/javascript/
+```
+
+Create `src/main/resources/static/index.html`:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Atmosphere 4.0 Chat</title>
+    <script src="javascript/atmosphere.js"></script>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 40px auto; }
+        #messages { height: 300px; overflow-y: auto; border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; }
+        #messages p { margin: 4px 0; }
+        #input { width: 100%; padding: 8px; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <h2>Atmosphere 4.0 Chat</h2>
+    <div id="messages"></div>
+    <input id="input" placeholder="Enter your name, then start chatting..." disabled />
+    <script src="javascript/app.js"></script>
+</body>
+</html>
+```
+
+Create `src/main/resources/static/javascript/app.js`:
+
+```javascript
+document.addEventListener('DOMContentLoaded', async () => {
+    const messages = document.getElementById('messages');
+    const input = document.getElementById('input');
+    let author = null;
+
+    function addMessage(text) {
+        const p = document.createElement('p');
+        p.textContent = text;
+        messages.appendChild(p);
+        messages.scrollTop = messages.scrollHeight;
+    }
+
+    const subscription = await atmosphere.atmosphere.subscribe(
+        {
+            url: `${location.protocol}//${location.host}/atmosphere/chat`,
+            transport: 'websocket',
+            fallbackTransport: 'long-polling',
+            trackMessageLength: true,
+            contentType: 'application/json'
+        },
+        {
+            open: (response) => {
+                addMessage(`Connected via ${response.transport}. Enter your name:`);
+                input.disabled = false;
+                input.focus();
+            },
+            message: (response) => {
+                const body = response.responseBody.trim();
+                if (body.length <= 1) return; // heartbeat
+                try {
+                    const msg = JSON.parse(body);
+                    addMessage(`${msg.author}: ${msg.message}`);
+                } catch (e) { /* ignore */ }
+            },
+            close: () => addMessage('Disconnected.'),
+            error: () => addMessage('Connection error.')
+        }
+    );
+
+    input.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter' || !input.value.trim()) return;
+        if (!author) author = input.value.trim();
+        subscription.push(JSON.stringify({
+            author: author,
+            message: input.value.trim()
+        }));
+        input.value = '';
+    });
+});
+```
+
+## 8. Run
 
 ```bash
 mvn spring-boot:run
