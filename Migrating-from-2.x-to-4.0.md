@@ -9,7 +9,7 @@ Atmosphere 4.0 is a major release with significant changes from 2.x:
 | Java version | JDK 8+ | JDK 21+ |
 | Servlet API | `javax.servlet` | `jakarta.servlet` (Jakarta EE 10+) |
 | Dependency injection | `javax.inject` | `jakarta.inject` |
-| Client library | jQuery-based atmosphere.js | TypeScript atmosphere.js 5.0 |
+| Client library | atmosphere.js (JavaScript) | atmosphere.js 5.0 (TypeScript) |
 | Chat/groups | Manual Broadcaster management | First-class Rooms API |
 | Spring Boot | Spring Boot 2.x (community) | Spring Boot 4.0 (official starter) |
 | Quarkus | Not supported | Official extension |
@@ -61,7 +61,7 @@ The following have been removed or replaced in 4.0:
 | Meteor API | Use `@ManagedService` |
 | `@MeteorService` | Use `@ManagedService` |
 | `web.xml`-only config | Still supported, but annotation-based is preferred |
-| jQuery dependency | atmosphere.js 5.0 has zero dependencies |
+| atmosphere-javascript | Replaced by atmosphere.js 5.0 (TypeScript, zero dependencies) |
 
 ## New Features in 4.0
 
@@ -78,10 +78,10 @@ The following have been removed or replaced in 4.0:
 
 ## Client Migration
 
-### 2.x (jQuery-based)
+### 2.x (atmosphere-javascript)
 
 ```javascript
-var socket = $.atmosphere;
+var socket = atmosphere;
 var request = {
     url: '/chat',
     transport: 'websocket',
@@ -94,7 +94,7 @@ var subSocket = socket.subscribe(request);
 subSocket.push(JSON.stringify(data));
 ```
 
-### 4.0 (TypeScript, no jQuery)
+### 4.0 (atmosphere.js 5.0, TypeScript)
 
 ```typescript
 import { Atmosphere } from 'atmosphere.js';
@@ -127,7 +127,7 @@ const sub = await atmosphere.atmosphere.subscribe(request, handlers);
 2. **Replace** `javax.*` imports with `jakarta.*`
 3. **Update** `atmosphere-runtime` dependency to `4.0.0`
 4. **Replace** Jersey/Meteor code with `@ManagedService` (if not already using it)
-5. **Update** `atmosphere.js` to 5.0 and remove jQuery dependency
+5. **Replace** `atmosphere-javascript` with `atmosphere.js` 5.0
 6. **Optionally** adopt Rooms for group messaging patterns
 7. **Optionally** adopt Spring Boot starter or Quarkus extension
 

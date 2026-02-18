@@ -10,7 +10,7 @@ This snapshot includes all 135 original wiki pages covering:
 - Core concepts (Broadcaster, AtmosphereResource, AtmosphereInterceptor, BroadcastFilter, etc.)
 - Configuration (web.xml, atmosphere.xml, cloud deployment, Nginx, performance tuning)
 - WebServer-specific guides (Tomcat, JBoss, GlassFish, WebLogic)
-- jQuery/atmosphere.js client API (pre-5.0)
+- atmosphere-javascript client API (pre-5.0)
 - FAQ and troubleshooting
 
 > **Note:** The legacy documentation applies to Atmosphere 2.7.x and earlier. For Atmosphere 4.0, see the [Home](Home) page.
