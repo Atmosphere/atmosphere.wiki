@@ -25,6 +25,10 @@ Pick your deployment model:
 
 * [AI Streaming Guide](AI-LLM-Streaming) — SPI, built-in LLM client, Spring AI, LangChain4j, Embabel adapters, client hooks
 
+## MCP Server
+
+* [MCP Server Guide](MCP-Server) — expose tools, resources, and prompts to AI agents over WebSocket
+
 ## Kotlin
 
 * [Kotlin DSL](Kotlin-DSL) — idiomatic handler builder and coroutine extensions
@@ -56,6 +60,7 @@ Pick your deployment model:
 | AI Chat (built-in LLM) | Spring Boot 4.0 | [samples/spring-boot-ai-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-ai-chat) |
 | AI Chat (LangChain4j) | Spring Boot 4.0 | [samples/spring-boot-langchain4j-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-langchain4j-chat) |
 | AI Chat (Embabel Agent) | Spring Boot 4.0 | [samples/spring-boot-embabel-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-embabel-chat) |
+| MCP Server | Spring Boot 4.0 | [samples/spring-boot-mcp-server](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-mcp-server) |
 
 ## Legacy Documentation
 

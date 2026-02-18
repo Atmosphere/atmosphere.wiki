@@ -16,6 +16,9 @@
 **AI / LLM Streaming**
 * [AI Streaming Guide](AI-LLM-Streaming)
 
+**MCP Server**
+* [MCP Server Guide](MCP-Server)
+
 **Kotlin**
 * [Kotlin DSL](Kotlin-DSL)
 
