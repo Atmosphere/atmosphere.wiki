@@ -19,6 +19,7 @@ Pick your deployment model:
 * [Understanding @RoomService](Understanding-RoomService) — the room-aware alternative with built-in presence and history
 * [Understanding Rooms](Understanding-Rooms) — named groups with presence, history, and direct messaging
 * [Understanding Broadcaster](Understanding-Broadcaster) — the pub/sub message bus (includes cache & filters)
+* [Clustering with Kafka and Redis](Clustering-Kafka-and-Redis) — scale out across multiple nodes
 
 ## Client Library — atmosphere.js 5.0
 

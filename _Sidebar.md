@@ -11,6 +11,7 @@
 * [@RoomService](Understanding-RoomService)
 * [Rooms](Understanding-Rooms)
 * [Broadcaster](Understanding-Broadcaster)
+* [Clustering](Clustering-Kafka-and-Redis)
 
 **Client**
 * [atmosphere.js API](atmosphere.js-API)
