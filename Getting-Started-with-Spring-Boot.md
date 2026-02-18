@@ -256,7 +256,41 @@ Open `http://localhost:8080` and start chatting!
 
 ## Adding Rooms
 
-See the [Spring Boot Chat + Rooms sample](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-chat) for a complete example using `RoomManager`, presence events, and a REST API for room listing. Also see [Understanding Rooms](Understanding-Rooms).
+The starter automatically scans `@RoomService` annotations and exposes a `RoomManager` bean — no manual configuration needed:
+
+```java
+@RoomService(path = "/chat/{roomId}", maxHistory = 50)
+public class ChatRoom {
+
+    @Message(encoders = {JacksonEncoder.class}, decoders = {JacksonDecoder.class})
+    public Message onMessage(Message message) {
+        return message;
+    }
+}
+```
+
+You can also inject `RoomManager` directly into any Spring component:
+
+```java
+@RestController
+public class RoomController {
+
+    private final RoomManager roomManager;
+
+    public RoomController(RoomManager roomManager) {
+        this.roomManager = roomManager;
+    }
+
+    @GetMapping("/api/rooms")
+    public List<Map<String, Object>> listRooms() {
+        return roomManager.rooms().stream()
+            .map(room -> Map.of("name", room.name(), "members", room.members().size()))
+            .toList();
+    }
+}
+```
+
+See [Understanding @RoomService](Understanding-RoomService) for the full annotation reference and [Understanding Rooms](Understanding-Rooms) for the programmatic API.
 
 ## Actuator Integration
 
@@ -280,24 +314,45 @@ management:
       show-details: always
 ```
 
-This exposes an Atmosphere health indicator at `/actuator/health`.
+This exposes an Atmosphere health indicator at `/actuator/health` and Micrometer metrics at `/actuator/metrics`:
+
+| Metric | Description |
+|--------|-------------|
+| `atmosphere.connections.active` | Currently connected clients |
+| `atmosphere.connections.total` | Total connections since startup |
+| `atmosphere.messages.broadcast` | Messages broadcast |
+| `atmosphere.messages.delivered` | Messages delivered to clients |
+| `atmosphere.broadcasters.active` | Active Broadcasters |
+| `atmosphere.rooms.active` | Active Rooms |
+| `atmosphere.rooms.members` | Room membership count |
+| `atmosphere.cache.size` | BroadcasterCache entries |
+| `atmosphere.cache.hits` / `misses` / `evictions` | Cache performance |
+| `atmosphere.backpressure.drops` / `disconnects` | Backpressure events |
+
+### Grafana Dashboard
+
+A ready-to-import Grafana dashboard is available at [`samples/shared-resources/grafana/atmosphere-dashboard.json`](https://github.com/Atmosphere/atmosphere/tree/main/samples/shared-resources/grafana/atmosphere-dashboard.json). It includes panels for connections, message rates, broadcast latency (p50/p95/p99), room members, cache performance, and backpressure.
 
 ## Spring Beans Integration
 
-The `AtmosphereFramework` is available as a Spring bean. You can inject it to configure rooms, interceptors, or access the `BroadcasterFactory` programmatically:
+The starter auto-exposes the following Spring beans:
+
+| Bean | Description |
+|------|-------------|
+| `AtmosphereFramework` | The core framework instance |
+| `RoomManager` | Singleton room manager (auto-created) |
+
+You can inject either into your Spring components:
 
 ```java
-@Configuration
-public class RoomsConfig {
+@Service
+public class NotificationService {
     private final AtmosphereFramework framework;
+    private final RoomManager roomManager;
 
-    public RoomsConfig(AtmosphereFramework framework) {
+    public NotificationService(AtmosphereFramework framework, RoomManager roomManager) {
         this.framework = framework;
-    }
-
-    @Bean
-    public RoomManager roomManager() {
-        return RoomManager.getOrCreate(framework);
+        this.roomManager = roomManager;
     }
 }
 ```

@@ -234,9 +234,26 @@ The extension registers all Atmosphere classes for reflection at build time, so 
 
 The Quarkus extension differs from other deployment models in how it initializes:
 
-1. **Build time** — `AtmosphereProcessor` scans for Atmosphere annotations and registers classes for reflection
+1. **Build time** — `AtmosphereProcessor` scans for `@ManagedService`, `@RoomService`, and other Atmosphere annotations, registering classes for reflection
 2. **Build time** — JSR-356 WebSocket endpoints are registered via `AtmosphereRecorder`
 3. **Runtime** — `QuarkusAtmosphereServlet` initializes the framework with the pre-scanned annotation map
 4. **Runtime** — `QuarkusAtmosphereObjectFactory` delegates bean creation to the Arc CDI container
 
 This build-time processing is what makes Quarkus startup fast and native-image compatible.
+
+## Adding Rooms
+
+`@RoomService` works out of the box — the extension scans it at build time alongside `@ManagedService`:
+
+```java
+@RoomService(path = "/chat/{roomId}", maxHistory = 50)
+public class ChatRoom {
+
+    @Message(encoders = {JacksonEncoder.class}, decoders = {JacksonDecoder.class})
+    public Message onMessage(Message message) {
+        return message;
+    }
+}
+```
+
+See [Understanding @RoomService](Understanding-RoomService) for the full annotation reference.

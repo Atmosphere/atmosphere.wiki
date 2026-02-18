@@ -20,10 +20,29 @@ Other useful interceptors:
 
 | Interceptor | Purpose |
 |-------------|---------|
+| `MDCInterceptor` | Populates SLF4J MDC with `atmosphere.uuid`, `atmosphere.transport`, `atmosphere.broadcaster` for structured logging |
 | `RoomProtocolInterceptor` | Bridges atmosphere.js room protocol to server-side Rooms |
 | `RoomInterceptor` | Auto-joins resources to rooms based on URL path |
 | `BroadcastOnPostAtmosphereInterceptor` | Auto-broadcasts POST body to the Broadcaster |
 | `CorsInterceptor` | Adds CORS headers |
+
+### MDCInterceptor — Structured Logging
+
+`MDCInterceptor` sets SLF4J MDC keys on every request so log lines include Atmosphere context:
+
+| MDC key | Value |
+|---------|-------|
+| `atmosphere.uuid` | The unique resource identifier |
+| `atmosphere.transport` | Transport type (`websocket`, `long-polling`, `sse`, etc.) |
+| `atmosphere.broadcaster` | Broadcaster ID the resource is attached to |
+
+**Logback pattern example:**
+
+```
+%d{HH:mm:ss.SSS} [%thread] %-5level [uuid=%X{atmosphere.uuid} transport=%X{atmosphere.transport}] %logger{36} - %msg%n
+```
+
+MDC keys are automatically included as top-level fields in JSON layouts (logstash-logback-encoder, logback-contrib).
 
 ## Writing a Custom Interceptor
 
