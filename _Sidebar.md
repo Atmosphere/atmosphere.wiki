@@ -8,6 +8,7 @@
 
 **Core Concepts**
 * [@ManagedService](Understanding-ManagedService)
+* [@RoomService](Understanding-RoomService)
 * [Rooms](Understanding-Rooms)
 * [Broadcaster](Understanding-Broadcaster)
 

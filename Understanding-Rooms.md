@@ -4,6 +4,8 @@ Rooms are a first-class concept in Atmosphere 4.0. A **Room** is a named group o
 
 Rooms provide a higher-level abstraction over Broadcasters — you work with named groups and members instead of managing individual resources.
 
+> **Tip:** The easiest way to use Rooms is the [`@RoomService`](Understanding-RoomService) annotation, which auto-creates the Room with optional history — no boilerplate required. The examples below show the programmatic API for when you need more control.
+
 ## Quick Example
 
 ### Server Side (Spring Boot)

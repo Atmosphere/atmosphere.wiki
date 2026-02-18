@@ -15,7 +15,8 @@ Pick your deployment model:
 
 ## Core Concepts
 
-* [Understanding @ManagedService](Understanding-ManagedService) — the recommended annotation-driven approach
+* [Understanding @ManagedService](Understanding-ManagedService) — the annotation-driven approach for general-purpose endpoints
+* [Understanding @RoomService](Understanding-RoomService) — the room-aware alternative with built-in presence and history
 * [Understanding Rooms](Understanding-Rooms) — named groups with presence, history, and direct messaging
 * [Understanding Broadcaster](Understanding-Broadcaster) — the pub/sub message bus (includes cache & filters)
 

@@ -191,3 +191,9 @@ Pass Atmosphere config via the `atmosphereConfig` attribute:
     }
 )
 ```
+
+## See Also
+
+- [Understanding @RoomService](Understanding-RoomService) — a room-aware alternative that auto-creates Rooms with presence and history
+- [Understanding Rooms](Understanding-Rooms) — the Room API for named groups
+- [Understanding Broadcaster](Understanding-Broadcaster) — the underlying pub/sub bus
