@@ -3,26 +3,21 @@
 **Getting Started**
 * [Spring Boot 4.0](Getting-Started-with-Spring-Boot)
 * [Quarkus](Getting-Started-with-Quarkus)
-* [Embedded Jetty](Getting-Started-with-Embedded-Jetty)
+* [WAR Deployment](WAR-Deployment)
 * [atmosphere.js 5.0](Getting-Started-with-atmosphere.js)
 
 **Core Concepts**
-* [AtmosphereHandler](Understanding-AtmosphereHandler)
-* [AtmosphereResource](Understanding-AtmosphereResource)
+* [@ManagedService](Understanding-ManagedService)
+* [Rooms](Understanding-Rooms)
 * [Broadcaster](Understanding-Broadcaster)
-* [BroadcasterCache](Understanding-BroadcasterCache)
-* [BroadcastFilter](Understanding-BroadcastFilter)
-* [AtmosphereInterceptor](Understanding-AtmosphereInterceptor)
-* [Protocol](Understanding-the-Atmosphere-Protocol)
-
-**Configuration**
-* [AtmosphereFramework](Configuring-AtmosphereFramework)
-* [Performance](Configuring-for-Performance)
-* [CORS](Enabling-CORS)
 
 **Client**
 * [atmosphere.js API](atmosphere.js-API)
-* [Transport Negotiation](Transport-Negotiation)
+
+**Advanced**
+* [AtmosphereResource](Understanding-AtmosphereResource)
+* [AtmosphereInterceptor](Understanding-AtmosphereInterceptor)
+* [Protocol](Understanding-the-Atmosphere-Protocol)
 
 **Migration**
 * [2.x → 4.0](Migrating-from-2.x-to-4.0)
