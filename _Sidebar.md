@@ -13,6 +13,12 @@
 * [Broadcaster](Understanding-Broadcaster)
 * [Clustering](Clustering-Kafka-and-Redis)
 
+**AI / LLM Streaming**
+* [AI Streaming Guide](AI-LLM-Streaming)
+
+**Kotlin**
+* [Kotlin DSL](Kotlin-DSL)
+
 **Client**
 * [atmosphere.js Getting Started](Getting-Started-with-atmosphere.js)
 * [React / Vue / Svelte Hooks](Framework-Hooks-React-Vue-Svelte)

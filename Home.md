@@ -21,6 +21,14 @@ Pick your deployment model:
 * [Understanding Broadcaster](Understanding-Broadcaster) — the pub/sub message bus (includes cache & filters)
 * [Clustering with Kafka and Redis](Clustering-Kafka-and-Redis) — scale out across multiple nodes
 
+## AI / LLM Streaming
+
+* [AI Streaming Guide](AI-LLM-Streaming) — SPI, built-in LLM client, Spring AI, LangChain4j, Embabel adapters, client hooks
+
+## Kotlin
+
+* [Kotlin DSL](Kotlin-DSL) — idiomatic handler builder and coroutine extensions
+
 ## Client Library — atmosphere.js 5.0
 
 * [Getting Started with atmosphere.js 5.0](Getting-Started-with-atmosphere.js) — subscribe, transports, rooms
@@ -45,6 +53,9 @@ Pick your deployment model:
 | Chat (WebSocket) | Embedded Jetty | [samples/embedded-jetty-websocket-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/embedded-jetty-websocket-chat) |
 | Chat + Rooms | Spring Boot 4.0 | [samples/spring-boot-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-chat) |
 | Chat | Quarkus 3.21 | [samples/quarkus-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/quarkus-chat) |
+| AI Chat (built-in LLM) | Spring Boot 4.0 | [samples/spring-boot-ai-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-ai-chat) |
+| AI Chat (LangChain4j) | Spring Boot 4.0 | [samples/spring-boot-langchain4j-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-langchain4j-chat) |
+| AI Chat (Embabel Agent) | Spring Boot 4.0 | [samples/spring-boot-embabel-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-embabel-chat) |
 
 ## Legacy Documentation
 
