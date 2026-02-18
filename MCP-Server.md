@@ -163,11 +163,83 @@ atmosphere.packages=com.example.mcp
 
 The `@McpServer` class is discovered and registered automatically. Connect at `ws://localhost:8080/atmosphere/mcp`.
 
+## Programmatic Registration
+
+For dynamic tools or when you prefer lambdas over annotations, register tools, resources, and prompts programmatically:
+
+```java
+McpRegistry registry = McpRegistry.get();
+
+// Register a tool with a lambda
+registry.registerTool("greet", "Greet a user by name",
+    List.of(new McpRegistry.ParamEntry("name", "User name", true)),
+    args -> "Hello, " + args.get("name") + "!"
+);
+
+// Register a resource
+registry.registerResource("atmosphere://app/version",
+    "App Version", "Current application version", "text/plain",
+    () -> "4.0.0"
+);
+
+// Register a prompt
+registry.registerPrompt("welcome", "Welcome message for new users",
+    List.of(),
+    args -> List.of(
+        McpMessage.system("You are a friendly assistant."),
+        McpMessage.user("Welcome the user warmly.")
+    )
+);
+```
+
+Programmatic and annotation-based registrations coexist — agents see all of them via `tools/list`.
+
+## Transports
+
+The MCP module supports three transports:
+
+| Transport | URL | Use Case |
+|-----------|-----|----------|
+| **WebSocket** | `ws://host/atmosphere/mcp` | Full-duplex, lowest latency |
+| **Streamable HTTP** | `POST http://host/atmosphere/mcp` | MCP spec 2025-03-26, SSE responses |
+| **stdio** (via bridge) | `java -jar atmosphere-mcp-stdio-bridge.jar <url>` | Claude Desktop, VS Code |
+
+### Streamable HTTP
+
+The Streamable HTTP transport follows the MCP 2025-03-26 specification:
+
+- **POST** — send JSON-RPC requests. Set `Accept: text/event-stream` to receive SSE responses
+- **GET** — open an SSE stream for server-initiated notifications
+- **DELETE** — terminate the session
+- Sessions tracked via the `Mcp-Session-Id` header
+
+### stdio Bridge
+
+For MCP clients that only support stdio (e.g., some Claude Desktop configurations), the stdio bridge translates between stdin/stdout and the Streamable HTTP endpoint:
+
+```bash
+java -jar atmosphere-mcp-stdio-bridge.jar http://localhost:8083/atmosphere/mcp
+```
+
+Claude Desktop `config.json` with stdio:
+
+```json
+{
+  "mcpServers": {
+    "atmosphere": {
+      "command": "java",
+      "args": ["-jar", "atmosphere-mcp-stdio-bridge.jar",
+               "http://localhost:8083/atmosphere/mcp"]
+    }
+  }
+}
+```
+
 ## Connecting AI Agents
 
 ### Claude Desktop
 
-Add to your Claude Desktop `config.json`:
+**Via WebSocket:**
 
 ```json
 {
@@ -175,6 +247,33 @@ Add to your Claude Desktop `config.json`:
     "atmosphere": {
       "transport": "websocket",
       "url": "ws://localhost:8080/atmosphere/mcp"
+    }
+  }
+}
+```
+
+**Via Streamable HTTP:**
+
+```json
+{
+  "mcpServers": {
+    "atmosphere": {
+      "transport": "streamable-http",
+      "url": "http://localhost:8080/atmosphere/mcp"
+    }
+  }
+}
+```
+
+**Via stdio bridge:**
+
+```json
+{
+  "mcpServers": {
+    "atmosphere": {
+      "command": "java",
+      "args": ["-jar", "atmosphere-mcp-stdio-bridge.jar",
+               "http://localhost:8080/atmosphere/mcp"]
     }
   }
 }
@@ -193,13 +292,15 @@ The server speaks standard JSON-RPC 2.0 over WebSocket. The handshake follows th
 
 The MCP module builds on Atmosphere's transport layer:
 
-- **`McpRegistry`** — scans `@McpServer` classes at startup, indexes all tools, resources, and prompts
-- **`McpProtocolHandler`** — parses JSON-RPC messages, routes to the correct method, binds arguments, returns responses
+- **`McpRegistry`** — scans `@McpServer` classes at startup, indexes tools/resources/prompts (annotation and programmatic)
+- **`McpProtocolHandler`** — parses JSON-RPC messages, dispatches to annotation methods or lambda handlers
 - **`McpWebSocketHandler`** — handles WebSocket frames
-- **`McpHandler`** — handles SSE/long-polling fallback (GET suspends, POST processes)
+- **`McpHandler`** — handles Streamable HTTP (POST/GET/DELETE) and SSE fallback
+- **`McpSession`** — tracks session state and `Mcp-Session-Id`
+- **`McpStdioBridge`** — stdin/stdout ↔ HTTP adapter for Claude Desktop
 - **`JsonRpc`** — serializes/deserializes JSON-RPC 2.0 request and response objects
 
-Because MCP runs over Atmosphere's transport, you get **automatic reconnection**, **heartbeats**, and **transport fallback** for free — features that raw WebSocket MCP servers don't have.
+Because MCP runs over Atmosphere's transport, you get **automatic reconnection**, **heartbeats**, and **transport fallback** for free — features that raw MCP servers don't have.
 
 ## See Also
 
