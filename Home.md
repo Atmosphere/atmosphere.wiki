@@ -20,6 +20,7 @@ Pick your deployment model:
 * [Understanding Rooms](Understanding-Rooms) — named groups with presence, history, and direct messaging
 * [Understanding Broadcaster](Understanding-Broadcaster) — the pub/sub message bus (includes cache & filters)
 * [Clustering with Kafka and Redis](Clustering-Kafka-and-Redis) — scale out across multiple nodes
+* [Durable Sessions](Durable-Sessions) — survive server restarts with SQLite or Redis
 
 ## AI / LLM Streaming
 
@@ -61,6 +62,7 @@ Pick your deployment model:
 | AI Chat (LangChain4j) | Spring Boot 4.0 | [samples/spring-boot-langchain4j-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-langchain4j-chat) |
 | AI Chat (Embabel Agent) | Spring Boot 4.0 | [samples/spring-boot-embabel-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-embabel-chat) |
 | MCP Server | Spring Boot 4.0 | [samples/spring-boot-mcp-server](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-mcp-server) |
+| Durable Sessions | Spring Boot 4.0 | [samples/spring-boot-durable-sessions](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-durable-sessions) |
 
 ## Legacy Documentation
 

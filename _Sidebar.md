@@ -12,6 +12,7 @@
 * [Rooms](Understanding-Rooms)
 * [Broadcaster](Understanding-Broadcaster)
 * [Clustering](Clustering-Kafka-and-Redis)
+* [Durable Sessions](Durable-Sessions)
 
 **AI / LLM Streaming**
 * [AI Streaming Guide](AI-LLM-Streaming)
