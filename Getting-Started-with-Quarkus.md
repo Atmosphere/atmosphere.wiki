@@ -257,3 +257,25 @@ public class ChatRoom {
 ```
 
 See [Understanding @RoomService](Understanding-RoomService) for the full annotation reference.
+
+## AI / LLM Streaming
+
+The Atmosphere AI module adds real-time LLM token streaming over WebSocket. Add the dependency:
+
+```xml
+<dependency>
+    <groupId>org.atmosphere</groupId>
+    <artifactId>atmosphere-ai</artifactId>
+    <version>4.0.1</version>
+</dependency>
+```
+
+Configure via environment variables:
+
+```bash
+export LLM_MODE=remote            # or "local" for Ollama
+export LLM_MODEL=gemini-2.5-flash # or gpt-4o, llama3.2, etc.
+export LLM_API_KEY=your-key
+```
+
+See [AI / LLM Streaming](AI-LLM-Streaming) for the full guide, including adapter integration and virtual room members.

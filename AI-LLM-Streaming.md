@@ -50,7 +50,7 @@ Set environment variables:
 
 The endpoint is auto-detected from the model name:
 - `gemini-*` → `https://generativelanguage.googleapis.com/v1beta/openai`
-- `gpt-*` → `https://api.openai.com/v1`
+- `gpt-*`, `o1-*`, `o3-*` → `https://api.openai.com/v1`
 - `local` mode → `http://localhost:11434/v1` (Ollama)
 
 Or configure programmatically in Spring Boot:
@@ -59,11 +59,23 @@ Or configure programmatically in Spring Boot:
 @Configuration
 public class LlmConfig {
     @Bean
-    AiConfig.LlmSettings llmSettings(@Value("${llm.api-key}") String apiKey,
-                                      @Value("${llm.model:gemini-2.5-flash}") String model) {
-        return AiConfig.configure(apiKey, model, "remote", null);
+    AiConfig.LlmSettings llmSettings(@Value("${llm.mode:remote}") String mode,
+                                      @Value("${llm.model:gemini-2.5-flash}") String model,
+                                      @Value("${llm.api-key:}") String apiKey,
+                                      @Value("${llm.base-url:}") String baseUrl) {
+        return AiConfig.configure(mode, model, apiKey, baseUrl.isBlank() ? null : baseUrl);
     }
 }
+```
+
+The corresponding `application.yml`:
+
+```yaml
+llm:
+  mode: ${LLM_MODE:remote}
+  model: ${LLM_MODEL:gemini-2.5-flash}
+  api-key: ${LLM_API_KEY:${GEMINI_API_KEY:}}
+  base-url: ${LLM_BASE_URL:}
 ```
 
 ### 3. Create the server endpoint

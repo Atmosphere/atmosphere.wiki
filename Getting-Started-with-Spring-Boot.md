@@ -356,3 +356,26 @@ public class NotificationService {
     }
 }
 ```
+
+## AI / LLM Streaming
+
+The Atmosphere AI module adds real-time LLM token streaming over WebSocket. Add the dependency:
+
+```xml
+<dependency>
+    <groupId>org.atmosphere</groupId>
+    <artifactId>atmosphere-ai</artifactId>
+    <version>4.0.1</version>
+</dependency>
+```
+
+Configure via environment variables or `application.yml`:
+
+```yaml
+llm:
+  mode: ${LLM_MODE:remote}
+  model: ${LLM_MODEL:gemini-2.5-flash}
+  api-key: ${LLM_API_KEY:${GEMINI_API_KEY:}}
+```
+
+See [AI / LLM Streaming](AI-LLM-Streaming) for the full guide, including Spring AI and LangChain4j adapter integration.
