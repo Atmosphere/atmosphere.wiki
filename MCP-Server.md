@@ -12,7 +12,7 @@ Add the dependency:
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-mcp</artifactId>
-    <version>4.0.0-SNAPSHOT</version>
+    <version>4.0.1</version>
 </dependency>
 ```
 
@@ -146,12 +146,12 @@ Add the starter and MCP module:
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-spring-boot-starter</artifactId>
-    <version>4.0.0-SNAPSHOT</version>
+    <version>4.0.1</version>
 </dependency>
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-mcp</artifactId>
-    <version>4.0.0-SNAPSHOT</version>
+    <version>4.0.1</version>
 </dependency>
 ```
 

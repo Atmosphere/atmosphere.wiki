@@ -33,7 +33,7 @@ The simplest path uses `atmosphere-ai` with its built-in `OpenAiCompatibleClient
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-ai</artifactId>
-    <version>4.0.0-SNAPSHOT</version>
+    <version>4.0.1</version>
 </dependency>
 ```
 
@@ -203,7 +203,7 @@ Bridges Spring AI's `ChatClient` Flux-based streaming to `StreamingSession`.
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-spring-ai</artifactId>
-    <version>4.0.0-SNAPSHOT</version>
+    <version>4.0.1</version>
 </dependency>
 ```
 
@@ -233,7 +233,7 @@ Bridges LangChain4j's callback-based `StreamingChatLanguageModel` to `StreamingS
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-langchain4j</artifactId>
-    <version>4.0.0-SNAPSHOT</version>
+    <version>4.0.1</version>
 </dependency>
 ```
 
@@ -272,12 +272,12 @@ Bridges Embabel's `OutputChannel` pattern for agentic AI. The Embabel `AgentPlat
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-embabel</artifactId>
-    <version>4.0.0-SNAPSHOT</version>
+    <version>4.0.1</version>
 </dependency>
 <dependency>
     <groupId>com.embabel.agent</groupId>
     <artifactId>embabel-agent-platform-autoconfigure</artifactId>
-    <version>0.3.5-SNAPSHOT</version>
+    <version>0.3.4</version>
 </dependency>
 ```
 

@@ -8,7 +8,7 @@ Atmosphere 4.0 includes an optional `atmosphere-kotlin` module that provides an 
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-kotlin</artifactId>
-    <version>4.0.0-SNAPSHOT</version>
+    <version>4.0.1</version>
 </dependency>
 ```
 
