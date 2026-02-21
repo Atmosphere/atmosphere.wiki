@@ -22,7 +22,7 @@ Start from `spring-boot-starter-parent` 4.0.2 and add the Atmosphere starter:
     <dependency>
         <groupId>org.atmosphere</groupId>
         <artifactId>atmosphere-spring-boot-starter</artifactId>
-        <version>4.0.0</version>
+        <version>4.0.1</version>
     </dependency>
 
     <dependency>

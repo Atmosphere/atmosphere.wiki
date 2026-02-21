@@ -31,7 +31,7 @@ Build a real-time chat application with Atmosphere and Quarkus 3.21+.
     <dependency>
         <groupId>org.atmosphere</groupId>
         <artifactId>atmosphere-quarkus-extension</artifactId>
-        <version>4.0.0</version>
+        <version>4.0.1</version>
     </dependency>
 
     <dependency>
@@ -225,7 +225,7 @@ The Quarkus extension supports GraalVM native compilation:
 
 ```bash
 mvn package -Dnative
-./target/atmosphere-quarkus-chat-4.0.0-runner
+./target/atmosphere-quarkus-chat-4.0.1-runner
 ```
 
 The extension registers all Atmosphere classes for reflection at build time, so native images work out of the box.

@@ -165,7 +165,7 @@ const subscription = await atmosphere.atmosphere.subscribe(
 subscription.push(JSON.stringify({ author: 'Alice', message: 'Hello room!' }));
 ```
 
-For the Room Protocol (join/leave/presence/direct messaging), see [Understanding Rooms — Client Integration](Understanding-Rooms#client-integration).
+For the Room Protocol (join/leave/presence/direct messaging), see [Understanding Rooms — Client Integration](Understanding-Rooms#room-protocol-interceptor).
 
 ## See Also
 
