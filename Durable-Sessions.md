@@ -33,18 +33,18 @@ reconnecting clients automatically resume exactly where they left off.
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-spring-boot-starter</artifactId>
-    <version>4.0.1</version>
+    <version>4.0.4</version>
 </dependency>
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-durable-sessions</artifactId>
-    <version>4.0.1</version>
+    <version>4.0.4</version>
 </dependency>
 <!-- Pick one: -->
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-durable-sessions-sqlite</artifactId>
-    <version>4.0.1</version>
+    <version>4.0.4</version>
 </dependency>
 ```
 
@@ -133,7 +133,7 @@ var store = SqliteSessionStore.inMemory();
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-durable-sessions-sqlite</artifactId>
-    <version>4.0.1</version>
+    <version>4.0.4</version>
 </dependency>
 ```
 
@@ -158,7 +158,7 @@ var store = new RedisSessionStore(existingLettuceConnection, Duration.ofHours(24
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-durable-sessions-redis</artifactId>
-    <version>4.0.1</version>
+    <version>4.0.4</version>
 </dependency>
 ```
 

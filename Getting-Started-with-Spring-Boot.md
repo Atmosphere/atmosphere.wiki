@@ -22,7 +22,7 @@ Start from `spring-boot-starter-parent` 4.0.2 and add the Atmosphere starter:
     <dependency>
         <groupId>org.atmosphere</groupId>
         <artifactId>atmosphere-spring-boot-starter</artifactId>
-        <version>4.0.1</version>
+        <version>4.0.4</version>
     </dependency>
 
     <dependency>
@@ -365,7 +365,7 @@ The Atmosphere AI module adds real-time LLM token streaming over WebSocket. Add 
 <dependency>
     <groupId>org.atmosphere</groupId>
     <artifactId>atmosphere-ai</artifactId>
-    <version>4.0.1</version>
+    <version>4.0.4</version>
 </dependency>
 ```
 
