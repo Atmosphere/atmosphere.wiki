@@ -13,6 +13,7 @@
 * [Broadcaster](Understanding-Broadcaster)
 * [Clustering](Clustering-Kafka-and-Redis)
 * [Durable Sessions](Durable-Sessions)
+* [Observability](Observability)
 
 **AI / LLM Streaming**
 * [AI Streaming Guide](AI-LLM-Streaming)
@@ -27,6 +28,10 @@
 * [atmosphere.js Getting Started](Getting-Started-with-atmosphere.js)
 * [React / Vue / Svelte Hooks](Framework-Hooks-React-Vue-Svelte)
 * [atmosphere.js API](atmosphere.js-API)
+* [Java Client (wAsync)](Java-Client-wAsync)
+
+**gRPC**
+* [gRPC Transport](gRPC-Transport)
 
 **Advanced**
 * [AtmosphereResource](Understanding-AtmosphereResource)

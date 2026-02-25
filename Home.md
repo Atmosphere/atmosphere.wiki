@@ -21,6 +21,7 @@ Pick your deployment model:
 * [Understanding Broadcaster](Understanding-Broadcaster) — the pub/sub message bus (includes cache & filters)
 * [Clustering with Kafka and Redis](Clustering-Kafka-and-Redis) — scale out across multiple nodes
 * [Durable Sessions](Durable-Sessions) — survive server restarts with SQLite or Redis
+* [Observability](Observability) — Micrometer metrics, OpenTelemetry tracing, backpressure
 
 ## AI / LLM Streaming
 
@@ -34,11 +35,16 @@ Pick your deployment model:
 
 * [Kotlin DSL](Kotlin-DSL) — idiomatic handler builder and coroutine extensions
 
-## Client Library — atmosphere.js 5.0
+## Client Libraries
 
-* [Getting Started with atmosphere.js 5.0](Getting-Started-with-atmosphere.js) — subscribe, transports, rooms
+* [Getting Started with atmosphere.js 5.0](Getting-Started-with-atmosphere.js) — TypeScript client: subscribe, transports, rooms
 * [Framework Hooks — React, Vue, Svelte](Framework-Hooks-React-Vue-Svelte) — `useRoom`, `usePresence`, stores
 * [atmosphere.js API Reference](atmosphere.js-API) — full type reference
+* [Java Client (wAsync)](Java-Client-wAsync) — async Java client: WebSocket, SSE, streaming, long-polling, and gRPC
+
+## gRPC Transport
+
+* [gRPC Transport](gRPC-Transport) — bidirectional streaming over HTTP/2, standalone or Spring Boot integrated
 
 ## Advanced Topics
 
@@ -63,6 +69,7 @@ Pick your deployment model:
 | AI Chat (Embabel Agent) | Spring Boot 4.0 | [samples/spring-boot-embabel-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-embabel-chat) |
 | MCP Server | Spring Boot 4.0 | [samples/spring-boot-mcp-server](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-mcp-server) |
 | Durable Sessions | Spring Boot 4.0 | [samples/spring-boot-durable-sessions](https://github.com/Atmosphere/atmosphere/tree/main/samples/spring-boot-durable-sessions) |
+| gRPC Chat | Embedded gRPC | [samples/grpc-chat](https://github.com/Atmosphere/atmosphere/tree/main/samples/grpc-chat) |
 
 ## Legacy Documentation
 

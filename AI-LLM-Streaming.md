@@ -80,6 +80,39 @@ llm:
 
 ### 3. Create the server endpoint
 
+**Option A — `@AiEndpoint` + `@Prompt` (annotation-driven)**
+
+The simplest approach. Atmosphere handles connection lifecycle, session creation, and virtual thread dispatch automatically:
+
+```java
+@AiEndpoint(path = "/ai-chat", systemPrompt = "You are a helpful assistant")
+public class AiChat {
+
+    @Prompt
+    public void onPrompt(String message, StreamingSession session) {
+        AiConfig.get().client().streamChatCompletion(
+            ChatCompletionRequest.builder(AiConfig.get().model())
+                .user(message).build(),
+            session);
+    }
+}
+```
+
+`@AiEndpoint` attributes:
+
+| Attribute | Default | Description |
+|-----------|---------|-------------|
+| `path` | _(required)_ | URL path for the AI endpoint |
+| `systemPrompt` | `""` | Inline system prompt |
+| `systemPromptResource` | `""` | Classpath resource path (takes precedence over `systemPrompt`) |
+| `timeout` | `120000` | Inactive connection timeout (ms) |
+
+The `@Prompt` method must accept either `(String message, StreamingSession session)` or `(String message, StreamingSession session, AtmosphereResource resource)`.
+
+**Option B — `@ManagedService` (manual)**
+
+For more control over the lifecycle:
+
 ```java
 @ManagedService(path = "/ai-chat")
 public class AiChat {
